@@ -113,9 +113,22 @@ Built-in content is loaded when it changes. Questions edited or removed in the a
 
 ## Putting it online
 
-Set `NODE_ENV=production`, `JWT_SECRET` (long and random) and `MONGODB_URI`, and serve it over HTTPS behind a reverse proxy.
-Login cookies only work over HTTPS in production. Create your admin account before sharing the address. Password reset by
-email is not built, because it needs a mail service; use `npm run reset-password`. `/api/health` answers uptime checks.
+The interface runs on Vercel, the API on Railway, the data in MongoDB Atlas. Vercel passes `/api` on to Railway, so the
+browser sees one address and login cookies work without extra settings.
+
+1. **Atlas**: Network Access must allow `0.0.0.0/0`, because Railway's address changes. Use a long database password.
+2. **Railway**: new project from this repository. Settings: build command `echo API only`, start command `npm run serve`,
+   healthcheck path `/api/health`. Variables: `NODE_ENV=production`, `BEHIND_VERCEL=1`, `MONGODB_URI`, and `JWT_SECRET`
+   (long and random). Then generate a public domain.
+3. **`vercel.json`**: put the Railway domain in the first rewrite and push.
+4. **Vercel**: import this repository. All settings come from `vercel.json`; no variables are needed.
+
+**The first account in an empty database becomes the admin**, so register before sharing the address. A local copy with the
+same `MONGODB_URI` uses the live data. Password reset by email is not built, because it needs a mail service; use
+`npm run reset-password`. `/api/health` answers uptime checks.
+
+To run everything on one server instead, set the same variables without `BEHIND_VERCEL`, run `npm start` and serve it over
+HTTPS behind a reverse proxy.
 
 ## Troubleshooting
 

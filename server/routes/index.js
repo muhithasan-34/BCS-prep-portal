@@ -1,5 +1,6 @@
 import { Router } from 'express';
-import { rateLimit } from 'express-rate-limit';
+import { isIP } from 'node:net';
+import { ipKeyGenerator, rateLimit } from 'express-rate-limit';
 import mongoose from 'mongoose';
 import { langOf, say } from '../config/messages.js';
 import * as auth from '../controllers/authController.js';
@@ -15,15 +16,22 @@ import * as admin from '../controllers/adminController.js';
 import { requireAdmin, requireUser } from '../middleware/auth.js';
 
 const r = Router();
-const limit = (minutes, max, key, extra) => rateLimit({ windowMs: minutes * 60e3, limit: max, standardHeaders: true, legacyHeaders: false, message: (req) => ({ error: say(langOf(req), key) }), ...extra });
+// Behind Vercel every request comes from Vercel's own address; it passes the visitor's address in this header.
+const visitor = (req) => {
+  const ip = process.env.BEHIND_VERCEL === '1' && req.get('x-vercel-forwarded-for')?.split(',')[0].trim();
+  return ipKeyGenerator(ip && isIP(ip) ? ip : req.ip);
+};
+const limit = (minutes, max, key, extra) => rateLimit({ windowMs: minutes * 60e3, limit: max, standardHeaders: true, legacyHeaders: false, keyGenerator: visitor, message: (req) => ({ error: say(langOf(req), key) }), ...extra });
 const authLimit = limit(15, 30, 'tooManyTries', { skipSuccessfulRequests: true });
+// Also per account, so changing address does not allow endless password guesses.
+const accountLimit = limit(15, 50, 'tooManyTries', { skipSuccessfulRequests: true, keyGenerator: (req) => `account:${String(req.body?.email ?? '').trim().toLowerCase().slice(0, 120)}` });
 
 // For uptime checks: 200 only while the database answers.
 r.get('/health', (_req, res) => { const ok = mongoose.connection.readyState === 1; res.status(ok ? 200 : 503).json({ ok }); });
 r.use(limit(1, 600, 'tooFast'));
 
 r.post('/auth/register', authLimit, auth.register);
-r.post('/auth/login', authLimit, auth.login);
+r.post('/auth/login', authLimit, accountLimit, auth.login);
 r.post('/auth/logout', auth.logout);
 r.get('/syllabus', syllabus.syllabus);
 

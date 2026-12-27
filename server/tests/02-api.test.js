@@ -337,3 +337,18 @@ test('pure helpers: grading floor, streak, Dhaka midnight', () => {
   assert.equal(addDays('2026-12-31', 1), '2027-01-01');
   assert.equal(dayNumber('1970-01-02'), 1); assert.ok(isFriday('1970-01-02') && isFriday('2027-01-01'));
 });
+
+test('login limits: per visitor behind Vercel, and per account from any address', async () => {
+  process.env.BEHIND_VERCEL = '1';
+  try {
+    const fresh = createApp();
+    const tryLogin = (ip, email) => request(fresh).post('/api/auth/login').set('x-vercel-forwarded-for', ip).send({ email, password: 'wrong-password' });
+    const { status } = await tryLogin('203.0.113.1', 'someone@example.com');
+    assert.equal(status, 401);
+    for (let i = 0; i < 29; i++) await tryLogin('203.0.113.1', `n${i}@example.com`);
+    assert.equal((await tryLogin('203.0.113.1', 'last@example.com')).status, 429, 'one visitor is stopped');
+    assert.equal((await tryLogin('203.0.113.2', 'last@example.com')).status, 401, 'other visitors are not');
+    for (let i = 0; i < 50; i++) await tryLogin(`198.51.100.${i}`, 'target@example.com');
+    assert.equal((await tryLogin('198.51.100.200', 'target@example.com')).status, 429, 'one account is protected');
+  } finally { delete process.env.BEHIND_VERCEL; }
+});
