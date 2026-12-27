@@ -1,0 +1,171 @@
+# 37th BCS, set 1, from the question bank. Left out: outdated figures, disputed answers and picture questions.
+1 | usage-terminology | কোনটি বাগধারা বোঝায়? | চৈত্র সংক্রান্তি | পৌষ সংক্রান্তি | শিরে সংক্রান্তি | শিব-সংক্রান্তি | c | শিরে সংক্রান্তি = আসন্ন বিপদ; অন্যগুলো পার্বণ।
+2 | sounds-words | কোনটি মৌলিক শব্দ? | মানব | গোলাপ | একাঙ্ক | ধাতব | b | গোলাপ ভাঙা যায় না; মনু + ষ্ণ = মানব, ধাতু + অ = ধাতব।
+3 | modern-literature | বাংলা সাহিত্যের ইতিহাস বিষয়ক গ্রন্থসমূহের মধ্যে কোনটি ড. মুহম্মদ শহীদুল্লাহর লেখা? | বঙ্গভাষা ও সাহিত্য | বাঙ্গালা সাহিত্যের ইতিহাস | বাংলা সাহিত্যের ইতিবৃত্ত | বাংলা সাহিত্যের কথা | d | প্রথমটি দীনেশচন্দ্র সেন, দ্বিতীয়টি সুকুমার সেন, তৃতীয়টি অসিতকুমার বন্দ্যোপাধ্যায়ের।
+5 | usage-terminology | নিচের কোন বানানগুচ্ছের সবগুলো বানানই অশুদ্ধ? | নিক্কণ, সূচগ্র, অনুর্ধ্ব | অনূর্বর, ঊর্ধ্বগামী, শুদ্ধ্যশুদ্ধি | ভূরিভূরি, ভুঁড়িওয়ালা, মাতৃষ্বসা | রানি, বিকিরণ, দুরতিক্রম্য | a | শুদ্ধ রূপ: নিক্বণ, সূচ্যগ্র, অনূর্ধ্ব।
+6 | people-culture | বাংলাদেশে ‘গ্রাম থিয়েটার’-এর প্রবর্তক কে? | মমতাজউদদীন আহমদ | আব্দুল্লাহ আল মামুন | সেলিম আল দীন | রামেন্দু মজুমদার | c | ১৯৮১-৮২ সালে নাসির উদ্দীন ইউসুফের সাথে।
+7 | synonyms-antonyms | ‘সমভিব্যাহারে’ শব্দটির অর্থ কী? | একাগ্রতায় | সমান ব্যবহারে | সম ভাবনায় | একযোগে | d | সঙ্গে নিয়ে, একত্রে।
+8 | ancient-medieval | শৃঙ্গার রসকে বৈষ্ণব পদাবলিতে কী রস বলে? | ভাবরস | মধুর রস | প্রেমরস | লীলারস | b | বৈষ্ণব পাঁচ রস: শান্ত, দাস্য, সখ্য, বাৎসল্য, মধুর।
+9 | ancient-medieval | ড. মুহম্মদ শহীদুল্লাহ্ সম্পাদিত চর্যাপদ বিষয়ক গ্রন্থের নাম কী? | Buddhist Mystic Songs | চর্যাগীতিকা | চর্যাগীতিকোষ | হাজার বছরের পুরাণ বাংলা ভাষায় বৌদ্ধগান ও দোহা | a | শেষটি হরপ্রসাদ শাস্ত্রীর, প্রকাশ ১৯১৬।
+10 | ancient-medieval | ‘পূর্ববঙ্গ গীতিকা’র লোকপালাসমূহের সংগ্রাহক কে? | দক্ষিণারঞ্জন মিত্র মজুমদার | হরপ্রসাদ শাস্ত্রী | চন্দ্রকুমার দে | দীনেশচন্দ্র সেন | c | সংগ্রাহক চন্দ্রকুমার দে, সম্পাদক দীনেশচন্দ্র সেন।
+11 | ancient-medieval | ‘চর্যাচর্যবিনিশ্চয়’-এর অর্থ কী? | কোনটি চর্যাগান, আর কোনটি নয় | কোনটি আচরণীয়, আর কোনটি নয় | কোনটি চরাচরের, আর কোনটি নয় | কোনটি আচার্যের, আর কোনটি নয় | b | চর্যা = আচরণীয়, অচর্যা = অনাচরণীয়, বিনিশ্চয় = নির্ণয়।
+12 | ancient-medieval | ‘গোরক্ষ বিজয়’ কাব্য কোন ধর্মমতের কাহিনি অবলম্বনে লেখা? | শৈবধর্ম | বৌদ্ধ সহজযান | নাথধর্ম | কোনোটি নয় | c | শেখ ফয়জুল্লাহর কাব্য; গোরক্ষনাথ নাথগুরু।
+13 | ancient-medieval | শাক্ত পদাবলির জন্য বিখ্যাত- | রামনিধি গুপ্ত | দাশরথি রায় | এন্টনি ফিরিঙ্গি | রামপ্রসাদ সেন | d | শ্যামাসংগীতের কবি; রামনিধি গুপ্ত টপ্পার, দাশরথি রায় পাঁচালির।
+14 | modern-literature | ‘অলৌকিক ইস্টিমার’ গ্রন্থের রচয়িতা কে? | হুমায়ুন আজাদ | হেলাল হাফিজ | আসাদ চৌধুরী | রফিক আজাদ | a | তাঁর প্রথম কাব্যগ্রন্থ, ১৯৭৩।
+15 | usage-terminology | ‘Custom’ শব্দের পরিভাষা কোনটি যথার্থ? | আইন | প্রথা | শুল্ক | রাজস্বনীতি | b | Custom প্রথা, Customs শুল্ক।
+16 | modern-literature | কাজী নজরুল ইসলাম তাঁর কবিতায় ‘কালাপাহাড়’-কে স্মরণ করেছেন কেন? | ব্রাহ্মণ্যযুগে নব মুসলিম ছিলেন বলে | ইসলামের গুণকীর্তন করেছিলেন বলে | প্রাচীন বাংলার বিদ্রোহী ছিলেন বলে | প্রচলিত ধর্ম ও সংস্কার-বিদ্বেষী ছিলেন বলে | d | ‘মানুষ’ কবিতায় ভজনালয়ের তালা ভাঙতে তাঁকে ডাকা হয়েছে।
+17 | modern-literature | ‘প্রদীপ নিবিয়া গেল!’ এ বিখ্যাত বর্ণনা কোন উপন্যাসের? | বঙ্কিমচন্দ্রের ‘বিষবৃক্ষ’ | রবীন্দ্রনাথের ‘চোখের বালি’ | বঙ্কিমচন্দ্রের ‘কপালকুণ্ডলা’ | রবীন্দ্রনাথের ‘যোগাযোগ’ | c | পান্থনিবাসে মতিবিবি নবকুমারের নাম শোনার মুহূর্ত।
+18 | modern-literature | ‘মাতৃভাষায় যাহার ভক্তি নাই সে মানুষ নহে।’ কার উক্তি? | মীর মশাররফ হোসেনের | ইসমাইল হোসেন সিরাজীর | রবীন্দ্রনাথ ঠাকুরের | কাজী নজরুল ইসলামের | a | ‘আমাদের শিক্ষা’ প্রবন্ধে।
+19 | sounds-words | বর্গের কোন বর্ণসমূহের ধ্বনি মহাপ্রাণধ্বনি? | তৃতীয় বর্ণ | দ্বিতীয় ও চতুর্থ বর্ণ | প্রথম ও দ্বিতীয় বর্ণ | দ্বিতীয় ও তৃতীয় বর্ণ | b | যেমন খ, ঘ, ছ, ঝ: বাতাস বেশি বের হয়।
+20 | sounds-words | ‘কদাকার’ শব্দটি কোন উপসর্গযোগে গঠিত? | দেশি উপসর্গযোগে | বিদেশি উপসর্গযোগে | সংস্কৃত উপসর্গযোগে | কোনোটি নয় | a | ‘কদ’ খাঁটি বাংলা উপসর্গ, নিন্দিত অর্থে।
+21 | modern-literature | যুক্তাক্ষর এক মাত্রা এবং বদ্ধাক্ষরও এক মাত্রা গণনা করা হয় কোন ছন্দে? | মাত্রাবৃত্ত | অক্ষরবৃত্ত | মুক্তক | স্বরবৃত্ত | d | স্বরবৃত্তে সব অক্ষরই এক মাত্রা; মূল পর্ব চার মাত্রার।
+22 | synonyms-antonyms | নিচের কোনটি অশুদ্ধ? | অহিংস-সহিংস | প্রসন্ন-বিষণ্ণ | দোষী-নির্দোষী | নিষ্পাপ-পাপিনী | c | শুদ্ধ রূপ ‘নির্দোষ’।
+23 | modern-literature | ‘কল্লোল’ পত্রিকার প্রথম সম্পাদকের নাম কী? | বুদ্ধদেব বসু | দীনেশরঞ্জন দাশ | সজনীকান্ত দাস | প্রেমেন্দ্র মিত্র | b | ১৯২৩ সালে প্রকাশ; সজনীকান্ত ছিলেন ‘শনিবারের চিঠি’তে।
+24 | modern-literature | ‘আমি এ কথা, এ ব্যথা, সুখব্যাকুলতা কাহার চরণতলে দিব নিছনি।’ রবীন্দ্রনাথের এ গানে ‘নিছনি’ কী অর্থে ব্যবহৃত হয়েছে? | অপনোদন অর্থে | পূজা অর্থে | বিলানো অর্থে | উপহার অর্থে | b | নিছনি: বরণ বা পূজার অর্ঘ্য।
+25 | modern-literature | ‘ধর্ম সাধারণ লোকের সংস্কৃতি, আর সংস্কৃতি শিক্ষিত মার্জিত লোকের ধর্ম।’ কে বলেছেন? | মোতাহের হোসেন চৌধুরী | রামেন্দ্রসুন্দর ত্রিবেদী | প্রমথ চৌধুরী | কাজী আব্দুল ওদুদ | a | ‘সংস্কৃতি-কথা’ প্রবন্ধে।
+26 | usage-terminology | কোন বাক্যটি শুদ্ধ? | আপনি স্বপরিবারে আমন্ত্রিত। | তার কথা শুনে আমি আশ্চর্যান্বিত হলাম। | তোমার পরশ্রীকাতরতায় আমি মুগ্ধ। | সেদিন থেকে তিনি সেখানে আর যায় না। | b | শুদ্ধ ‘সপরিবারে’; ‘তিনি’ এর সাথে ‘যান’; পরশ্রীকাতরতা দোষ, মুগ্ধ হওয়ার নয়।
+27 | ages-quotations | Ode কী? | শোককবিতা | পত্রকাব্য | খণ্ড কবিতা | কোরাসগান | d | গ্রিক নাটকে কোরাস ode গাইত; পরে গম্ভীর সম্বোধনমূলক গীতিকবিতা। শোককবিতা elegy।
+28 | sounds-words | মুহম্মদ আবদুল হাই রচিত ধ্বনিবিজ্ঞান বিষয়ক গ্রন্থের নাম কী? | বাংলা ধ্বনিবিজ্ঞান | আধুনিক বাংলা ধ্বনিবিজ্ঞান | ধ্বনিবিজ্ঞানের কথা | ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব | d | প্রকাশ ১৯৬৪।
+29 | sandhi-samas | ‘জলে-স্থলে’ কী সমাস? | সমার্থক দ্বন্দ্ব | বিপরীতার্থক দ্বন্দ্ব | অলুক দ্বন্দ্ব | একশেষ দ্বন্দ্ব | c | দুই পদেই ‘এ’ বিভক্তি থেকে গেছে।
+30 | sounds-words | ‘ঔ’ কোন ধরনের স্বরধ্বনি? | যৌগিক স্বরধ্বনি | তালব্য স্বরধ্বনি | মিলিত স্বরধ্বনি | কোনোটি নয় | a | ও + উ; বর্ণমালায় যৌগিক স্বর দুটি: ঐ, ঔ।
+31 | sandhi-samas | ‘বিস্ময়াপন্ন’ সমস্ত পদটির সঠিক ব্যাসবাক্য কোনটি? | বিস্ময় দ্বারা আপন্ন | বিস্ময়ে আপন্ন | বিস্ময়কে আপন্ন | বিস্ময়ে যে আপন্ন | c | দ্বিতীয়া তৎপুরুষ।
+32 | modern-literature | কবি কায়কোবাদ রচিত ‘মহাশ্মশান’ কাব্যের ঐতিহাসিক পটভূমি ছিল- | পলাশীর যুদ্ধ | তৃতীয় পানিপথের যুদ্ধ | ১৮৫৭ সালের সিপাহী বিদ্রোহ | ছিয়াত্তরের মন্বন্তর | b | ১৭৬১; কাব্যের প্রকাশ ১৯০৪।
+33 | modern-literature | সৈয়দ মুস্তফা সিরাজের গ্রন্থ কোনটি? | রহু চণ্ডালের হাড় | কৈবর্ত খণ্ড | ফুল বউ | অলীক মানুষ | d | প্রথম দুটি অভিজিৎ সেন ও মহাশ্বেতা দেবীর, ‘ফুল বউ’ আবুল বাশারের।
+34 | modern-literature | রবীন্দ্রনাথ ঠাকুরের ‘গীতাঞ্জলি’ কাব্য প্রকাশিত হয় কত সনে? | ১৯১০ | ১৯১১ | ১৯১২ | ১৯১৩ | a | ইংরেজি Song Offerings ১৯১২, নোবেল ১৯১৩।
+35 | modern-literature | ‘আসাদের শার্ট’ কবিতার লেখক কে? | আল মাহমুদ | আব্দুল মান্নান সৈয়দ | অমিয় চক্রবর্তী | শামসুর রাহমান | d | ১৯৬৯ সালের ২০ জানুয়ারি নিহত আসাদকে নিয়ে।
+36 | parts-of-speech | Which of the following words is in singular form? | formulae | agenda | oases | radius | d | Plural: radii. The others are plurals of formula, agendum and oasis.
+37 | grammar-corrections | Choose the correct sentence: | All of it depend on you | All of it are depending on you | All of it depends on you | All of it are depended on you | c | ‘All of it’ is singular.
+38 | grammar-corrections | “A rolling stone gathers no moss.” The complex form of the sentence is- | Since a stone is rolling, it gathers no moss. | Though a stone rolls, it gathers no moss. | A stone what rolls gathers no moss. | A stone that rolls gathers no moss. | d | ‘Rolling’ becomes the adjective clause ‘that rolls’.
+39 | vocabulary | A chart was appended to the report. Here ‘appended’ means- | changed | removed | joined | shortened | c | Append = add at the end.
+40 | parts-of-speech | The mother sat vigilantly beside the sick baby. Here ‘vigilantly’ is- | a noun | an adverb | an adjective | none of the three | b | It says how she sat.
+41 | vocabulary | The new offer of job was alluring. Here ‘alluring’ means- | unexpected | tempting | disappointing | ordinary | b | Allure = attract strongly.
+44 | parts-of-speech | Education is enlightening. Here ‘enlightening’ is- | A gerund | A participle | An infinitive | A finite verb | b | It works as an adjective that describes ‘education’.
+45 | idioms-phrases | Choose the appropriate word: The family doesn't feel ____ going outing this season. | in | on | like | of | c | Feel like + -ing = want to.
+46 | grammar-corrections | Fill in the blank: I couldn't mend the computer myself, so I ____ at a shop. | had it mended | had it mend | did it mend | had mended | a | Causative: have + object + past participle.
+47 | parts-of-speech | Use the appropriate article: I saw ____ one-eyed man when I was walking on the road. | a | an | the | no article is needed | a | ‘One’ starts with a /w/ sound.
+48 | vocabulary | The word ‘omnivorous’ means- | eating all types of food | eating only fruits | eating only meat | eating grass and plants only | a | Omni = all. Carnivorous: meat; herbivorous: plants.
+49 | idioms-phrases | Complete the sentence: It's raining cats and dogs, so ____ | Watch out for falling animals. | Make sure you take an umbrella. | Keep your pets inside. | Keep the windows open. | b | The idiom means raining very heavily.
+50 | idioms-phrases | The phrase ‘Achilles' heel’ means- | A strong point | A weak point | A permanent solution | A serious idea | b | The only spot where the Greek hero could be hurt.
+51 | parts-of-speech | He worked with all sincerity. The phrase ‘with all sincerity’ is- | A noun phrase | An adjective phrase | An infinitive phrase | An adverbial phrase | d | It tells how he worked.
+52 | parts-of-speech | This is the book I lost. Here ‘I lost’ is- | A noun clause | An adverbial clause | An adjective clause | None of the three | c | (That) I lost describes the noun ‘book’.
+53 | synonyms-antonyms | Which do you think is the nearest in meaning to ‘proviso’? | sanction | substitute | stipulation | directive | c | A condition attached to an agreement.
+54 | idioms-phrases | Cassandra is a night owl, so she doesn't usually get up until about- | 11 a.m. | 11 p.m. | 7 a.m. | 7 p.m. | a | A night owl stays up late and wakes late.
+55 | synonyms-antonyms | Select the word that is the most closely opposite in meaning to DELETERIOUS: | toxic | spurious | harmless | lethal | c | Deleterious = harmful.
+56 | writers-works | “Gerontion” is a poem by- | T. S. Eliot | W. B. Yeats | Matthew Arnold | Robert Browning | a | A dramatic monologue of an old man, published in 1920.
+57 | writers-works | Fill in the blank. ‘____’ is Shakespeare’s last play. | As You Like It | Macbeth | The Tempest | Othello | c | Written about 1611, and the last he wrote alone.
+58 | writers-works | Who has written the poem “Elegy Written in a Country Churchyard”? | Thomas Gray | P. B. Shelley | Robert Frost | W. B. Yeats | a | Published in 1751.
+59 | writers-works | Who has written the play ‘Volpone’? | John Webster | Ben Jonson | Christopher Marlowe | William Shakespeare | b | A satire on greed; volpone is Italian for ‘sly fox’.
+60 | ages-quotations | Shakespeare composed much of his plays in what sort of verse? | Alliterative verse | Sonnet form | Iambic pentameter | Dactylic hexameter | c | Ten syllables with five beats; unrhymed, it is called blank verse.
+61 | ages-quotations | The repetition of beginning consonant sound is known as- | personification | onomatopoeia | alliteration | rhyme | c | As in ‘ruin seize thee, ruthless king’.
+62 | ages-quotations | Which of the following is not a poetic tradition? | The Epic | The Comic | The Occult | The Tragic | c | The occult is about magic and the supernatural, not a kind of poetry.
+63 | ages-quotations | What is a funny poem of five lines called? | Quartet | Limerick | Sextet | Haiku | b | It rhymes aabba and was made popular by Edward Lear.
+64 | writers-works | Who wrote ‘Biographia Literaria’? | Lord Byron | P. B. Shelley | S. T. Coleridge | Charles Lamb | c | A book of literary criticism (1817).
+65 | ages-quotations | Robert Browning was a ____ poet. | Romantic | Victorian | Modern | Elizabethan | b | He is the master of the dramatic monologue.
+66 | writers-works | Othello gave Desdemona ____ as a token of love. | Ring | Handkerchief | Pendant | Bangles | b | Iago uses the lost handkerchief to make Othello jealous.
+67 | writers-works | P. B. Shelley’s ‘Adonais’ is an elegy on the death of- | John Milton | S. T. Coleridge | John Keats | Lord Byron | c | Keats died in Rome in 1821, aged 25.
+68 | ages-quotations | The comparison of unlike things using the words like or as is known to be- | metaphor | simile | alliteration | personification | b | A metaphor makes the comparison without like or as.
+69 | ages-quotations | ‘Restoration period’ in English literature refers to- | 1560 | 1660 | 1760 | 1866 | b | Charles II was restored to the throne in 1660.
+70 | writers-works | ‘The Sun Also Rises’ is a novel written by- | Charles Dickens | Herman Melville | Ernest Hemingway | Thomas Hardy | c | A novel of the ‘Lost Generation’ (1926).
+71 | history-ancient-1947 | পূর্ববঙ্গ ও আসাম প্রদেশ গঠনকালে ব্রিটিশ ভারতের গভর্নর জেনারেল ও ভাইসরয় ছিলেন- | লর্ড রিপন | লর্ড কার্জন | লর্ড মিন্টো | লর্ড হার্ডিঞ্জ | b | বঙ্গভঙ্গ ১৯০৫; রদ ১৯১১, হার্ডিঞ্জের সময়।
+72 | language-liberation | ১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের প্রতীক ছিল- | ধানের শীষ | নৌকা | লাঙল | বাইসাইকেল | b | ২১ দফার ভিত্তিতে ২২৩টি মুসলিম আসনে জয়।
+73 | language-liberation | ঐতিহাসিক ৬-দফাকে কিসের সাথে তুলনা করা হয়? | বিল অব রাইটস | ম্যাগনাকার্টা | পিটিশন অব রাইটস | মুখ্য আইন | b | বাঙালির মুক্তির সনদ; ম্যাগনাকার্টা ১২১৫ সালের।
+74 | history-ancient-1947 | বাংলার প্রথম স্বাধীন নবাব কে? | নবাব সিরাজউদ্দৌলা | মুর্শিদ কুলী খান | ইলিয়াস শাহ | আলাউদ্দিন হুসেন শাহ | b | ১৭১৭ সাল থেকে; সিরাজ শেষ স্বাধীন নবাব।
+75 | economy-agriculture | আলুর একটি জাত- | ডায়মন্ড | রূপালী | ড্রামহেড | ব্রিশাইল | a | রূপালী তুলার, ড্রামহেড বাঁধাকপির, ব্রিশাইল ধানের জাত।
+76 | economy-agriculture | বাংলাদেশে সবচেয়ে বেশি উৎপাদিত হয়- | আউশ ধান | আমন ধান | বোরো ধান | ইরি ধান | c | মোট চালের অর্ধেকের বেশি আসে বোরো থেকে।
+77 | economy-agriculture | প্রধান বীজ উৎপাদনকারী সরকারি প্রতিষ্ঠান- | BARI | BRRI | BADC | BINA | c | কৃষি উন্নয়ন কর্পোরেশন; বাকিগুলো গবেষণা প্রতিষ্ঠান।
+78 | people-culture | ২০১১ সালের আদমশুমারি অনুযায়ী বাংলাদেশে নারী-পুরুষের অনুপাত- | ১০০ : ১০৬ | ১০০ : ১০০.৬ | ১০০ : ১০০.৩ | ১০০ : ১০০ | c | ২০২২ সালের জনশুমারিতে নারী বেশি: ১০০ নারীতে প্রায় ৯৮ পুরুষ।
+81 | people-culture | ২০১১ সালের আদমশুমারি অনুযায়ী বাংলাদেশে Household প্রতি জনসংখ্যা- | ৪.৪ জন | ৫.০ জন | ৫.৪ জন | ৫.৫ জন | a | ২০২২ সালে তা ৪.০ জন।
+84 | economy-agriculture | বাংলাদেশে তৈরি জাহাজ ‘স্টেলা মেরিস’ রপ্তানি হয়েছে- | ফিনল্যান্ডে | ডেনমার্কে | নরওয়েতে | সুইডেনে | b | ২০০৮ সালে আনন্দ শিপইয়ার্ডের প্রথম রপ্তানি।
+85 | bangladesh-geography | বেনাপোল স্থলবন্দর সংলগ্ন ভারতীয় স্থলবন্দর- | পেট্রাপোল | কৃষ্ণনগর | ডাউকি | মোহাদিপুর | a | ডাউকি তামাবিলের, মোহাদিপুর সোনামসজিদের ওপারে।
+86 | economy-agriculture | বাংলাদেশে সরকারি EPZ সংখ্যা- | ৬টি | ৮টি | ১০টি | ১২টি | b | প্রথমটি চট্টগ্রাম, ১৯৮৩।
+87 | economy-agriculture | বাংলাদেশে সবচেয়ে বেশি রপ্তানি করে- | চীন | ভারত | যুক্তরাজ্য | থাইল্যান্ড | a | আমদানির উৎসে চীন প্রথম, ভারত দ্বিতীয়।
+88 | economy-agriculture | বাংলাদেশের প্রথম মোবাইল ব্যাংকিং শুরু করে- | ব্র্যাক ব্যাংক | ডাচ-বাংলা ব্যাংক | এবি ব্যাংক | সোনালী ব্যাংক | b | মার্চ ২০১১, এখনকার ‘রকেট’।
+89 | government-politics | ট্যারিফ কমিশন কোন মন্ত্রণালয়ের অধীন? | বাণিজ্য মন্ত্রণালয় | অর্থ মন্ত্রণালয় | পরিকল্পনা মন্ত্রণালয় | শিল্প মন্ত্রণালয় | a | এখন নাম বাংলাদেশ ট্রেড অ্যান্ড ট্যারিফ কমিশন।
+90 | government-politics | বাংলাদেশের কোন জাতীয় সংসদে প্রধানমন্ত্রীর প্রশ্নোত্তর পর্ব চালু হয়? | প্রথম | দ্বিতীয় | সপ্তম | অষ্টম | c | সপ্তম সংসদ, ১৯৯৬-২০০১।
+91 | government-politics | মাত্র ১টি সংসদীয় আসন- | লক্ষ্মীপুর জেলায় | মেহেরপুর জেলায় | ঝালকাঠী জেলায় | রাঙামাটি জেলায় | d | তিন পার্বত্য জেলার প্রতিটিতে একটি আসন।
+92 | people-culture | বাংলাদেশের মুক্তিযুদ্ধের পটভূমিকায় নির্মিত ‘ধীরে বহে মেঘনা’ চলচ্চিত্রের নির্মাতা কে? | আলমগীর কবির | খান আতাউর রহমান | হুমায়ূন আহমেদ | সুভাষ দত্ত | a | মুক্তি ১৯৭৩।
+93 | government-politics | জাতীয় সংসদে ‘কাস্টিং ভোট’ কী? | সংসদ নেতার ভোট | হুইপের ভোট | স্পিকারের ভোট | রাষ্ট্রপতির ভোট | c | সমান ভোট হলে স্পিকার দেন (৭৫ অনুচ্ছেদ)।
+94 | government-politics | NILG এর পূর্ণরূপ- | National Information Legal Guide | National Institute of Local Government | National Identity Licence Guide | National Industrial League Group | b | স্থানীয় সরকার ইনস্টিটিউট, আগারগাঁও।
+95 | government-politics | বাংলাদেশ সিভিল সার্ভিসের ক্যাডার সংখ্যা- | ২৬ | ২৭ | ২৮ | ৩১ | a | ২০১৮ সালে ইকোনমিক ক্যাডার প্রশাসনে মিশে ২৬টি হয়।
+96 | constitution | সংবিধানের কোন অনুচ্ছেদে সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে? | ১৩০ | ১৩১ | ১৩৭ | ১৪০ | c | ১৪০ অনুচ্ছেদে কমিশনের দায়িত্ব।
+97 | bangladesh-geography | অবস্থান অনুসারে বাংলাদেশের টারশিয়ারি পাহাড়কে কত ভাগে ভাগ করা হয়? | ২ ভাগে | ৪ ভাগে | ৫ ভাগে | ৮ ভাগে | a | দক্ষিণ-পূর্বাঞ্চলের এবং উত্তর ও উত্তর-পূর্বাঞ্চলের পাহাড়।
+99 | language-liberation | বাংলাদেশে মর্যাদা অনুসারে ৩য় বীরত্বসূচক খেতাব- | বীরপ্রতীক | বীরশ্রেষ্ঠ | বীরউত্তম | বীরবিক্রম | d | ক্রম: বীরশ্রেষ্ঠ, বীরউত্তম, বীরবিক্রম, বীরপ্রতীক।
+100 | people-culture | ক্রিকেটে বাংলাদেশ টেস্ট মর্যাদা পায়- | ১৯৯৭ সালে | ১৯৯৯ সালে | ২০০১ সালে | ২০০০ সালে | d | ২৬ জুন ২০০০; ওয়ানডে মর্যাদা ১৯৯৭।
+101 | security-geopolitics | ‘কালাপানি’ কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড? | ভারত ও নেপাল | পাকিস্তান ও চীন | ভুটান ও ভারত | বাংলাদেশ ও ভারত | a | মহাকালী নদীর উৎস অঞ্চলে।
+102 | physical-geography | সলোমন দ্বীপপুঞ্জ কোন মহাসাগরে অবস্থিত? | ভারত মহাসাগর | প্রশান্ত মহাসাগর | আটলান্টিক মহাসাগর | আর্কটিক মহাসাগর | b | রাজধানী হোনিয়ারা।
+103 | security-geopolitics | চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কী? | তুর্কমেন | উইঘুর | তাজিক | কাজাখ | b | তুর্কি-ভাষী।
+104 | network-internet | সম্প্রতি (২০১৬) ভারত Google-কে নিচের কোন প্রোগ্রামের জন্য ছবি তোলা থেকে বিরত করে? | Google Earth | Street View | Road Image | Google Map | b | নিরাপত্তার কারণে; ২০২২ সালে সেবাটি চালু হয়।
+105 | security-geopolitics | সংবিধান অনুযায়ী মিয়ানমারের সংসদে কত শতাংশ আসন অনির্বাচিত সামরিক বাহিনীর সদস্যদের জন্য সংরক্ষিত থাকবে? | ২৫% | ৩৫% | ৪৫% | ৫৫% | a | ২০০৮ সালের সংবিধান।
+106 | environment-diplomacy | নিম্নের কোনটি গ্রিন হাউজ গ্যাস নয়? | নাইট্রাস অক্সাইড | কার্বন ডাই-অক্সাইড | অক্সিজেন | মিথেন | c | অক্সিজেন ও নাইট্রোজেন তাপ ধরে রাখে না।
+107 | environment-diplomacy | জাতিসংঘের পরিবেশ বিষয়ক সংস্থা (UNEP) ও জলবায়ু বিষয়ক সংস্থা (WMO) এর মিলিত উদ্যোগে প্রতিষ্ঠা লাভ করে- | IPCC | COP 21 | Green Peace | Sierra Club | a | ১৯৮৮ সালে।
+108 | organizations | World Development Report নিম্নের কোন সংস্থাটির বার্ষিক প্রকাশনা? | UNDP | World Bank | IMF | BRICS | b | UNDP এর প্রকাশনা Human Development Report।
+109 | organizations | IMF-এর সদর দপ্তর অবস্থিত- | ওয়াশিংটন ডিসি | নিউইয়র্ক | জেনেভা | রোম | a | বিশ্বব্যাংকও ওয়াশিংটনে।
+110 | organizations | বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে? | IFC | IBRD | MIGA | ICSID | a | International Finance Corporation, ১৯৫৬।
+112 | organizations | জাতিসংঘের স্থায়ী সদস্য: | জাপান, জার্মান, ফ্রান্স, ব্রিটেন, কানাডা, যুক্তরাষ্ট্র | ফ্রান্স, রাশিয়া, যুক্তরাষ্ট্র, ব্রিটেন, চীন | যুক্তরাষ্ট্র, জার্মানি, ব্রিটেন, ব্রাজিল, চীন, নাইজেরিয়া | উত্তর কোরিয়া, পাকিস্তান, ভারত, ইসরায়েল, চীন | b | নিরাপত্তা পরিষদের পাঁচ স্থায়ী সদস্যের ভেটো ক্ষমতা আছে।
+113 | environment-diplomacy | ‘Law of the Sea Convention’ অনুযায়ী উপকূল থেকে কত দূরত্ব পর্যন্ত Exclusive Economic Zone হিসেবে গণ্য? | ২২ নটিক্যাল মাইল | ৪৪ নটিক্যাল মাইল | ২০০ নটিক্যাল মাইল | ৩৭০ নটিক্যাল মাইল | c | ২০০ নটিক্যাল মাইল প্রায় ৩৭০ কিলোমিটার; ৩৭০ সংখ্যাটি তাই ফাঁদ।
+114 | security-geopolitics | ইরানের সঙ্গে পারমাণবিক চুক্তি যা Joint Comprehensive Plan of Action নামে পরিচিত তা সই হয়- | ২ এপ্রিল ২০১৫ | ১৪ জুলাই ২০১৫ | ২৪ সেপ্টেম্বর ২০১৪ | ১০ ডিসেম্বর ২০১৩ | b | ভিয়েনায় ইরান ও P5+1 দেশগুলোর মধ্যে; যুক্তরাষ্ট্র ২০১৮ সালে বেরিয়ে যায়।
+115 | environment-diplomacy | ‘গ্রিনপিস’ যাত্রা শুরু করে- | ১৯৪৫ | ২০১১ | ২০১৩ | ১৯৭১ | d | কানাডায় শুরু, সদর দপ্তর আমস্টারডাম; পরিবেশবাদী সংগঠন।
+116 | world-history | ‘Black Lives Matter’ কী? | একটি গ্রন্থের নাম | একটি পানীয় | বর্ণবাদ বিরোধী আন্দোলন | একটি NGO | c | ২০১৩ সালে যুক্তরাষ্ট্রে শুরু, ২০২০ সালে জর্জ ফ্লয়েড হত্যার পর বিশ্বজুড়ে ছড়ায়।
+118 | security-geopolitics | কোনটি নিরস্ত্রীকরণের সঙ্গে সম্পৃক্ত নয়? | NATO | SALT | NPT | CTBT | a | NATO সামরিক জোট; বাকিগুলো অস্ত্র সীমিতকরণ বা পরীক্ষা নিষিদ্ধের চুক্তি।
+120 | organizations | SDR (Special Drawing Rights) সুবিধা প্রবর্তনের জন্য কত সালে IMF এর গঠনতন্ত্র সংশোধন করা হয়েছিল? | ১৯৬৯ | ১৯৭১ | ১৯৭৫ | ১৯৭৮ | a | SDR ঝুড়ির মুদ্রা: ডলার, ইউরো, ইউয়ান, ইয়েন ও পাউন্ড।
+121 | bangladesh-geography | বাংলাদেশের নিম্নলিখিত জেলাসমূহের মধ্যে কোন জেলায় নিচু ভূমির (Low land) পরিমাণ সবচেয়ে বেশি? | হবিগঞ্জ | গোপালগঞ্জ | কিশোরগঞ্জ | মুন্সীগঞ্জ | c | কিশোরগঞ্জের বড় অংশ হাওর এলাকা।
+123 | environment-disaster | বাংলাদেশের কোন অঞ্চল বেশি খরাপ্রবণ? | উত্তর-পূর্ব অঞ্চল | উত্তর-পশ্চিম অঞ্চল | দক্ষিণ-পশ্চিম অঞ্চল | দক্ষিণ-পূর্ব অঞ্চল | b | রাজশাহী, চাঁপাইনবাবগঞ্জ, নওগাঁসহ বরেন্দ্র এলাকা।
+125 | bangladesh-geography | বাংলাদেশে বার্ষিক সর্বোচ্চ গড় বৃষ্টিপাত নিচের কোন স্টেশনে রেকর্ড করা হয়? | সিলেট | টেকনাফ | কক্সবাজার | সন্দ্বীপ | a | সবচেয়ে বেশি সিলেটের লালাখালে, সবচেয়ে কম নাটোরের লালপুরে।
+126 | physical-geography | নিম্নের কোন নিয়ামকটি একটি অঞ্চলের বা দেশের জলবায়ু নির্ধারণ করে না? | অক্ষরেখা | দ্রাঘিমারেখা | উচ্চতা | সমুদ্রস্রোত | b | দ্রাঘিমা সময় ঠিক করে, জলবায়ু নয়।
+129 | environment-disaster | কোন পর্যায়ে দুর্যোগের ক্ষতি মূল্যায়ন করা হয়? | উদ্ধার পর্যায়ে | প্রভাব পর্যায়ে | সতর্কতা পর্যায়ে | পুনর্বাসন পর্যায়ে | d | ক্ষতির হিসাব করেই পুনর্নির্মাণের পরিকল্পনা হয়।
+130 | environment-disaster | নিম্নের কোন দুর্যোগটি বাংলাদেশের জনগণের জীবিকা পরিবর্তনের ক্ষেত্রে দীর্ঘস্থায়ী প্রভাব ফেলতে পারে? | ভূমিকম্প | সমুদ্রের জলস্তরের বৃদ্ধি (Sea level rise) | ঘূর্ণিঝড় ও জলোচ্ছ্বাস | খরা বা বন্যা | b | লবণাক্ততা ও স্থায়ী প্লাবনে কৃষিজমি ও বসতি হারিয়ে পেশা বদলাতে হয়।
+131 | physics | আকাশে রংধনু সৃষ্টির কারণ- | ধূলিকণা | বায়ুস্তর | বৃষ্টির কণা | অতিবেগুনি রশ্মি | c | বৃষ্টির ফোঁটা প্রিজমের মতো কাজ করে; রংধনু সব সময় সূর্যের বিপরীত দিকে দেখা যায়।
+132 | biology | ইস্টের সংশ্লিষ্টতা নেই কোন শিল্পে? | মদ্য শিল্পে (Wine industry) | রুটি শিল্পে (Bakery) | সাইট্রিক এসিড উৎপাদন | এক কোষীয় প্রোটিন (Single-cell protein) তৈরিতে | c | সাইট্রিক এসিড তৈরি হয় Aspergillus niger ছত্রাক দিয়ে।
+133 | physics | চন্দ্রে কোনো বস্তুর ওজন পৃথিবীর ওজনের- | দশ ভাগের একভাগ | ছয় ভাগের একভাগ | তিন ভাগের একভাগ | চার ভাগের একভাগ | b | চাঁদের অভিকর্ষজ ত্বরণ পৃথিবীর প্রায় ১/৬; ভর একই থাকে।
+134 | biology | মানবদেহে রোগ প্রতিরোধে প্রাথমিক প্রতিরক্ষাস্তরের (First line of defence) অন্তর্ভুক্ত নয় কোনটি? | লাইসোজাইম (Lysozyme) | গ্যাস্ট্রিক জুস (Gastric juice) | সিলিয়া (Cilia) | লিম্ফোসাইট (Lymphocytes) | d | ত্বক, অশ্রু, সিলিয়া ও পাকস্থলীর এসিড প্রথম স্তর; লিম্ফোসাইট তৃতীয় স্তরের শ্বেতকণিকা।
+135 | biology | নিচের কোনটি ভাইরাসের (Virus) জন্য সত্য নয়? | ডিএনএ বা আরএনএ থাকে | শুধুমাত্র জীবদেহের অভ্যন্তরে সংখ্যাবৃদ্ধি করে | স্ফটিক দানায় রূপান্তর (Crystallization) | রাইবোজোম (Ribosome) থাকে | d | ভাইরাস অকোষীয়, তাই রাইবোজোম নেই; প্রোটিন বানাতে পোষক কোষের ওপর নির্ভর করে।
+136 | physics | তাপ ইঞ্জিনের কাজ (Heat Engine)- | যান্ত্রিকশক্তিকে তাপশক্তিতে রূপান্তর | তাপশক্তিকে যান্ত্রিকশক্তিতে রূপান্তর | বিদ্যুৎশক্তিকে যান্ত্রিকশক্তিতে রূপান্তর | তাপশক্তিকে বিদ্যুৎশক্তিতে রূপান্তর | b | যেমন পেট্রল ও ডিজেল ইঞ্জিন।
+137 | physics | শূন্য মাধ্যমে শব্দের বেগ কত? | ২৮০ m/s | ০ | ৩৩২ m/s | ১১২০ m/s | b | শব্দ চলতে মাধ্যম লাগে; ০° সেলসিয়াসে বাতাসে বেগ ৩৩২ m/s।
+138 | biology | দৈনিক খাদ্য তালিকায় সামুদ্রিক মাছ/শৈবালের অন্তর্ভুক্তি কোন রোগের প্রাদুর্ভাব কমাতে সাহায্য করবে? | হাইপো-থাইরয়ডিজম (Hypothyroidism) | রাতকানা | এনিমিয়া | কোয়াশিয়রকর (Kwashiorkor) | a | সামুদ্রিক খাবারের আয়োডিন থেকে থাইরক্সিন হরমোন তৈরি হয়।
+139 | environment-disaster | গ্রিনহাউজ কী? | কাচের তৈরি ঘর | সবুজ আলোর আলোকিত ঘর | সবুজ ভবনের নাম | সবুজ গাছপালা | a | শীতপ্রধান দেশে তাপ ধরে রেখে গাছ বাঁচানোর ঘর; সেখান থেকেই ‘গ্রিনহাউস প্রভাব’ নাম।
+140 | chemistry | কোনটি জারক পদার্থ নয়? | হাইড্রোজেন | অক্সিজেন | ক্লোরিন | ব্রোমিন | a | হাইড্রোজেন ইলেকট্রন দেয়, তাই বিজারক।
+141 | physics | নিউক্লিয়াসের বিভাজনকে কী বলা হয়? | ফিশন | মেসন | ফিউশন | ফিউশন ও মেসন | a | পারমাণবিক চুল্লিতে ফিশন, সূর্যে ফিউশন (সংযোজন)।
+142 | environment-diplomacy | ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়? | আফ্রিকার জোহানেসবার্গে | ব্রাজিলের রিও ডি জেনিরোতে | ইতালির রোমে | যুক্তরাষ্ট্রের ওয়াশিংটন ডিসিতে | b | জুন ১৯৯২; ফল এজেন্ডা ২১, UNFCCC ও জীববৈচিত্র্য সনদ।
+143 | physics | বস্তুর ওজন কোথায় সবচেয়ে বেশি? | মেরু অঞ্চলে | বিষুব অঞ্চলে | পাহাড়ের ওপর | পৃথিবীর কেন্দ্রে | a | মেরু পৃথিবীর কেন্দ্রের বেশি কাছে, তাই g বেশি; কেন্দ্রে ওজন শূন্য।
+146 | hardware | কম্পিউটার সিপিইউ (CPU)-এর কোন অংশ গাণিতিক সিদ্ধান্ত গ্রহণের কাজ করে? | এ.এল.ইউ (ALU) | কন্ট্রোল ইউনিট (Control unit) | রেজিস্টার সেট (Register set) | কোনটিই নয় | a | Arithmetic Logic Unit হিসাব ও তুলনা করে; কন্ট্রোল ইউনিট নির্দেশ চালায়।
+147 | number-systems | “একটি ২ (দুই) ইনপুট লজিক গেটের আউটপুট ০ হবে, যদি এর ইনপুটগুলো সমান হয়।” এই উক্তিটি কোন গেটের জন্য সত্য? | AND | NOR | Ex-OR | OR | c | XOR ইনপুট ভিন্ন হলে 1, একই হলে 0।
+148 | software-database | কোনটি অপারেটিং সিস্টেম নয়? | C | DOS | CP/M | XENIX | a | C একটি প্রোগ্রামিং ভাষা।
+149 | network-internet | ক্লাউড সার্ভার নিচের কোনটিতে সবচেয়ে ভালো বর্ণনা করা সম্ভব? | নেটওয়ার্কের মাধ্যমে যুক্ত একাধিক কম্পিউটার সার্ভার | একটি বিশাল ক্ষমতা সম্পন্ন কম্পিউটার সার্ভার | ব্যবহারকারীর চাহিদা অনুযায়ী কম্পিউটিং সেবা দেয়া | উপরের কোনোটিই নয় | c | On-demand সেবা ও Pay as you go ক্লাউডের মূল বৈশিষ্ট্য।
+150 | network-internet | IPv6 এড্রেস কত বিটের? | ১২৮ | ৩২ | ১২ | ৬ | a | IPv4 ৩২ বিটের।
+151 | hardware | নিচের কোনটি ইনপুট ডিভাইস? | OMR | COM | Plotter | Monitor | a | Optical Mark Reader বৃত্ত ভরাট করা উত্তরপত্র পড়ে; COM মানে Computer Output Microfilm।
+152 | number-systems | ইউনিকোডের মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়? | ২৫৬টি | ৪০৯৬টি | ৬৫৫৩৬টি | ৪২৯৪৯৬৭২৯৬টি | c | ১৬ বিট ধরে ২¹⁶ = ৬৫,৫৩৬। এখনকার ইউনিকোডে সীমা আরও বড়।
+153 | software-database | এনড্রয়েড অপারেটিং সিস্টেমের ক্ষেত্রে নিচের কোনটি সঠিক? | এটির নির্মাতা গুগল | এটি লিনাক্স (Linux) কার্নেল নির্ভর | এটি প্রধানত টাচস্ক্রিন মোবাইল ডিভাইসের জন্য তৈরি | উপরের সবগুলো সঠিক | d | অ্যান্ড্রয়েড ইনক. ২০০৫ সালে গুগল কিনে নেয়।
+155 | hardware | EDSAC কম্পিউটার-এ ডাটা সংরক্ষণের জন্য কী ধরনের মেমোরি ব্যবহৃত হতো? | RAM | ROM | Mercury Delay Lines | Registors | c | কেমব্রিজে মরিস উইলকসের দল ১৯৪৯ সালে তৈরি করে।
+156 | network-internet | ই-কমার্স সাইট amazon.com কত সালে প্রতিষ্ঠিত হয়? | ১৯৯০ সালে | ১৯৮৮ সালে | ১৯৯৪ সালে | ১৯৯৮ সালে | c | প্রতিষ্ঠাতা জেফ বেজোস; শুরু অনলাইন বইয়ের দোকান হিসেবে।
+157 | network-internet | ই-মেইল আদান প্রদানে ব্যবহৃত SMTP-এর পূর্ণরূপ কী? | Simple Message Transmission Protocol | Strategic Mail Transfer Protocol | Strategic Mail Transmission Protocol | Simple Mail Transfer Protocol | d | পাঠানোর কাজে ব্যবহৃত হয়।
+159 | software-database | Push এবং Pop নিচের কার সাথে সম্পর্কিত? | Queue | Stack | Union | Array | b | Push স্ট্যাকের ওপরে রাখে, Pop ওপর থেকে তোলে (LIFO)।
+161 | arithmetic | 261টি আম তিন ভাইয়ের মধ্যে 1/3 : 1/5 : 1/9 অনুপাতে ভাগ করে দিলে প্রথম ভাই কতটি আম পাবে? | 45 | 81 | 90 | 135 | d | 45 দিয়ে গুণে 15 : 9 : 5, যোগফল 29; 261 × 15/29 = 135।
+162 | arithmetic | 10% মুনাফায় 3000 টাকা এবং 8% মুনাফায় 2000 টাকা বিনিয়োগ করলে মোট মূলধনের উপর গড়ে শতকরা কত হারে মুনাফা পাওয়া যাবে? | 9% | 9.2% | 8% | 8.2% | b | মুনাফা 300 + 160 = 460; 460/5000 = 9.2%। সরল গড় 9% হলো ফাঁদ।
+163 | arithmetic | 100 টাকায় 10টি ডিম কিনে 100 টাকায় 8টি ডিম বিক্রয় করলে শতকরা লাভ কত হবে? | 16% | 20% | 25% | 28% | c | ক্রয় 10, বিক্রয় 12.5; লাভ 2.5/10 = 25%।
+164 | algebra | x² − 3x + 1 = 0 হলে (x² − 1/x²) এর মান- | 5√3 | 3√5 | 4√5 | 6√5 | b | x + 1/x = 3, x − 1/x = √(9 − 4) = √5; গুণফল 3√5।
+165 | algebra | x² − 5x + 6 < 0 হলে- | 2 < x < 3 | −3 < x < −2 | x < 2 | x < 3 | a | (x − 2)(x − 3) < 0 শুধু দুই মূলের মাঝে।
+166 | arithmetic | দুই অংকবিশিষ্ট একটি সংখ্যা, অংকদ্বয়ের স্থান বিনিময়ের ফলে 54 বৃদ্ধি পায়। অংক দুটির যোগফল 12 হলে সংখ্যাটি কত? | 57 | 75 | 39 | 93 | c | 93 − 39 = 54 এবং 3 + 9 = 12।
+167 | algebra | logₓ(3/2) = −½ হলে, x-এর মান- | 4/9 | 9/4 | √3/2 | √(2/3) | a | x^(−1/2) = 3/2, √x = 2/3, x = 4/9।
+168 | series-progressions | একটি সমান্তর অনুক্রমে সাধারণ অন্তর 10 এবং 6-তম পদটি 52 হলে 15-তম পদটি- | 140 | 142 | 148 | 150 | b | 6-তম থেকে 15-তম: 9 ধাপ; 52 + 90 = 142।
+169 | series-progressions | একটি গুণোত্তর অনুক্রমে তৃতীয় পদটি 20 এবং ষষ্ঠ পদটি 160 হলে প্রথম পদটি- | 5 | 10 | 12 | 8 | a | r³ = 8, r = 2; a × 4 = 20।
+170 | geometry | 17 সে.মি., 15 সে.মি., 8 সে.মি. বাহু বিশিষ্ট ত্রিভুজটি হবে- | সমবাহু | সমদ্বিবাহু | সমকোণী | স্থূলকোণী | c | 8² + 15² = 289 = 17²।
+171 | geometry | একটি আয়তক্ষেত্রের কর্ণের দৈর্ঘ্য 15 মি. এবং প্রস্থ 10 মি. হলে আয়তক্ষেত্রের ক্ষেত্রফল কত বর্গমিটার? | 35√5 | 40√5 | 45√5 | 50√5 | d | দৈর্ঘ্য √(225 − 100) = 5√5; ক্ষেত্রফল 10 × 5√5।
+172 | geometry | 13 সে.মি. ব্যাসার্ধ বিশিষ্ট বৃত্তের একটি জ্যা-এর দৈর্ঘ্য 24 সে.মি. হলে কেন্দ্র থেকে উক্ত জ্যা-এর লম্ব দূরত্ব কত সে.মি.? | 3 | 4 | 5 | 6 | c | √(13² − 12²) = 5।
+174 | sets-probability | 10টি জিনিসের মধ্যে 2টি এক জাতীয় এবং বাকিগুলো ভিন্ন ভিন্ন জিনিস। ঐ জিনিসগুলো থেকে প্রতিবারে 5টি নিয়ে কত প্রকারে বাছাই করা যায়? | 170 | 182 | 190 | 192 | b | এক জাতীয় 0, 1 বা 2টি: ⁸C₅ + ⁸C₄ + ⁸C₃ = 56 + 70 + 56।
+175 | sets-probability | একটি থলিতে 6টি নীল বল, 8টি সাদা বল এবং 10টি কালো বল আছে। দৈবভাবে একটি বল তুললে সেটি সাদা না হবার সম্ভাবনা কত? | 2/3 | 1/3 | 3/4 | 1/4 | a | সাদা 8/24 = 1/3, তাই না হওয়ার সম্ভাবনা 2/3।
+179 | problem-solving | ৫-এর কত শতাংশ ৭ হবে? | ৪০ | ১২৫ | ৯০ | ১৪০ | d | ৭/৫ × ১০০ = ১৪০।
+180 | problem-solving | ০.৪ × ০.০২ × ০.০৮ = ? | ০.৬৪ | ০.০৬৪ | .০০০৬৪ | ৬.৪০ | c | ৪ × ২ × ৮ = ৬৪, দশমিকের পর মোট ৫ ঘর।
+182 | verbal-reasoning | Telephone : Cable :: Radio : ? | Microphone | Wireless | Electricity | Wire | b | টেলিফোনের সংকেত যায় তারে, রেডিওর যায় বেতারে।
+183 | problem-solving | ২০০৯ সালের ২৮ আগস্ট শুক্রবার ছিল। ঐ বছরের ১ অক্টোবর কী বার ছিল? | বুধবার | বৃহস্পতিবার | শুক্রবার | শনিবার | b | ৩ + ৩০ + ১ = ৩৪ দিন; ৩৪ ÷ ৭ এ ভাগশেষ ৬।
+184 | geometry | কোনো বৃত্তের ব্যাসার্ধ যদি 20% কমে, তবে উক্ত বৃত্তের ক্ষেত্রফল কত % কমবে? | 10% | 20% | 36% | 40% | c | 0.8² = 0.64, অর্থাৎ 36% কম।
+185 | verbal-reasoning | Find out the correct synonym of ‘TENUOUS’- | Vital | Thin | Careful | Dangerous | b | Tenuous = thin, weak, as in ‘a tenuous link’.
+187 | verbal-reasoning | কোন বানানটি শুদ্ধ? | Achievment | Acheivment | Achievement | Achevement | c | i before e; achieve + ment।
+188 | coding-spatial | If LOYAL is coded as ‘JOWAJ’, then PRONE is coded as- | QRPNF | NRMND | ORNMG | NRMNC | d | ১ম, ৩য় ও ৫ম বর্ণ দুই ঘর পেছায়: P→N, O→M, E→C; R ও N একই থাকে।
+191 | values-ethics | একজন যোগ্য প্রশাসক ও ব্যবস্থাপকের অত্যাবশ্যকীয় মৌলিক গুণাবলির মধ্যে শ্রেষ্ঠ গুণ কোনটি? | দায়িত্বশীলতা | নৈতিকতা | দক্ষতা | সরলতা | b | নৈতিকতা থাকলে দায়িত্ব, দক্ষতা ও ক্ষমতার ঠিক ব্যবহার হয়।
+192 | values-ethics | আমাদের চিরন্তন মূল্যবোধ কোনটি? | সত্য ও ন্যায় | স্বার্থকতা | শঠতা | অসহিষ্ণুতা | a | সত্য ও ন্যায় সব সমাজে ও সব কালে স্বীকৃত।
+193 | good-governance | রাষ্ট্রের চতুর্থ স্তম্ভ কাকে বলা হয়? | রাজনীতি | বুদ্ধিজীবী সম্প্রদায় | সংবাদ মাধ্যম | যুবশক্তি | c | আইন, শাসন ও বিচার বিভাগের পর Fourth Estate।
+194 | good-governance | সরকারি সিদ্ধান্ত প্রণয়নে কোন মূল্যবোধটি গুরুত্বপূর্ণ নয়? | বিশ্বস্ততা | সৃজনশীলতা | নিরপেক্ষতা | জবাবদিহিতা | b | সৃজনশীলতা কাজে লাগে, তবে সিদ্ধান্তের ন্যায্যতা নির্ভর করে বাকি তিনটির ওপর।
+195 | good-governance | UNDP সুশাসন নিশ্চিতকরণে কয়টি উপাদান উল্লেখ করেছে? | ৬টি | ৭টি | ৮টি | ৯টি | d | অংশগ্রহণ, আইনের শাসন, স্বচ্ছতা, সংবেদনশীলতা, ঐকমত্য, সমতা, কার্যকারিতা ও দক্ষতা, জবাবদিহি, কৌশলগত লক্ষ্য।
+197 | values-ethics | সরকারি চাকরিতে সততার মাপকাঠি কী? | যথা সময়ে অফিসে আগমন ও অফিস ত্যাগ করা | দাপ্তরিক কাজে কোনো অবৈধ সুবিধা গ্রহণ না করা | নির্মোহ ও নিরপেক্ষভাবে অর্পিত দায়িত্ব যথাবিধি সম্পন্ন করা | ঊর্ধ্বতন কর্তৃপক্ষের যে কোনো নির্দেশ প্রতিপালন করা | c | সততা শুধু ঘুষ না নেওয়া নয়; নিরপেক্ষ দায়িত্ব পালন সবচেয়ে পূর্ণ সংজ্ঞা।
+198 | values-ethics | নৈতিক শক্তির প্রধান উপাদান কী? | সততা ও নিষ্ঠা | কর্তব্যপরায়ণতা | মায়া ও মমতা | উদারতা | a | সততা ও নিষ্ঠা থেকেই অন্য গুণ জোর পায়।
+199 | good-governance | “সুশাসন বলতে রাষ্ট্রের সঙ্গে সুশীল সমাজের, সরকারের সঙ্গে শাসিত জনগণের, শাসকের সঙ্গে শাসিতের সম্পর্ক বোঝায়।” উক্তিটি কার? | এরিস্টটল | জন স্টুয়ার্ট মিল | ম্যাককরনী | মেকিয়াভেলি | c | ম্যাককরনীর (McCorney) বহুল উদ্ধৃত সংজ্ঞা।

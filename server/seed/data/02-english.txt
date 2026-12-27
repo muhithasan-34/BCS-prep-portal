@@ -1,0 +1,207 @@
+@topic parts-of-speech | Parts of Speech and Prepositions | Part I: Noun, Determiner, Pronoun, Verb, Modals, Adjective, Adverb, Preposition, Conjunction
+@guide শব্দের শেষ অংশ দেখে part of speech অনুমান করুন, তবে বাক্যে শব্দটি কী কাজ করছে সেটিই চূড়ান্ত। Appropriate preposition প্রতিদিন ১০টি করে মুখস্থ রাখুন।
+@point -tion, -ness, -ity হলে সাধারণত noun; -ous, -ful, -ive হলে adjective
+@point linking verb-এর পরে adjective বসে, adverb নয়: The food smells good
+@point abide by, adhere to, comply with: এ ধরনের জোড়া প্রায় প্রতি পরীক্ষায় আসে
+@set Which preposition correctly follows the word: ‘{k} ____’? | - | The correct form is ‘{k} {a}’.
+comply | with | He must comply with the rules.
+abide | by | Abide by the law.
+deprive someone | of | They deprived him of his rights.
+insist | on | She insisted on going.
+adhere | to | Adhere to the plan.
+abstain | from | Abstain from smoking.
+look forward | to | It is followed by a gerund: look forward to meeting you.
+prefer tea | to | prefer A to B, not ‘than’.
+accused | of | He was accused of theft.
+congratulate someone | on | I congratulate you on your success.
+prohibit someone | from | prohibit someone from doing something.
+confident | of | I am confident of success.
+@mcq
+Which word is a noun? | Honesty | Honest | Honestly | Dishonest | ‘-ty’ forms an abstract noun from the adjective ‘honest’.
+Which word is an adjective? | Beautiful | Beauty | Beautify | Beautifully | ‘-ful’ forms an adjective; ‘beautify’ is a verb.
+What is the verb form of ‘danger’? | Endanger | Dangerous | Dangerously | Dangered | ‘Endanger’ means to put at risk.
+What is the noun form of ‘decide’? | Decision | Decisive | Decidedly | Decidable | He took a firm decision.
+In ‘The rose smells sweet’, the verb ‘smells’ is a — | linking verb | transitive verb | modal verb | causative verb | It links the subject to the adjective ‘sweet’.
+In ‘He runs fast’, ‘fast’ is an — | adverb | adjective | noun | interjection | It modifies the verb ‘runs’.
+In ‘He is a fast runner’, ‘fast’ is an — | adjective | adverb | noun | verb | It modifies the noun ‘runner’.
+What kind of noun is ‘team’? | Collective | Proper | Material | Abstract | It names a group taken as one unit.
+What kind of noun is ‘water’? | Material | Collective | Proper | Abstract | It names a substance and is normally uncountable.
+In ‘Swimming is good exercise’, ‘Swimming’ is a — | gerund | present participle | finite verb | adverb | It is a verb form with -ing acting as a noun (subject).
+In ‘A barking dog seldom bites’, ‘barking’ is a — | participle | gerund | infinitive | finite verb | It works as an adjective describing ‘dog’.
+Which is the feminine form of ‘fox’? | Vixen | Doe | Mare | Ewe | Doe (deer), mare (horse), ewe (sheep).
+What is the plural of ‘criterion’? | Criteria | Criterions | Criterias | Criterium | It keeps the Greek plural ending.
+Which is the correct plural of ‘ox’? | Oxen | Oxes | Oxs | Ox | An old English plural in -en, like children.
+Which word is always plural in form and use? | Scissors | News | Physics | Economics | News, physics and economics take singular verbs.
+In ‘Neither he nor I ____ present’, choose the correct verb. | am | is | are | were being | With neither…nor, the verb agrees with the nearer subject ‘I’.
+‘Although’ is a — | conjunction | preposition | pronoun | adjective | It joins a subordinate clause to a main clause.
+He ____ be at home; the lights are on. (deduction) | must | need | dare | used to | ‘Must’ expresses strong logical deduction.
+
+@topic idioms-phrases | Idioms, Phrases and Phrasal Verbs | Part I: Idioms and Phrases, Phrasal Verbs
+@guide শব্দে শব্দে অনুবাদ করবেন না। প্রতিটি idiom দিয়ে একটি করে নিজের বাক্য লিখুন, তাহলে অর্থ মনে থাকে।
+@point একই ধরনের ছবি থেকে গুচ্ছ করুন: white elephant, black sheep, red tape
+@point phrasal verb-এ particle বদলালে অর্থ বদলায়: put off, put up with, put out
+@point meaning থেকে idiom এবং idiom থেকে meaning দুইভাবেই অনুশীলন করুন
+@set What does ‘{k}’ mean? | Which expression means ‘{a}’? | ‘{k}’ means {a}.
+white elephant | a costly but useless possession | It needs more upkeep than it is worth.
+a bolt from the blue | a complete surprise |
+bread and butter | means of livelihood |
+red tape | excessive official formality |
+black sheep | a disgrace to the family or group |
+to break the ice | to ease the tension at a first meeting |
+to call a spade a spade | to speak plainly |
+at sixes and sevens | in disorder |
+to burn the midnight oil | to study or work late at night |
+a red letter day | a memorable day |
+to let the cat out of the bag | to reveal a secret |
+to beat about the bush | to avoid the main point |
+once in a blue moon | very rarely |
+an apple of discord | a cause of quarrel |
+Achilles’ heel | a point of weakness |
+to cry over spilt milk | to regret what cannot be undone |
+@set What is the meaning of the phrasal verb ‘{k}’? | - | ‘{k}’ means to {a}.
+put off | postpone |
+put up with | tolerate |
+call on | visit |
+give in | surrender |
+look into | investigate |
+turn down | reject |
+bring up | raise a child |
+get over | recover from |
+
+@topic vocabulary | Vocabulary: Synonyms, Antonyms and Spelling | Part I: Words, Meanings, Synonyms, Antonyms, Spelling, Prefixes and Suffixes
+@guide root, prefix ও suffix দিয়ে শব্দ শিখুন। প্রতিদিন ১৫টি শব্দ, সপ্তাহে একদিন শুধু রিভিশন।
+@point bene = ভালো, mal = খারাপ, omni = সব, loqu = কথা
+@point spelling-এ double letter মনে রাখুন: accommodate, committee, occurrence
+@point antonym-এর প্রশ্নে অপশনে synonym দিয়ে ফাঁদ পাতা হয়, প্রশ্নটি দুইবার পড়ুন
+@set Choose the synonym of ‘{k}’. | - | ‘{k}’ is close in meaning to ‘{a}’.
+Candid | Frank |
+Benevolent | Kind |
+Diligent | Hardworking |
+Ephemeral | Short-lived |
+Obsolete | Outdated |
+Lucid | Clear |
+Meticulous | Very careful |
+Augment | Increase |
+Reluctant | Unwilling |
+Adversary | Opponent |
+Vigilant | Watchful |
+Prudent | Wise |
+@set Choose the antonym of ‘{k}’. | - | ‘{k}’ is the opposite of ‘{a}’.
+Transparent | Opaque |
+Expand | Contract |
+Optimistic | Pessimistic |
+Humble | Arrogant |
+Scarcity | Abundance |
+Genuine | Counterfeit |
+Hostile | Friendly |
+Permanent | Temporary |
+Victory | Defeat |
+Shallow | Deep |
+@mcq
+Choose the correct spelling. | Accommodate | Acommodate | Accomodate | Acomodate | Double c and double m.
+Choose the correct spelling. | Committee | Comittee | Commitee | Comitee | Double m, double t, double e.
+Choose the correct spelling. | Lieutenant | Leiutenant | Lieutenent | Leutenant | Remember it as lieu + tenant.
+Choose the correct spelling. | Embarrass | Embarass | Embarras | Embaras | Double r and double s.
+Choose the correct spelling. | Occurrence | Occurence | Ocurrence | Occurrance | Double c, double r, ending in -ence.
+Choose the correct spelling. | Bureaucracy | Buraeucracy | Beaurocracy | Bureacracy | bureau + cracy.
+Which prefix makes the opposite of ‘legal’? | il- | im- | ir- | dis- | illegal: the prefix becomes il- before l.
+Which prefix makes the opposite of ‘regular’? | ir- | il- | im- | un- | irregular: the prefix becomes ir- before r.
+
+@topic grammar-corrections | Clauses, Corrections and Transformation | Part I: Clauses, Corrections, Sentences and Transformations
+@guide আগে subject-verb agreement, conditional ও voice শেষ করুন। ভুল ধরার সময় verb, তারপর preposition, তারপর article এই ক্রমে দেখুন।
+@point If + past perfect হলে would have + past participle
+@point since-এর আগে present, পরে past indefinite: It is ten years since I left
+@point superior, inferior, senior, junior, prefer-এর পরে to বসে, than নয়
+@mcq
+Choose the correct sentence. | One of the boys is absent. | One of the boys are absent. | One of the boy is absent. | One of boys are absent. | ‘One of’ takes a plural noun and a singular verb.
+Choose the correct sentence. | The news is true. | The news are true. | The newses are true. | News are true. | ‘News’ is singular.
+Choose the correct sentence. | He is senior to me. | He is senior than me. | He is more senior than me. | He is senior from me. | Latin comparatives take ‘to’.
+Choose the correct sentence. | She has been ill since Monday. | She is ill since Monday. | She was ill since Monday. | She has been ill from Monday. | Use the present perfect with ‘since’ for a state that continues.
+If I ____ a bird, I would fly. | were | am | was being | had been | An unreal present condition uses ‘were’ for all persons.
+If he had studied, he ____ passed. | would have | would | will have | had | Third conditional: if + past perfect, would have + past participle.
+If you heat ice, it ____. | melts | melted | would melt | had melted | A general truth takes the zero conditional.
+It is high time we ____ the work. | started | start | will start | have started | ‘It is high time’ + subject takes the past form.
+He ran fast lest he ____ miss the train. | should | would | will | can | ‘Lest’ is followed by ‘should’.
+No sooner had he arrived ____ it began to rain. | than | when | then | as | No sooner…than; hardly/scarcely…when.
+Hardly had I reached the station ____ the train left. | when | than | then | that | Hardly pairs with when.
+Passive of ‘Who broke the glass?’ | By whom was the glass broken? | Who was the glass broken by whom? | By whom the glass was broken? | By whom has the glass broken? | Past indefinite passive with the auxiliary before the subject.
+Passive of ‘Open the door.’ | Let the door be opened. | The door is opened. | Let the door opened. | The door should open. | An imperative becomes let + object + be + past participle.
+Passive of ‘He is writing a letter.’ | A letter is being written by him. | A letter is written by him. | A letter was being written by him. | A letter has been written by him. | Present continuous passive: is being + past participle.
+Passive of ‘I know him.’ | He is known to me. | He is known by me. | He was known to me. | He is knowing to me. | ‘Know’ takes ‘to’ in the passive.
+Identify the clause: ‘I know [that he is honest].’ | Noun clause | Adjective clause | Adverbial clause | Principal clause | It is the object of the verb ‘know’.
+Identify the clause: ‘The man [who came here] is my uncle.’ | Adjective clause | Noun clause | Adverbial clause | Principal clause | It describes the noun ‘man’.
+Identify the clause: ‘He went out [when the rain stopped].’ | Adverbial clause | Adjective clause | Noun clause | Coordinate clause | It tells the time of the action.
+‘He is poor but honest.’ This is a — | simple sentence | complex sentence | interrogative sentence | optative sentence | There is one subject and one finite verb; ‘but’ joins two adjectives, not two clauses.
+‘He is poor, but he is honest.’ This is a — | compound sentence | simple sentence | complex sentence | exclamatory sentence | Two independent clauses are joined by ‘but’.
+‘Though he is poor, he is honest.’ This is a — | complex sentence | compound sentence | simple sentence | imperative sentence | It has a subordinate clause beginning with ‘though’.
+Superlative of ‘No other metal is as useful as iron’: | Iron is the most useful metal. | Iron is more useful metal. | Iron is a very useful metal. | Iron is useful than any metal. | Positive ‘no other…as’ becomes the superlative.
+Choose the correct indirect speech: He said, ‘I am ill.’ | He said that he was ill. | He said that I was ill. | He said that he is ill. | He told that he was ill. | The pronoun and the tense both shift.
+Indirect speech: He said to me, ‘Where do you live?’ | He asked me where I lived. | He asked me where did I live. | He asked me where do I live. | He told me where I live. | A reported question uses statement word order.
+Affirmative of ‘Nobody but a fool would do it’: | Only a fool would do it. | A fool would not do it. | Every fool would do it. | None would do it. | ‘Nobody but’ equals ‘only’.
+Negative of ‘Everybody must die’ without changing meaning: | Nobody can avoid death. | Everybody must not die. | Nobody must die. | Everybody cannot die. | ‘Must’ turns into ‘cannot avoid’.
+I saw him ____ the river. | crossing | crossed | to cross | crosses | After ‘see’ + object use the bare infinitive or -ing form.
+He made me ____ the work. | do | to do | doing | done | Causative ‘make’ takes a bare infinitive.
+I had my hair ____. | cut | cutted | to cut | cutting | have + object + past participle.
+Would you mind ____ the window? | opening | to open | open | opened | ‘Mind’ is followed by a gerund.
+
+@topic writers-works | English Literature: Writers and Works | Part II: Names of writers from the Elizabethan period to the 21st century
+@guide আগে Shakespeare, Milton, Romantic কবিরা, তারপর Dickens, Shaw, Hemingway। গ্রন্থের নামের সঙ্গে ধরন (play, novel, epic) লিখে রাখুন।
+@point Shakespeare-এর tragedy, comedy ও history play আলাদা তালিকায় রাখুন
+@point লেখকের দেশ জানুন: Yeats, Shaw, Joyce ও Beckett আইরিশ
+@point একই রকম নাম গুলিয়ে ফেলবেন না: Arms and the Man (Shaw), A Farewell to Arms (Hemingway)
+@set Who wrote ‘{k}’? | Which of these was written by {a}? | ‘{k}’ was written by {a}.
+Hamlet | William Shakespeare | A tragedy about the Prince of Denmark.
+Paradise Lost | John Milton | An epic in blank verse, first published in 1667.
+Doctor Faustus | Christopher Marlowe | A tragedy of the University Wits era.
+The Canterbury Tales | Geoffrey Chaucer | He is often called the father of English poetry.
+Gulliver’s Travels | Jonathan Swift | A prose satire published in 1726.
+The Rape of the Lock | Alexander Pope | A mock-heroic poem.
+Pride and Prejudice | Jane Austen | Main characters: Elizabeth Bennet and Mr Darcy.
+Ode to a Nightingale | John Keats | One of his great odes of 1819.
+Ode to the West Wind | P. B. Shelley |
+The Rime of the Ancient Mariner | S. T. Coleridge | Published in Lyrical Ballads, 1798.
+Oliver Twist | Charles Dickens |
+Arms and the Man | George Bernard Shaw | An anti-romantic comedy.
+The Old Man and the Sea | Ernest Hemingway | The hero is the fisherman Santiago.
+The Waste Land | T. S. Eliot | Published in 1922.
+Animal Farm | George Orwell | A political allegory.
+Things Fall Apart | Chinua Achebe | A Nigerian novel published in 1958.
+
+@topic ages-quotations | Literary Ages, Terms and Quotations | Part II: Periods, literary terms, quotations from drama and poetry of different ages
+@guide যুগের তালিকা সালসহ মুখস্থ করুন। quotation-এর ক্ষেত্রে লেখক, রচনা ও বক্তা তিনটিই জানুন।
+@point ধারাবাহিকতা: Old English, Middle English, Renaissance, Neoclassical, Romantic, Victorian, Modern
+@point Romantic যুগ শুরু ধরা হয় ১৭৯৮ সালে Lyrical Ballads প্রকাশের মাধ্যমে
+@point simile-তে like/as থাকে, metaphor-এ থাকে না
+@set To which period does {k} belong? | - | {k} belongs to the {a} period.
+Geoffrey Chaucer | Middle English |
+Edmund Spenser | Elizabethan |
+Alexander Pope | Augustan |
+William Wordsworth | Romantic |
+Alfred Tennyson | Victorian |
+T. S. Eliot | Modern |
+@set Which literary term means ‘{k}’? | - | The term is ‘{a}’.
+a comparison using ‘like’ or ‘as’ | Simile | Example: as brave as a lion.
+an implied comparison without ‘like’ or ‘as’ | Metaphor | Example: Life is a dream.
+giving human qualities to non-human things | Personification |
+deliberate exaggeration for effect | Hyperbole |
+two contradictory words placed side by side | Oxymoron | Example: open secret.
+a mourning poem for the dead | Elegy | Example: Lycidas by Milton.
+a fourteen-line poem | Sonnet |
+a speech by a character alone on stage | Soliloquy |
+repetition of the same initial consonant sound | Alliteration |
+a long narrative poem about heroic deeds | Epic |
+@mcq
+‘To be, or not to be, that is the question’ is from — | Hamlet | Macbeth | Othello | King Lear | It opens Hamlet’s famous soliloquy in Act III.
+‘Cowards die many times before their deaths’ is from — | Julius Caesar | Macbeth | Hamlet | The Tempest | Caesar says this to Calpurnia.
+‘Frailty, thy name is woman’ is from — | Hamlet | Othello | Macbeth | Twelfth Night | Hamlet says this about his mother’s hasty marriage.
+‘A thing of beauty is a joy for ever’ was written by — | John Keats | P. B. Shelley | Lord Byron | William Blake | It is the opening line of ‘Endymion’.
+‘If Winter comes, can Spring be far behind?’ was written by — | P. B. Shelley | John Keats | William Wordsworth | Robert Frost | It is the last line of ‘Ode to the West Wind’.
+‘The Child is father of the Man’ was written by — | William Wordsworth | William Blake | S. T. Coleridge | Robert Browning | From ‘My Heart Leaps Up’.
+‘To err is human, to forgive divine’ was written by — | Alexander Pope | John Dryden | Samuel Johnson | Francis Bacon | From ‘An Essay on Criticism’.
+‘Some books are to be tasted, others to be swallowed’ was written by — | Francis Bacon | Charles Lamb | Samuel Johnson | Joseph Addison | From the essay ‘Of Studies’.
+‘Water, water, every where, Nor any drop to drink’ was written by — | S. T. Coleridge | John Masefield | William Wordsworth | Lord Tennyson | From ‘The Rime of the Ancient Mariner’.
+The publication of which book marks the start of the Romantic period? | Lyrical Ballads | The Prelude | Paradise Lost | In Memoriam | Published in 1798 by Wordsworth and Coleridge.
+Who are known as the ‘University Wits’? | A group of Elizabethan playwrights | A group of Romantic poets | A group of Victorian novelists | A group of modern critics | They include Marlowe, Greene, Lyly and Kyd.
+The Victorian period is named after — | Queen Victoria | Victor Hugo | the city of Victoria | the Victory of 1815 | She reigned from 1837 to 1901.
+Who is called the ‘poet of nature’? | William Wordsworth | John Donne | T. S. Eliot | Alexander Pope | Nature is the central theme of his poetry.
+Who is the leading metaphysical poet? | John Donne | John Keats | Robert Browning | W. H. Auden | His poems are known for conceits and argument.

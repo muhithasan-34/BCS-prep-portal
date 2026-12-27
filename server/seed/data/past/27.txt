@@ -1,0 +1,89 @@
+# 27th BCS, set 1 (100 questions), from the question bank. Left out: outdated figures and disputed answers.
+1 | modern-literature | কোনটি উপন্যাস? | নতুন চাঁদ | কন্যাকুমারী | গড্ডলিকা | নেমেসিস | b | আবদুর রাজ্জাকের উপন্যাস; নতুন চাঁদ কাব্য, গড্ডলিকা গল্প, নেমেসিস নাটক।
+2 | ancient-medieval | লৌকিক কাহিনীর প্রথম রচয়িতা কে? | আলাওল | কোরেশী মাগন | দৌলত কাজী | সৈয়দ সুলতান | c | ‘সতীময়না ও লোরচন্দ্রানী’।
+3 | modern-literature | সাপ্তাহিক ‘সুধাকর’-এর সম্পাদক কে? | মুন্সি মোহাম্মদ রিয়াজউদ্দিন আহমদ | মুন্সি মোহাম্মদ মেহের উল্লা | শেখ আব্দুর রহিম | ইসমাইল হোসেন সিরাজী | c | প্রকাশ ১৮৮৯।
+4 | modern-literature | মাসিক মোহাম্মদী কোন সালে প্রকাশিত হয়? | ১৯২৬ | ১৯২৭ | ১৯২৮ | ১৯২৯ | b | সম্পাদক মোহাম্মদ আকরম খাঁ; তাঁর দৈনিক ‘আজাদ’ ১৯৩৬।
+5 | modern-literature | কোন পত্রিকাটি ১৯২৩ সালে প্রকাশিত হয়? | কালিকলম | প্রগতি | কল্লোল | সবুজপত্র | c | সবুজপত্র ১৯১৪, কালিকলম ১৯২৬, প্রগতি ১৯২৭।
+6 | modern-literature | ঢাকা থেকে প্রকাশিত হয় কোন পত্রিকাটি? | অরণি | পরিচয় | নবশক্তি | ক্রান্তি | d | প্রগতি লেখক সংঘের সংকলন, ১৯৪০।
+7 | sounds-words | গ্রিক শব্দ কোনটি? | তুফান | লুঙ্গী | কুশন | দাম | d | গ্রিক দ্রাখমে থেকে; লুঙ্গি বর্মি, কুশন ইংরেজি।
+8 | sounds-words | বাংলা ভাষায় কয়টি খাঁটি বাংলা উপসর্গ আছে? | উনিশ | কুড়ি | একুশ | বাইশ | c | সংস্কৃত উপসর্গ কুড়িটি।
+9 | modern-literature | ‘শিশুরাজ্যে এই মেয়েটি একটি ছোটখাট বর্গির উপদ্রব বলিলেই হয়।’ রবীন্দ্রনাথ ঠাকুরের কোন গল্পের সংলাপ? | একরাত্রি | শুভা | সমাপ্তি | পোস্টমাস্টার | c | মৃন্ময়ী চরিত্রের বর্ণনা।
+10 | modern-literature | বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি? | বাঙ্গালা সাহিত্যের ইতিহাস | বঙ্গভাষা ও সাহিত্য | বাংলা সাহিত্যের কথা | বাংলা সাহিত্যের রূপরেখা | b | দীনেশচন্দ্র সেন, ১৮৯৬।
+11 | modern-literature | কত খ্রিষ্টাব্দে শরৎচন্দ্র চট্টোপাধ্যায় কলকাতা বিশ্ববিদ্যালয়ের ‘জগত্তারিণী’ পদক লাভ করেন? | ১৯১৬ | ১৯২৩ | ১৯৩৩ | ১৯০৩ | b | ঢাকা বিশ্ববিদ্যালয়ের ডি.লিট ১৯৩৬।
+12 | sounds-words | রাজা রামমোহন রচিত বাংলা ব্যাকরণের নাম কী? | মাগধীয় ব্যাকরণ | গৌড়ীয় ব্যাকরণ | মাতৃভাষা ব্যাকরণ | ভাষা ও ব্যাকরণ | b | প্রকাশ ১৮৩৩।
+13 | sounds-words | ‘মেছো’ শব্দের প্রকৃতি-প্রত্যয় কী? | মাছ + ও | মেছ + ও | মাছি + উয়া > ও | মাছ + উয়া > ও | d | মাছুয়া > মেছো; অভিশ্রুতি।
+14 | sandhi-samas | কোন সন্ধিটি নিপাতনে সিদ্ধ? | বাক্ + দান = বাগদান | উৎ + ছেদ = উচ্ছেদ | পর + পর = পরস্পর | সম্ + সার = সংসার | c | নিয়ম মানে না এমন সন্ধি।
+15 | modern-literature | বাংলা মৌলিক নাটকের যাত্রা শুরু হয় কোন নাট্যকারের হাতে? | মধুসূদন দত্ত | দীনবন্ধু মিত্র | জ্যোতিরিন্দ্রনাথ ঠাকুর | রামনারায়ণ তর্করত্ন | d | ‘কুলীনকুলসর্বস্ব’, ১৮৫৪।
+16 | sandhi-samas | প্রত্যক্ষ কোনো বস্তুর সাথে পরোক্ষ কোনো বস্তুর তুলনা করলে প্রত্যক্ষ বস্তুটিকে বলা হয়- | উপমিত | উপমান | উপমেয় | রূপক | c | যার সাথে তুলনা, সে উপমান।
+17 | modern-literature | ‘পাখি সব করে রব রাতি পোহাইল’ পঙ্‌ক্তির রচয়িতা- | রামনারায়ণ তর্করত্ন | বিহারী লাল | কৃষ্ণচন্দ্র মজুমদার | মদনমোহন তর্কালংকার | d | কবিতা ‘প্রভাত বর্ণন’।
+18 | modern-literature | ‘আমি কিংবদন্তীর কথা বলছি’-এর রচয়িতা কে? | সিকান্দার আবু জাফর | আবু জাফর ওবায়দুল্লাহ | ফররুখ আহমদ | আহসান হাবীব | b | তাঁর অন্য কাব্য ‘সাত নরী হার’।
+19 | modern-literature | ‘জীবনে জ্যাঠামি ও সাহিত্যে ন্যাকামি’ সহ্য করতে পারতেন না- | বঙ্কিমচন্দ্র | সৈয়দ মুজতবা আলী | প্রমথ চৌধুরী | প্রমথনাথ বিশী | c | চলিত রীতির প্রবর্তক।
+20 | sounds-words | ‘এ মাটি সোনার বাড়া’ এ উদ্ধৃতিতে ‘সোনা’ কোন অর্থে ব্যবহার করা হয়েছে? | বিশেষণের অতিশায়ন | রূপবাচক বিশেষণ | উপাদান বাচক বিশেষণ | বিধেয় বিশেষণ | a | সোনার চেয়েও দামি: তুলনা।
+21 | grammar-corrections | What would have happened if ____? | The bridge is broken | The bridge would break | The bridge had broken | The bridge had been broken | c | Would have + past participle needs ‘if + past perfect’.
+22 | idioms-phrases | Explain the meaning of ‘Bring to pass’. | Cause to destroy | Cause to happen | Cause to carry out | Cause to convince | b | Come to pass = happen.
+23 | idioms-phrases | Which of the following sentences is the correct one? | Paper is made of wood | Paper is made from wood | Paper is made by wood | Paper is made on wood | b | The wood cannot be seen in the paper any more.
+24 | synonyms-antonyms | The word bounty is closest in meaning to- | generosity | familiar | dividing line | sympathy | a | Do not mix it up with ‘boundary’.
+25 | grammar-corrections | Give the correct passive form of ‘My teacher embodies all the good qualities’. | All the good qualities are embodied by my teacher. | All the good qualities are embodied in my teacher. | All the good qualities are embodied to my teacher. | All the good qualities are embodied on my teacher. | b | Embodied takes ‘in’.
+26 | grammar-corrections | Choose the correct indirect speech: She asked me, ‘Are you happy in your new job?’ | She asked me if I was happy in my new job | She asked me if I have been happy in my new job | She asked me whether I am happy in my new job | She asked me if I had been happy in my new job | a | Yes/no question: if + past tense.
+27 | vocabulary | The meaning of the word ‘obese’ is- | very fat | ugly | tardy | obnoxious | a | Noun: obesity.
+28 | ages-quotations | A person who writes about his own life writes- | a diary | a biography | an autobiography | a chronicle | c | Auto = self.
+29 | grammar-corrections | Which of the following sentences is correct? | Why have you done this? | Why you had done this? | Why you have done this? | Why did you done this? | a | Question word + auxiliary + subject.
+30 | idioms-phrases | What will be the correct preposition? ‘I am not good ____ translation.’ | in | about | with | at | d | Good at, bad at, clever at.
+31 | parts-of-speech | Which is the noun of the word ‘beautiful’? | Beauty | Beautify | Beauteous | Beautifully | a | Beautify is the verb, beautifully the adverb.
+33 | grammar-corrections | Identify the imperative sentence. | I shall go to college | Matin is singing a song | Stand up | It has been raining since morning | c | An order with the subject ‘you’ left out.
+34 | vocabulary | To stay healthy, we must plan to have a balanced ____. | diet | food | drink | environment | a | Collocation: a balanced diet.
+35 | idioms-phrases | The rich should not look down ____ the poor. | at | for | towards | upon | d | Look down upon = despise.
+36 | vocabulary | I took a map with me, as I didn't want to ____ my way on the journey. | loose | lose | lost | loss | b | Loose is an adjective, loss a noun.
+37 | idioms-phrases | Every driver must be held ____ his own actions. | responsible for | responsible to | liable to | blamed for | a | Responsible for a thing, to a person.
+38 | idioms-phrases | ‘Through thick and thin’ means- | under all conditions | to make thick and thin | not clear in understanding | of great density | a | In good times and bad.
+39 | vocabulary | ‘Prior to’ means- | after | before | immediately | during the period of | b | Its opposite is subsequent to.
+40 | vocabulary | Nobody knocked him down; it was an- | incident | occurrence | accident | event | c | Something unplanned.
+41 | series-progressions | ১² + ২² + ৩² + ... + ৫০² = কত? | ৩৫৭২৫ | ৪২৯২৫ | ৪৫৫০০ | ৪৭২২৫ | b | ৫০ × ৫১ × ১০১ ÷ ৬।
+42 | arithmetic | ৪ টাকায় ৫টি করে কিনে ৫ টাকায় ৪টি করে বিক্রয় করলে শতকরা কত লাভ হবে? | ৪৫% | ৪৮.৫০% | ৫২.৭৫% | ৫৬.২৫% | d | ক্রয় ০.৮০, বিক্রয় ১.২৫।
+43 | arithmetic | এক ব্যবসায়ী একটি পণ্যের মূল্য ২৫% বাড়ালো, অতঃপর বর্ধিত মূল্য থেকে ২৫% কমালো। সর্বশেষ মূল্য সর্বপ্রথম মূল্যের তুলনায়- | ৪৫% কমানো হয়েছে | ৬.২৫% কমানো হয়েছে | ৫% বাড়ানো হয়েছে | ৬.২৫% বাড়ানো হয়েছে | b | ১.২৫ × ০.৭৫ = ০.৯৩৭৫।
+44 | arithmetic | যদি একটি কাজ ৯ জন লোক ১২ দিনে করতে পারে, অতিরিক্ত ৩ জন লোক নিয়োগ করলে কাজটি কতদিনে শেষ হবে? | ৭ | ৯ | ১০ | ১২ | b | ১০৮ জন-দিন ÷ ১২।
+45 | algebra | শিক্ষা সফরে যাওয়ার জন্য ২৪০০ টাকায় বাস ভাড়া করা হলো এবং প্রত্যেক ছাত্র/ছাত্রী সমান ভাড়া বহন করবে ঠিক হলো। অতিরিক্ত ১০ জন ছাত্র/ছাত্রী যাওয়ায় প্রতি জনের ভাড়া ৮ টাকা কমে গেল। বাসে কতজন ছাত্র/ছাত্রী গিয়েছিল? | ৪০ | ৪৮ | ৫০ | ৬০ | d | ৫০ জনে ৪৮, ৬০ জনে ৪০ টাকা।
+46 | arithmetic | পিতা, মাতা ও পুত্রের বয়সের গড় ৩৭ বছর। আবার পিতা ও পুত্রের বয়সের গড় ৩৫ বছর। মাতার বয়স কত? | ৩৮ বছর | ৪১ বছর | ৪৫ বছর | ৪৮ বছর | b | ১১১ − ৭০।
+47 | algebra | যদি (x − y)² = 14 এবং xy = 2 হয় তবে x² + y² = কত? | 12 | 14 | 16 | 18 | d | 14 + 2 × 2।
+48 | geometry | বৃত্তের ব্যাস তিনগুণ বৃদ্ধি করলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে? | ৪ | ৯ | ১২ | ১৬ | b | ৩² গুণ।
+49 | geometry | একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজের দৈর্ঘ্য ১২ সেমি হলে ত্রিভুজটির ক্ষেত্রফল কত বর্গ সেমি? | ৩৬ | ৪৮ | ৫৬ | ৭২ | a | অতিভুজ² ÷ ৪।
+50 | arithmetic | ৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে | ৮ | ১২ | ১৮ | ১৪০ | c | ৭৯ − ৬১।
+51 | government-politics | NIPORT কী? | জনসংখ্যা বিষয়ক গবেষণা প্রতিষ্ঠান | পোলট্রি ফার্ম বিষয়ক গবেষণা প্রতিষ্ঠান | নদীবন্দর বিষয়ক গবেষণা প্রতিষ্ঠান | বন্দর বিষয়ক গবেষণা প্রতিষ্ঠান | a | National Institute of Population Research and Training।
+52 | constitution | সংবিধানের কোন অনুচ্ছেদে ‘রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী পুরুষের সমান অধিকার লাভ করিবেন’ বলা আছে? | ১০ নং অনুচ্ছেদে | ২১ (২) নং অনুচ্ছেদে | ২৭ নং অনুচ্ছেদে | ২৮ (২) নং অনুচ্ছেদে | d | ২৭: আইনের দৃষ্টিতে সমতা।
+54 | language-liberation | স্বাধীনতা যুদ্ধে অবদানের জন্য ‘বীরপ্রতীক’ উপাধি লাভ করে কতজন? | ৭ জন | ৬৮ জন | ১৭৫ জন | ৪২৬ জন | d | প্রথম গেজেট: বীরশ্রেষ্ঠ ৭, বীরউত্তম ৬৮, বীরবিক্রম ১৭৫। পরে কয়েকজনের খেতাব বাতিল হয়।
+55 | economy-agriculture | বাংলাদেশের ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত? | দিনাজপুর | গোপালপুর | পাকশী | ঈশ্বরদী | d | এখন বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট।
+56 | environment-diplomacy | মিলেনিয়াম ডেভেলপমেন্ট গোল অর্জন করার কথা কোন সময়ে? | ২০১০ সাল | ২০১৫ সাল | ২০২০ সাল | ২০২৫ সাল | b | এরপর SDG, ২০১৬-২০৩০।
+57 | people-culture | রাজারবাগ পুলিশ লাইনে ‘দুর্জয়’ ভাস্কর্যটির শিল্পী কে? | হামিদুর রহমান | মৃণাল হক | শামিম শিকদার | নভেরা আহমেদ | b | শামিম শিকদারের কাজ ‘স্বোপার্জিত স্বাধীনতা’।
+59 | people-culture | রাজেন্দ্রপুর সেনানিবাসে অবস্থিত মুক্তিযুদ্ধের স্মৃতিস্তম্ভের নাম কী? | বিজয়স্তম্ভ | বিজয়কেতন | স্বাধীনতা সোপান | রক্ত সোপান | d | বিজয়কেতন জাদুঘর ঢাকা সেনানিবাসে।
+60 | government-politics | বাংলাদেশের পোস্টাল একাডেমি কোথায় অবস্থিত? | রাজশাহী | ঢাকা | চট্টগ্রাম | খুলনা | a | পুলিশ একাডেমিও রাজশাহীর সারদায়।
+62 | people-culture | বাংলাদেশে সর্বপ্রথম কোন মহিলা টেস্টটিউব শিশুর মা হন? | পারভীন ফাতেমা | ফিরোজা বেগম | রওশন জাহান | কানিজ ফাতেমা | b | তিন শিশু: হীরা, মনি, মুক্তা; ৩০ মে ২০০১।
+63 | organizations | বাংলাদেশ জাতিসংঘের কততম সদস্য? | ১৩৬তম | ১৩৭তম | ১৩৮তম | ১৩৯তম | a | ১৭ সেপ্টেম্বর ১৯৭৪।
+64 | people-culture | কেন্দ্রীয় শহীদ মিনারের স্থপতি কে? | তানভীর কবীর | হামিদুর রহমান | হামিদুজ্জামান | অস্কার বাদল | b | সহযোগী নভেরা আহমেদ।
+65 | organizations | জাতিসংঘ সাধারণ পরিষদের প্রথম বাংলাদেশী সভাপতি কে? | বি এ সিদ্দিকী | খাজা ওয়াসিউদ্দিন | হুমায়ুন রশীদ চৌধুরী | শমসের মবিন চৌধুরী | c | ৪১তম অধিবেশন, ১৯৮৬।
+66 | language-liberation | স্বাধীনতা যুদ্ধে অবদান রাখার জন্য কতজন মহিলাকে বীরপ্রতীক উপাধিতে ভূষিত করা হয়? | ৫ জন | ৭ জন | ২ জন | ৬ জন | c | সেতারা বেগম ও তারামন বিবি।
+67 | economy-agriculture | কর্মসংস্থান ব্যাংক প্রতিষ্ঠিত হয় কোন সনে? | ১৯৯৫ | ১৯৯৬ | ১৯৯৮ | ২০০১ | c | বেকার যুবকদের ঋণ দেয়।
+69 | bangladesh-geography | সেন্ট মার্টিন দ্বীপের আয়তন কত বর্গ কিলোমিটার? | ৮ | ১০ | ১২ | ১৪ | a | ছেঁড়াদ্বীপ এর দক্ষিণ প্রান্তে।
+70 | modern-science | বাংলাদেশে পরমাণু শক্তি কমিশন গঠিত হয় কোন সনে? | ১৯৭২ | ১৯৭৩ | ১৯৭৫ | ১৯৯৭ | b | গবেষণা চুল্লি সাভারে, ১৯৮৬।
+71 | physics | কোন ইঞ্জিনে কার্বুরেটর থাকে? | পেট্রোল ইঞ্জিনে | ডিজেল ইঞ্জিনে | রকেট ইঞ্জিনে | বিমান ইঞ্জিনে | a | পেট্রোল ও বাতাস মেশায়; ডিজেলে ইনজেক্টর।
+72 | physics | সর্বাপেক্ষা ছোট তরঙ্গ দৈর্ঘ্যের বিকিরণ হচ্ছে- | আলফা রশ্মি | বিটা রশ্মি | গামা রশ্মি | রঞ্জন রশ্মি | c | তরঙ্গ ছোট হলে শক্তি বেশি।
+73 | biology | মানুষের হৃৎপিণ্ডে কতটি প্রকোষ্ঠ থাকে? | দুটি | চারটি | ছয়টি | আটটি | b | দুই অলিন্দ, দুই নিলয়।
+74 | physics | প্রেসার কুকারে রান্না তাড়াতাড়ি হয়, কারণ- | রান্নার জন্য শুধু তাপ নয় চাপও কাজে লাগে | বদ্ধ পাত্রে তাপ সংরক্ষিত হয় | উচ্চচাপে তরলের স্ফুটনাংক বৃদ্ধি পায় | সঞ্চিত বাষ্পের তাপ রান্নার সহায়ক | c | পানি প্রায় ১২০° সে. এ ফোটে।
+76 | biology | মানুষের গায়ের রং কোন উপাদানের উপর নির্ভর করে? | মেলানিন | থায়ামিন | ক্যারোটিন | হিমোগ্লোবিন | a | মেলানিন বেশি হলে রং গাঢ়।
+77 | physics | বাদুড় অন্ধকারে চলাফেরা করে কীভাবে? | তীক্ষ্ণ দৃষ্টিসম্পন্ন চোখের সাহায্যে | ক্রমাগত শব্দ উৎপন্নের মাধ্যমে অবস্থান নির্ণয় করে | সৃষ্ট শব্দের প্রতিধ্বনি শুনে | অলৌকিকভাবে | c | আলট্রাসনিক শব্দ ছেড়ে তার প্রতিধ্বনি শোনে।
+78 | biology | গাছের খাদ্য তালিকায় আছে | N, P, K, S ও Zn | Na, P, K, S ও Zn | N, B, K, S ও Al | N, P, K, S ও Al | a | সোডিয়াম ও অ্যালুমিনিয়াম আবশ্যক পুষ্টি নয়।
+79 | biology | নিচের কোনটি DNA-এর নাইট্রোজেন বেস? | ইউরাসিল | গোয়ানিন | পিরিডক্সিন | অ্যাসপারাজিন | b | A, T, G, C; ইউরাসিল RNA তে।
+80 | chemistry | নিচের কোনটি পরমাণুর নিউক্লিয়াসে থাকে না? | meson | neutron | proton | electron | d | কক্ষপথে থাকে।
+83 | organizations | মুসলমান প্রধান না হয়েও কোন দেশটি ইসলামী সহযোগিতা সংস্থার সদস্য? | নাইজেরিয়া | লেবানন | নাইজার | উগান্ডা | d | সদস্য ১৯৭৪ থেকে।
+84 | world-history | কিউবায় ক্ষেপণাস্ত্র সঙ্কটের সময় যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন? | রিচার্ড এম নিক্সন | জন এফ কেনেডি | লিন্ডন বেইনস জনসন | হ্যারি এস ট্রুম্যান | b | অক্টোবর ১৯৬২; সোভিয়েত নেতা ক্রুশ্চেভ।
+85 | world-history | মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় অধিষ্ঠিত ছিলেন? | হ্যারি এস ট্রুম্যান | ফ্রাঙ্কলিন রুজভেল্ট | জেমস মনরো | তথ্যটি সঠিক নয় | b | ১৯৩৩-১৯৪৫; পরে ২২তম সংশোধনীতে সীমা দুই মেয়াদ।
+86 | world-history | ভারতীয় লোকসভার নির্বাচিত সদস্য সংখ্যা কত? | ৫৪৩ | ৫৪৫ | ৪১৪ | ৫৪০ | a | রাজ্যসভার সর্বোচ্চ ২৫০।
+87 | world-history | কোন দেশের মহিলারা সর্বপ্রথম ভোটাধিকার লাভ করে? | মার্কিন যুক্তরাষ্ট্র | নিউজিল্যান্ড | বাহামা | সুইজারল্যান্ড | b | ১৮৯৩ সালে।
+88 | environment-diplomacy | রাসায়নিক অস্ত্র চুক্তি (Chemical Weapons Convention) কোন সালে স্বাক্ষরিত হয়? | ১৯৯০ | ১৯৯৩ | ১৯৯৬ | ১৯৯৯ | b | কার্যকর ১৯৯৭; তদারকি করে OPCW।
+89 | organizations | কোন পরিষদের সুপারিশক্রমে জাতিসংঘে নতুন সদস্য গ্রহণ করা হয়? | অছি পরিষদ | সাধারণ পরিষদ | নিরাপত্তা পরিষদ | অর্থনৈতিক ও সামাজিক পরিষদ | c | চূড়ান্ত অনুমোদন দেয় সাধারণ পরিষদ।
+90 | world-history | কোন মুসলিম মনীষী সর্বপ্রথম নোবেল পুরস্কার পান? | ইয়াসির আরাফাত | নাগীব মাহফুজ | আনোয়ার সাদাত | প্রফেসর আব্দুস সালাম | c | শান্তি ১৯৭৮; আব্দুস সালাম ১৯৭৯।
+91 | world-history | বাদশা ফাহাদের পর সৌদি বাদশা কে হন? | খালেদ | ফয়সাল | আব্দুল আজিজ | আবদুল্লাহ | d | ২০০৫-২০১৫; এরপর সালমান।
+94 | security-geopolitics | নিচের কোন চুক্তিটি যুক্তরাষ্ট্রের সিনেটে অনুমোদিত হয়নি? | এবিএম চুক্তি (ABM) | সল্ট-১ চুক্তি (SALT-1) | সল্ট-২ চুক্তি (SALT-2) | স্টার্ট-২ চুক্তি (START-2) | c | কারণ আফগানিস্তানে সোভিয়েত আগ্রাসন, ১৯৭৯।
+95 | organizations | Amnesty International কত সালে নোবেল শান্তি পুরস্কার পেয়েছিল? | ১৯৭৭ | ১৯৭৮ | ১৯৭৯ | ১৯৮১ | a | প্রতিষ্ঠাতা পিটার বেনেনসন।
+96 | security-geopolitics | START-2 কী? | টিভিতে সম্প্রচারিত একটি সিরিয়াল | বাণিজ্য সংক্রান্ত একটি চুক্তি | কৌশলগত অস্ত্র হ্রাস সংক্রান্ত চুক্তি | এর কোনোটিই নয় | c | যুক্তরাষ্ট্র ও রাশিয়া, ১৯৯৩।
+98 | world-history | মালয়েশিয়ার সাবেক প্রধানমন্ত্রী ড. মাহাথির মোহাম্মদ (প্রথম দফায়) কত বছর ক্ষমতায় ছিলেন? | ২১ বছর | ২২ বছর | ২৪ বছর | ২৫ বছর | b | ১৯৮১-২০০৩; আবার ২০১৮-২০২০।
+99 | organizations | বাংলাদেশ কত সালে ইসলামী সম্মেলন সংস্থার সদস্যপদ লাভ করে? | ১৯৭২ সালে | ১৯৭৩ সালে | ১৯৭৪ সালে | ১৯৭৫ সালে | c | লাহোর সম্মেলনে।

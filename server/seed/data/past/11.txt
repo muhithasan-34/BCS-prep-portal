@@ -1,0 +1,18 @@
+# 11th BCS. Numbers 1 to 6: English literature, from the 10th to 45th English literature file. Numbers from 21: the Bangla section printed in Agrodut Bangla. The numbers are a running count, not those of the exam paper. Left out: unreadable or disputed questions.
+2 | writers-works | Who is the author of ‘For Whom the Bell Tolls’? | Charles Dickens | Homer | Lord Tennyson | Ernest Hemingway | d | A novel of the Spanish Civil War (1940). The title comes from John Donne.
+3 | ages-quotations | ‘Justice delayed is justice denied’ was stated by- | Disraeli | Emerson | Gladstone | Shakespeare | c | Usually credited to William Gladstone, British Prime Minister four times.
+21 | modern-literature | “বৈরাগ্য সাধনে ____ সে আমার নয়।” শূন্যস্থান পূরণ করুন। | আনন্দ | মুক্তি | বিশ্বাস | আশ্বাস | b | রবীন্দ্রনাথ ঠাকুর, ‘নৈবেদ্য’, ১৯০১।
+22 | usage-terminology | ‘অর্ধচন্দ্র’ এর অর্থ- | গলা ধাক্কা দেওয়া | অমাবস্যা | দ্বিতীয় | কাস্তে | a | গলায় হাত দিলে আঙুল আধখানা চাঁদের মতো দেখায়।
+23 | sandhi-samas | সমাস ভাষাকে- | সংক্ষেপ করে | বিস্তৃত করে | ভাষারূপ দেয় | অর্থবোধক করে | a | সমাস অর্থ সংক্ষেপ, মিলন।
+24 | synonyms-antonyms | ‘সূর্য’ এর প্রতিশব্দ- | সুধাংশু | শশাংক | বিধু | আদিত্য | d | বাকি তিনটি চাঁদের।
+25 | usage-terminology | কোনটি শুদ্ধ? | সৌজন্নতা | সৌজন্যতা | সৌজন্ন | সৌজন্য | d | সুজন + য; আবার ‘তা’ যোগ করলে ভুল।
+26 | modern-literature | বেগম রোকেয়ার রচনা কোনটি? | ভাষা ও সাহিত্য | আয়না | লালসালু | অবরোধবাসিনী | d | ১৯৩১; ‘আয়না’ আবুল মনসুর আহমদের।
+27 | modern-literature | বাংলা গীতিকবিতায় ‘ভোরের পাখি’ কে? | বিহারীলাল চক্রবর্তী | প্যারীচাঁদ মিত্র | ঈশ্বরচন্দ্র বিদ্যাসাগর | শরৎচন্দ্র চট্টোপাধ্যায় | a | নামটি রবীন্দ্রনাথের দেওয়া।
+28 | synonyms-antonyms | ‘শিষ্টাচার’ এর সমার্থক কোনটি? | নিষ্ঠা | সদাচার | সততা | সংযম | b | শিষ্ট + আচার, ভদ্র ব্যবহার।
+29 | usage-terminology | ‘ক্ষমার যোগ্য’ এর বাক্য সংকোচন- | ক্ষমার্হ | ক্ষমাপ্রার্থী | ক্ষমা | ক্ষমাপ্রদ | a | ক্ষমা + অর্হ; নিন্দার যোগ্য নিন্দার্হ।
+30 | modern-literature | ‘চাচা-কাহিনী’র লেখক- | সৈয়দ শামসুল হক | সৈয়দ মুজতবা আলী | শওকত ওসমান | ফররুখ আহমদ | b | ১৯৫২, বার্লিন প্রবাসীদের গল্প।
+31 | modern-literature | ‘মোস্তফা চরিত’ গ্রন্থের রচয়িতা- | মুহম্মদ আবদুল হাই | মোহাম্মদ বরকতুল্লাহ | ড. মুহম্মদ শহীদুল্লাহ | মওলানা আকরম খাঁ | d | ১৯২৩; ‘আজাদ’ পত্রিকার প্রতিষ্ঠাতা।
+32 | modern-literature | ‘রাজলক্ষ্মী’ চরিত্রের স্রষ্টা ঔপন্যাসিক- | বঙ্কিমচন্দ্র চট্টোপাধ্যায় | শরৎচন্দ্র চট্টোপাধ্যায় | তারাশঙ্কর বন্দ্যোপাধ্যায় | কাজী নজরুল ইসলাম | b | ‘শ্রীকান্ত’ উপন্যাস।
+33 | modern-literature | ‘আমার দেখা রাজনীতির পঞ্চাশ বছর’ গ্রন্থটির রচয়িতা কে? | মুহম্মদ আবদুল হাই | ড. মুহম্মদ শহীদুল্লাহ | আবুল মনসুর আহমদ | আতাউর রহমান | c | ১৯৬৯।
+34 | synonyms-antonyms | ‘সংশয়’ এর বিপরীতার্থক শব্দ কোনটি? | নির্ভয় | বিস্ময় | প্রত্যয় | দ্বিধা | c | প্রত্যয় = দৃঢ় বিশ্বাস।
+35 | sounds-words | বিভক্তিযুক্ত শব্দ ও ধাতুকে বলে- | শব্দ | কারক | পদ | ক্রিয়াপদ | c | বাক্যে বসলেই শব্দ পদ হয়।

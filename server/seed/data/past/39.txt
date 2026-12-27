@@ -1,0 +1,88 @@
+# 39th BCS (special, health cadre), set 3, general questions 1 to 100, from the question bank. Questions 101 to 200 are medical and not in the general syllabus. Also left out: outdated figures and disputed answers.
+1 | algebra | 125(√5)²ˣ = 1 হলে x এর মান কত? | 3 | −3 | 7 | 9 | b | 5³ × 5ˣ = 5⁰।
+2 | sounds-words | কোন উপসর্গটি ভিন্নার্থে প্রযুক্ত? | উপনেতা | উপভোগ | উপগ্রহ | উপসাগর | b | বাকি তিনটিতে ‘উপ’ ক্ষুদ্র অর্থে।
+3 | vocabulary | A person who believes that laws and governments are not necessary is known as- | an extremist | a militant | an anarchist | a terrorist | c | Greek an (without) + archos (ruler).
+4 | modern-literature | রবীন্দ্রনাথ ঠাকুর রচিত কৌতুক নাটক হচ্ছে: | বৈকুণ্ঠের খাতা | জামাই বারিক | বিবাহ-বিভ্রাট | হিতে বিপরীত | a | ‘জামাই বারিক’ দীনবন্ধু মিত্রের।
+6 | language-liberation | মুজিবনগর সরকার কখন গঠিত হয়? | ১২ই এপ্রিল, ১৯৭১ | ১০ই এপ্রিল, ১৯৭১ | ১৪ই এপ্রিল, ১৯৭১ | ১৭ই এপ্রিল, ১৯৭১ | b | শপথ ১৭ এপ্রিল, পাঠ করান অধ্যাপক ইউসুফ আলী।
+7 | modern-literature | মীর মশাররফ হোসেন রচিত গ্রন্থ হচ্ছে: | গাজী মিয়াঁর বস্তানী | আলালের ঘরের দুলাল | হুতোম প্যাঁচার নক্সা | কলিকাতা কমলালয় | a | ব্যঙ্গরচনা; ‘কলিকাতা কমলালয়’ ভবানীচরণ বন্দ্যোপাধ্যায়ের।
+8 | organizations | ২০১৮ সালে অনুষ্ঠিত জি-সেভেন শীর্ষ সম্মেলনের পর যৌথ ঘোষণার স্বাক্ষর প্রদানে কোন দেশ বিরত ছিল? | যুক্তরাষ্ট্র | ফ্রান্স | জার্মানি | ইতালি | a | সম্মেলন হয় কানাডার কুইবেকে।
+9 | modern-literature | ‘বেদান্তগ্রন্থ’ ও ‘বেদান্তসার’ কার রচনা? | রাজা রামমোহন রায় | গোলকনাথ শর্মা | রামরাম বসু | মৃত্যুঞ্জয় বিদ্যালঙ্কার | a | প্রকাশ ১৮১৫।
+10 | modern-literature | মুক্তিযুদ্ধভিত্তিক উপন্যাস ‘আগুনের পরশমণি’ কার রচনা? | আমজাদ হোসেন | হুমায়ূন আহমেদ | শওকত ওসমান | সৈয়দ শামসুল হক | b | চলচ্চিত্রও তিনি বানান, ১৯৯৪।
+11 | people-culture | ‘জীবন থেকে নেয়া’ চলচ্চিত্রটির পরিচালক কে? | আমজাদ হোসেন | আলমগীর | জহির রায়হান | সুভাষ দত্ত | c | ১৯৭০; ‘আমার সোনার বাংলা’ ব্যবহৃত হয়।
+12 | security-geopolitics | জিরোসাম গেম (Zero-Sum Game) আন্তর্জাতিক সম্পর্কে কোন তত্ত্বের সঙ্গে সংশ্লিষ্ট? | বাস্তববাদ | মার্ক্সবাদ | গঠনবাদ | উদারতাবাদ | a | একজনের লাভ মানে আরেকজনের সমান ক্ষতি।
+13 | parts-of-speech | He went to ____ hospital because he had ____ heart attack. | no article, an | a, an | the, no article | no article, a | d | Go to hospital (as a patient); have a heart attack.
+14 | vocabulary | The word ‘florid’ indicates | flour | foliage | floor | flower | d | Latin flos/floris = flower.
+15 | security-geopolitics | ট্রাম্প-কিম শীর্ষ বৈঠকটি (২০১৮) সিঙ্গাপুরের কোথায় অনুষ্ঠিত হয়েছিল? | ইস্টানা আইল্যান্ড | সেনার আয়ল্যান্ড | ম্যারিনা বে | সেন্তোসা | d | ১২ জুন ২০১৮।
+16 | sets-probability | ⁿC₁₂ = ⁿC₆ হলে n এর মান কত? | 12 | 14 | 16 | 18 | d | 12 + 6।
+17 | grammar-corrections | Complete the following sentence: ‘Had I known you were waiting outside, I ____’ | had invited you to come in | would invite you to come in | would be inviting you to come in | would have invited you to come in | d | Had I known = If I had known.
+18 | world-history | কোন দেশের জাতীয় সংসদ দ্বি-কক্ষ বিশিষ্ট? | মিয়ানমার | চীন | সিঙ্গাপুর | ব্রুনাই | a | চীন ও সিঙ্গাপুর এক কক্ষের।
+19 | ancient-medieval | ‘খনার বচন’-এর মূলভাব কী? | লৌকিক প্রণয়সঙ্গীত | শুদ্ধ জীবনযাপন রীতি | সামাজিক মঙ্গলবোধ | রাষ্ট্র পরিচালনা নীতি | b | কৃষি, আবহাওয়া ও দৈনন্দিন জীবনের উপদেশ।
+20 | sandhi-samas | ‘দুরবস্থা’ শব্দটি সন্ধি বিচ্ছেদ করা হলে নিচের কোনটি পাওয়া যায়? | দুঃ + অবস্থা | দূর + বস্থা | দুর + বস্থা | দূর + অবস্থা | a | বিসর্গ সন্ধি।
+21 | vocabulary | Cricket is a kind of play. It is also a kind of- | insect | food | bird | flower | a | A jumping insect that makes a chirping sound.
+23 | security-geopolitics | বিখ্যাত ‘ওয়াশিংটন কনসেনসাস’ (Washington Consensus) কোন বিষয়ের সঙ্গে জড়িত? | আন্তর্জাতিক অভিবাসন নীতি | নয়া উদারতাবাদী অর্থনৈতিক নীতি বাস্তবায়ন | অস্ত্র নিয়ন্ত্রণ | আন্তর্জাতিক সন্ত্রাসবাদ দমন | b | জন উইলিয়ামসন, ১৯৮৯: বেসরকারীকরণ, উদার বাণিজ্য।
+24 | usage-terminology | নিচের কোনটি যৌগিক কালের উদাহরণ নয়? | করছিলাম | করেছি | করছি | করব | d | সাধারণ ভবিষ্যৎ মৌলিক কাল; বাকিগুলোতে ‘আছ্’ ধাতু যুক্ত।
+25 | language-liberation | মুক্তিযুদ্ধের সময় নৌ-কমান্ড গঠিত হয় কোন সেক্টর নিয়ে? | ১০ নং সেক্টর | ১১ নং সেক্টর | ৮ নং সেক্টর | ৯ নং সেক্টর | a | ‘অপারেশন জ্যাকপট’, ১৫ আগস্ট ১৯৭১।
+26 | modern-literature | জীবনানন্দ দাশকে ‘নির্জনতম কবি’ বলে আখ্যায়িত করেন কে? | বিষ্ণু দে | বুদ্ধদেব বসু | রবীন্দ্রনাথ ঠাকুর | সৈয়দ শামসুল হক | b | রবীন্দ্রনাথ বলেছিলেন চিত্ররূপময়।
+27 | history-ancient-1947 | পলাশীর যুদ্ধ কবে সংঘটিত হয়েছিল? | জুন ২২, ১৭৫৭ | জুন ২৪, ১৭৫৭ | জুন ২৩, ১৭৫৭ | জুন ২৫, ১৭৫৭ | c | ভাগীরথী নদীর তীরে, নদীয়ায়।
+28 | synonyms-antonyms | ‘তাম্বুলিক’ শব্দের সমার্থক নয় কোনটি? | তামসিক | বারুই | পান-ব্যবসায়ী | পর্ণকার | a | তাম্বুল = পান; তামসিক = তমোগুণসম্পন্ন।
+30 | security-geopolitics | আধুনিক রাষ্ট্রব্যবস্থা উদ্ভবের সময়কাল কোনটি? | প্রাচীন গ্রীস সময়কাল | প্রথম বিশ্বযুদ্ধ পরবর্তীকাল | ১৬০০-১৮০০ সাল | প্রাচীন রোম শাসনকাল | c | ভিত্তি ওয়েস্টফেলিয়া চুক্তি, ১৬৪৮।
+31 | organizations | সর্বপ্রথম কোথায় ওপেক এর সদর দপ্তর স্থাপিত হয়? | জেনেভা | ভিয়েনা | জেদ্দা | বাগদাদ | a | ১৯৬৫ সালে ভিয়েনায় যায়; প্রতিষ্ঠা হয়েছিল বাগদাদে।
+34 | problem-solving | যদি ৯ × ৭ = ৩৫৪৫ এবং ৪ × ৩ = ১৫২০ হয় তবে, ৬ × ৮ = ? | ৩০৪০ | ৫০৪০ | ৪০৩০ | ৬০৫০ | c | দ্বিতীয়টির ৫ গুণ, তারপর প্রথমটির ৫ গুণ: ৪০, ৩০।
+35 | vocabulary | A soporific speech is likely to- | be incomprehensible | appeal primarily to emotions | put one to sleep | stimulate action | c | Latin sopor = deep sleep.
+36 | arithmetic | বার্ষিক শতকরা 10% হারে 1000 টাকার 2 বছর পর সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য কত? | 11 টাকা | 11.5 টাকা | 12 টাকা | 10 টাকা | d | P(r/100)² = 1000 × 0.01।
+37 | vocabulary | Select the word with right spelling- | Schizophrenia | Seizophrania | Scizophrenia | Schizophrania | a | Greek schizo (split) + phren (mind).
+38 | world-history | মালয়েশিয়ার প্রধানমন্ত্রী মাহাথির মোহাম্মদ-এর ২০১৮ সালের রাজনৈতিক জোট ছিল? | ইউএমএনও | বারিসান ন্যাশনাল | পার্টি পেরিকাতান | পাকাতান-হারাপান | d | ছয় দশক পর বারিসান ন্যাশনালকে হারায়।
+39 | vocabulary | Love for the whole world is called- | misanthropy | philanthropy | misogyny | benevolence | b | phil (love) + anthropos (mankind). Misanthropy is hatred of mankind.
+40 | history-ancient-1947 | বঙ্গভঙ্গ রদ হয় কোন সালে? | ১৯১১ সালে | ১৯১২ সালে | ১৯০৮ সালে | ১৯০৯ সালে | a | দিল্লি দরবারে রাজা পঞ্চম জর্জের ঘোষণা।
+41 | arithmetic | দুইটি সংখ্যার অনুপাত 7 : 5 এবং তাদের ল.সা.গু. 140 হলে সংখ্যা দুইটির গ.সা.গু. কত? | 4 | 12 | 6 | 9 | a | 35x = 140।
+42 | algebra | 2x² + 5x + 3 < 0 এর সমাধান কোনটি? | −3/2 < x < −1 | −3/2 < x < 1 | −3/2 ≤ x ≤ 1 | −3/2 < x ≤ 1 | a | (2x + 3)(x + 1) < 0।
+43 | world-history | মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল কোথায়? | হোয়াংহো নদীর তীরে | ইয়াংসিকিয়াং নদীর তীরে | নীলনদের তীরে | টাইগ্রিস ও ইউফ্রেটিস নদীর তীরে | d | শব্দের অর্থ দুই নদীর মাঝের ভূমি।
+44 | coding-spatial | একজন লোক A অবস্থান থেকে হেঁটে ডান দিকে ১০ ফুট, অতঃপর বামদিকে ২০ ফুট, তারপর বামদিকে ২০ ফুট এবং সবশেষে বামদিকে ২০ ফুট গিয়ে B অবস্থানে পৌঁছল। A ও B এর মধ্যকার দূরত্ব কত ফুট? | ৩০ ফুট | ৪০ ফুট | ১০ ফুট | ২০ ফুট | c | ওপর-নিচ কাটাকাটি; ২০ − ১০।
+45 | constitution | বাংলাদেশের প্রধান বিচারপতি নিয়োগ দেন কে? | রাষ্ট্রপতি | জাতীয় সংসদ | প্রধানমন্ত্রী | স্পিকার | a | ৯৫ অনুচ্ছেদ।
+46 | synonyms-antonyms | ‘সরল’ শব্দের বিপরীতার্থক নয় নিচের কোনটি? | বক্র | গরল | কুটিল | জটিল | b | গরল = বিষ; বিপরীত অমৃত।
+47 | arithmetic | নিচের কোনটি মৌলিক সংখ্যা? | ৪৭ | ৮৭ | ৯১ | ১৪৩ | a | ৩ × ২৯, ৭ × ১৩, ১১ × ১৩।
+48 | world-history | বাইজেনটাইন (Byzantine) সাম্রাজ্যের রাজধানী ছিল কোন নগরী? | লিসবন | কনস্টান্টিনোপল | প্যারিস | ভিয়েনা | b | অটোমানরা দখল করে ১৪৫৩ সালে; এখন ইস্তাম্বুল।
+49 | vocabulary | When we want to mean a government by the richest class we use the term- | Oligarchy | Plutocracy | Cryptocracy | Aristocracy | b | Greek ploutos means wealth. Oligarchy is rule by a few.
+50 | world-history | ফোকেটিং (Folketing) কোন দেশের আইন সভা? | ডেনমার্ক | বেলজিয়াম | নরওয়ে | ফিনল্যান্ড | a | নরওয়ের স্টোরটিং।
+51 | security-geopolitics | Cozy Bear একটি কী? | চুক্তি | হ্যাকার গ্রুপ | বিনোদনকেন্দ্র | নদী | b | রুশ গোয়েন্দা সংশ্লিষ্ট বলে ধরা হয় (APT29)।
+52 | vocabulary | Hospitals ____ the sick. | operate | treat | admit | nurse | b | Treat = give medical care to.
+55 | world-history | ন্যাশনাল লীগ ফর ডেমোক্রেসি কোন দেশের রাজনৈতিক দল? | মালয়েশিয়া | মিয়ানমার | ভারত | থাইল্যান্ড | b | নেত্রী অং সান সু চি।
+56 | world-history | মায়া সভ্যতা বিশ্বের কোন অঞ্চলে বিরাজমান ছিল? | পূর্ব এশিয়া | মধ্য আমেরিকা | মধ্যপ্রাচ্য | পূর্ব আফ্রিকা | b | মেক্সিকো, গুয়াতেমালা, বেলিজ; ইনকা পেরুতে।
+57 | security-geopolitics | কাতার সংকটের (২০১৭) সময় কোন দেশটি কাতারের সাথে কূটনৈতিক সম্পর্ক ছিন্ন করে নাই? | বাহরাইন | সংযুক্ত আরব আমিরাত | মিশর | কুয়েত | d | কুয়েত মধ্যস্থতা করে; মিটমাট ২০২১ সালে।
+59 | language-liberation | কোন বিদেশী পত্রিকা বঙ্গবন্ধুকে ‘রাজনীতির কবি’ (Poet of Politics) উপাধি দিয়েছিলেন? | নিউজ উইকস | দি ইকনমিস্ট | টাইম | গার্ডিয়ান | a | সাংবাদিক লোরেন জেনকিন্স।
+60 | problem-solving | যদি 2 × 3 = 812, 4 × 5 = 1620 হয় তবে 6 × 7 = ? | 2428 | 2442 | 42 | 1214 | a | প্রতিটি সংখ্যার 4 গুণ পাশাপাশি।
+61 | parts-of-speech | The warning of the authority falls on deaf ears. Here ‘warning’ does the function of- | adverb | adjective | verb | noun | d | The + -ing + of = verbal noun.
+62 | arithmetic | একটি আয়তক্ষেত্রের দৈর্ঘ্য 18 সেমি. এবং প্রস্থ 10 সেমি.। আয়তক্ষেত্রটির দৈর্ঘ্য বৃদ্ধি করে 25 সেমি. করা হলো। আয়তক্ষেত্রটির প্রস্থ কত হলে ক্ষেত্রফল অপরিবর্তিত থাকবে? | 7.2 সেমি | 7.3 সেমি | 7 সেমি | 7.1 সেমি | a | 180 ÷ 25।
+63 | vocabulary | The word ‘culinary’ is related to | printing | cooking | dress | musical instruments | b | Latin culina = kitchen.
+64 | organizations | ১৯৪৫ সালে প্রতিষ্ঠাকালীন সময়ে জাতিসংঘের মোট কতটি সদস্য রাষ্ট্র ছিল? | ৫০ | ৫১ | ৪৮ | ৪৯ | b | এখন ১৯৩।
+65 | modern-literature | বেগম রোকেয়া সাখাওয়াত হোসেন রচিত গ্রন্থ কোনটি? | পদ্মমণি | পদ্মাবতী | পদ্মগোখরা | পদ্মরাগ | d | উপন্যাস, ১৯২৪।
+66 | grammar-corrections | Identify the correct passive form: ‘Do you know them?’ | Are they known by you? | Would they be known by you? | Are they known with you? | Are they known to you? | d | Known to.
+67 | algebra | ∣1 − 2x∣ < 1 এর সমাধান- | −2 < x < 1 | −1 < x < 0 | 0 < x < 1 | −1 < x < 1 | c | −1 < 1 − 2x < 1।
+68 | sounds-words | বিভক্তিহীন নাম-শব্দকে কী বলে? | প্রাতিপদিক | নাম-পদ | মৌলিক শব্দ | কৃদন্ত শব্দ | a | বিভক্তি যুক্ত হলে পদ হয়।
+69 | vocabulary | ‘Panacea’ means- | cure-all | pancreatic | widespread disease | gland | a | Widespread disease = pandemic.
+70 | parts-of-speech | What is the plural number of ‘ovum’? | ovams | ovumes | ovums | ova | d | Latin -um becomes -a: datum, data.
+71 | verbal-reasoning | কোন শব্দযুগলটি ভিন্ন? | False, True | Sharp, Blunt | Love, Affection | Abundance, Scarcity | c | বাকিগুলো বিপরীত, এটি সমার্থক।
+72 | constitution | বাংলাদেশের সংবিধানে মোট কয়টি তফসিল আছে? | ৭টি | ৮টি | ৫টি | ৬টি | a | ১১ ভাগ, ১৫৩ অনুচ্ছেদ।
+73 | arithmetic | ০.৪ × ০.০২ × ০.০৮ = ? | ০.০০০৬৪ | ৬.৪০০০০ | ০.৬৪০০০ | ০.০৬৪০০ | a | ৪ × ২ × ৮ = ৬৪; দশমিকের পর ৫ ঘর।
+74 | arithmetic | নিচের কোন ভগ্নাংশটি বৃহত্তম? | ৬/১১ | ৮/১৪ | ৩/৫ | ৫/৮ | d | ০.৫৪, ০.৫৭, ০.৬০, ০.৬২৫।
+75 | sounds-words | ‘তুমি তো ভারি সুন্দর ছবি আঁক!’ বাক্যটিতে কোন প্রকারের অব্যয় পদ ব্যবহৃত হয়েছে? | অনন্বয়ী অব্যয় | অনুকার অব্যয় | পদান্বয়ী অব্যয় | অনুসর্গ অব্যয় | a | বাক্যের অন্য পদের সাথে সম্পর্ক নেই, শুধু ভাব বোঝায়।
+77 | writers-works | ‘A Christmas Carol’ is a ____ by Charles Dickens. | Ballad | sketch story | historical novel | short novel | d | The miser Scrooge changes after the visits of three spirits (1843).
+78 | sounds-words | কোনটি অপাদান কারক? | গৃহহীনে গৃহ দাও | জিজ্ঞাসিব জনে জনে | ট্রেন স্টেশন ছেড়েছে | বনে বাঘ আছে | c | স্টেশন থেকে সরে যাওয়া।
+79 | modern-literature | ‘বাঁধন হারা’ কাজী নজরুল ইসলামের কোন ধরনের রচনা? | ভ্রমণ কাহিনী | উপন্যাস | নাটক | কবিতা | b | বাংলা সাহিত্যের প্রথম পত্রোপন্যাস, ১৯২৭।
+80 | environment-diplomacy | ২০১৮ সালের বিশ্ব পরিবেশ দিবসের প্রতিপাদ্য বিষয় কোনটি? | জলবায়ু উষ্ণতা প্রতিরোধ তহবিল গড়ি | প্লাস্টিক (plastic) দূষণকে পরাজিত করি | সবুজ বিশ্ব গড়ে তুলি | জলবায়ু উষ্ণতাকে রুখে দেই | b | Beat Plastic Pollution; ২০২৩ ও ২০২৫ সালেও একই।
+81 | sandhi-samas | কোনটি ব্যতিহার বহুব্রীহির উদাহরণ? | অজানা | দোতলা | আশীবিষ | কানাকানি | d | একই কাজ পরস্পর করা।
+82 | parts-of-speech | ‘There was a small reception following the wedding.’ The word ‘following’ is a/an- | preposition | adjective | adverb | noun | a | It means after and has the object ‘the wedding’.
+83 | synonyms-antonyms | ‘আগুন’-এর সমার্থক শব্দ কোনটি? | ভাতি | অনল | অংশু | জ্যোতি | b | আরও: বহ্নি, পাবক, হুতাশন।
+84 | constitution | বাংলাদেশের প্রধানমন্ত্রী হবার ন্যূনতম বয়স কত? | ৩৫ বছর | ২৫ বছর | ২০ বছর | ৩০ বছর | b | সংসদ সদস্যের বয়সই; রাষ্ট্রপতির ৩৫।
+85 | world-history | কোন সালে হিটলার জার্মান চ্যান্সেলর নিযুক্ত হন? | ১৯৩৩ | ১৯৩৪ | ১৯৩১ | ১৯৩২ | a | ৩০ জানুয়ারি; ফুয়েরার হন ১৯৩৪।
+86 | vocabulary | Which of the following words has been formed with a prefix? | amoral | authentic | amnesia | aspersions | a | a- (not) + moral.
+87 | vocabulary | লেফটেন্যান্ট জেনারেল শব্দের ‘লেফটেন্যান্ট’ এর সঠিক ইংরেজি বানান কোনটি? | Lieaftenant | Leaftenant | Leiftenant | Lieutenant | d | Lie + u + tenant.
+88 | constitution | নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে? | অনুচ্ছেদ ২৩ | অনুচ্ছেদ ২৪ | অনুচ্ছেদ ২১ | অনুচ্ছেদ ২২ | d | রাষ্ট্র পরিচালনার মূলনীতি।
+90 | ages-quotations | ‘To be, or not to be, that is the question’ is a famous soliloquy from- | Macbeth | King Lear | Othello | Hamlet | d | A soliloquy is spoken alone on the stage.
+91 | vocabulary | ‘Geriatrics’ is the branch of medicine concerned with the diseases and care of- | newly-weds | old women | newborn babies | old people | d | Greek geras = old age.
+92 | series-progressions | 1/√2, 1, √2, ... ধারাটির কোন পদ 8√2 হবে? | ৯তম পদ | ১০তম পদ | ১১তম পদ | ১২তম পদ | a | (√2)ⁿ⁻² = (√2)⁷।
+93 | verbal-reasoning | নিচের উপমাটি পূর্ণকারী শব্দ কোনটি? Finger : Hand :: Leaf : ____ | Flower | Twig | Tree | Branch | b | যেখানে সরাসরি লেগে থাকে।
+94 | history-ancient-1947 | প্রতাপ আদিত্য কে ছিলেন? | বাংলার বারো ভূঁইয়াদের একজন | রাজপুত রাজা | বাংলার শাসক | মোগল সেনাপতি | a | যশোরের জমিদার।
+96 | arithmetic | একটি দ্রব্য 180 টাকায় বিক্রয় করায় 10% ক্ষতি হলো। দ্রব্যটির ক্রয়মূল্য- | 200 টাকা | 210 টাকা | 162 টাকা | 198 টাকা | a | 180 ÷ 0.9।
+98 | usage-terminology | ‘Hand out’-এর শুদ্ধ বাংলা পরিভাষা হচ্ছে: | হস্তপত্র | জ্ঞাপনপত্র | তথ্যপত্র | প্রচারপত্র | b | বাংলা একাডেমির পরিভাষা।
+100 | usage-terminology | সাধু ও চলিত ভাষার মূল পার্থক্য কোন পদে বেশি দেখা যায়? | বিশেষ্য ও ক্রিয়া | বিশেষণ ও ক্রিয়া | বিশেষ্য ও বিশেষণ পদে | ক্রিয়া ও সর্বনাম | d | করিয়াছি-করেছি, তাহার-তার।

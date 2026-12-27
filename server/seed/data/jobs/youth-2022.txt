@@ -1,0 +1,45 @@
+@exam যুব উন্নয়ন অধিদপ্তর ২০২২ | Youth Development 2022
+# Assistant Upazila Youth Development Officer, 30 December 2022.
+3 | sounds-words | ‘সঞ্চয়’ শব্দের যুক্তবর্ণ কোনটি? | চ, ঞ | ছ, চ | ঞ, চ | চ, ঙ | c | ঞ + চ = ঞ্চ।
+6 | sounds-words | খাঁটি বাংলা উপসর্গ কয়টি? | ২০টি | ২১টি | ২২টি | ২৫টি | b | তৎসম উপসর্গ ২০টি।
+7 | sandhi-samas | ‘উপশহর’ কোন সমাস? | অব্যয়ীভাব | তৎপুরুষ | কর্মধারয় | বহুব্রীহি | a | শহরের সদৃশ; পূর্বপদ অব্যয়।
+8 | sandhi-samas | ‘পরীক্ষা’ এর সন্ধি বিচ্ছেদ কোনটি? | পরী + ঈক্ষা | পরি + ঈক্ষা | পরী + ইক্ষা | পরি + ইক্ষা | b | ই + ঈ = ঈ।
+9 | sounds-words | ‘মুষলধারে বৃষ্টি পড়ছে’- বাক্যে ‘বৃষ্টি’ কোন কারকে কোন বিভক্তি? | কর্তা কারকে সপ্তমী | কর্ম কারকে শূন্য | কর্তা কারকে শূন্য | করণ কারকে শূন্য | c | কী পড়ছে? বৃষ্টি নিজেই পড়ছে, তাই কর্তা।
+10 | usage-terminology | মেঘ গর্জন করলে ময়ূর নৃত্য করে। এটি কোন বাক্যের উদাহরণ? | সরল বাক্য | যৌগিক বাক্য | জটিল বাক্য | মিশ্র বাক্য | a | সমাপিকা ক্রিয়া একটিই, ‘করে’।
+11 | usage-terminology | বাক্যের কোন যতিচিহ্নে থামার প্রয়োজন নেই? | কমা | হাইফেন | দাঁড়ি | কোলন | b | ইলেক ও ব্র্যাকেটেও থামতে হয় না।
+12 | synonyms-antonyms | ‘আকাশ’ শব্দের প্রতিশব্দ কোনটি? | বিভাবরী | অম্বর | নীলাম্বু | অশনি | b | বিভাবরী রাত, নীলাম্বু সমুদ্র, অশনি বজ্র।
+13 | usage-terminology | ‘কোনোভাবেই যা নিবারণ করা যায় না’- এক কথায় প্রকাশ কোনটি? | অনিবার্য | দুর্নিবার | দুর্জয় | দুর্লভ | a | দুর্নিবার হলো যা নিবারণ করা কষ্টকর।
+17 | synonyms-antonyms | ‘আবির্ভাব’ শব্দের বিপরীত শব্দ কোনটি? | অভাব | তিরোভাব | তিরোধান | ভাবাবেগ | b | আবির্ভাব প্রকাশ, তিরোভাব অদৃশ্য হওয়া।
+18 | sounds-words | শব্দের আভিধানিক অর্থকে কী বলে? | লক্ষ্যার্থ | সরলার্থ | গৌণার্থ | বাচ্যার্থ | d | মুখ্যার্থও বলা হয়।
+20 | usage-terminology | ‘বিদ্বান সকলের দ্বারা সমাদৃত হন।’ একে কোন বাচ্য বলে? | ভাববাচ্য | কর্মকর্তৃবাচ্য | কর্তাবাচ্য | কর্মবাচ্য | d | কর্মের প্রাধান্য, কর্তার সাথে ‘দ্বারা’।
+21 | idioms-phrases | The phrase ‘make up for’ means- | compensate | ignore | made for | understand | a | You must make up for the lost time.
+22 | idioms-phrases | This culture is alien ____ our society. | with | in | into | to | d | Alien to = strange to, not part of.
+23 | grammar-corrections | If they helped me, I ____. | would succeed | would have succeeded | succeeded | will succeed | a | Second conditional: if + past, would + base verb.
+24 | grammar-corrections | We found the house- | abandoned | have abandoned | to be abandoned | none of the above | a | Find + object + past participle.
+27 | grammar-corrections | Two-thirds of the mangoes ____ rotten. | was | were | has been | none of the above | b | With a fraction the verb follows the noun after ‘of’.
+28 | grammar-corrections | Which one is a correct sentence? | The man as well as his sons were present. | The man as well as his sons was present. | The man as well his sons are present. | The man as well as his sons have been present. | b | With ‘as well as’ the verb follows the first subject.
+29 | idioms-phrases | The expression “take into account” means- | Count numbers | Consider | Think seriously | Assess | b | Take account of has the same meaning.
+30 | parts-of-speech | You are ____ Maradona, I see. | an | the | a | none of the above | c | A + a famous name = someone like that person.
+33 | writers-works | Which one of the following is correct? | “Ode to Autumn” is an essay by John Keats. | “The Waste Land” is a poem by T.S. Eliot. | “Of Reading” is a drama by Bertrand Russell. | “Animal Farm” is an epic by George Orwell. | b | Animal Farm is a short novel; The Waste Land appeared in 1922.
+34 | vocabulary | Synonym of the word ‘consolidate’ is- | contrive | conspire | strengthen | think of | c | Make stronger or join into one.
+38 | grammar-corrections | I know their residence. (make it complex) | I know where they reside. | I know where did they reside. | I know where are they residing. | None of the above | a | A noun clause keeps the order subject + verb.
+41 | algebra | দুই অঙ্ক বিশিষ্ট একটি সংখ্যার অঙ্কদ্বয়ের সমষ্টি ১২। অঙ্কদ্বয় স্থান পরিবর্তন করলে সংখ্যাটির মান ৫৪ বৃদ্ধি পায়। সংখ্যাটি কত? | ৩৯ | ৪৮ | ৫৭ | ৭৫ | a | অঙ্কের পার্থক্য ৫৪ ÷ ৯ = ৬।
+42 | algebra | দুটি ক্রমিক সংখ্যার বর্গের অন্তর ২৭ হলে সংখ্যা দুটি কত? | ১১ ও ১২ | ১২ ও ১৩ | ১৩ ও ১৪ | ১৪ ও ১৫ | c | বর্গের অন্তর = দুই সংখ্যার যোগফল।
+43 | sets-probability | 1/6! + 1/7! = x/8! হলে x এর মান কত? | 64 | 56 | 48 | 42 | a | 8!/6! + 8!/7! = 56 + 8।
+46 | arithmetic | কোন সংখ্যার ৩৭% হতে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হবে? | ৩৭ | ৩৭০ | ১০০ | ২০০ | d | ৩৭% = ৭৪।
+47 | arithmetic | ভাজক ভাগফলের ১০ গুণ, ভাজক ০.৫ হলে ভাজ্য কত? | ২.৫ | ০.২৫ | ০.০২৫ | কোনোটিই নয় | c | ভাগফল ০.০৫; ০.৫ × ০.০৫।
+48 | geometry | ১৬ সে.মি. ব্যাস বিশিষ্ট বৃত্তের অন্তর্নিহিত বর্গক্ষেত্রের ক্ষেত্রফল কত? | ৯৬ ব. সে.মি. | ১২৮ ব. সে.মি. | ১৪৪ ব. সে.মি. | ১৯৬ ব. সে.মি. | b | কর্ণ = ব্যাস; ১৬² ÷ ২।
+49 | geometry | একটি সুষম পেন্টাগনের অন্তঃস্থ কোণগুলোর সমষ্টি কত? | ৫৪০° | ৪৫০° | ৭২০° | ৬৪০° | a | (৫ − ২) × ১৮০°।
+50 | arithmetic | কোন দেশের স্থূল জন্মহার ২৫ এবং স্থূল মৃত্যুহার ১০ হলে জনসংখ্যা বৃদ্ধির শতকরা হার কত? | ১.৫% | ০.১৫% | ০.৭৫% | ৭.৫% | a | হার দুটি প্রতি হাজারে: ১৫/১০০০।
+51 | algebra | a, b, c, d ক্রমিক পূর্ণসংখ্যা হলে নিচের কোনটি পূর্ণবর্গ সংখ্যা? | abcd | abcd + 1 | abcd − 1 | None | b | যেমন 1·2·3·4 + 1 = 25।
+53 | geometry | (90° − x) কোণের সম্পূরক কোণের মান কত? | x | 90° + x | x − 90° | 90° − x | b | 180° − (90° − x)।
+54 | arithmetic | ক্রয়মূল্য ও বিক্রয়মূল্যের অনুপাত কত হলে লাভের পরিমাণ ২০% হবে? | ৫ : ৬ | ৪ : ৫ | ৫ : ৭ | ৩ : ৪ | a | ১০০ : ১২০।
+55 | arithmetic | 3A = 2B; 3B = 5C এবং 4C = 5D হলে, A : B : C : D = কত? | 50 : 75 : 36 : 45 | 36 : 75 : 50 : 40 | 50 : 75 : 45 : 36 | 18 : 12 : 20 : 25 | c | 2 : 3, 5 : 3 ও 5 : 4 মেলান।
+57 | geometry | একটি বৃত্তের পরিধি ১৫৪ সে.মি. হলে এর বৃহত্তম জ্যা এর দৈর্ঘ্য কত? | ৪২ সে.মি. | ৪৯ সে.মি. | ৫৬ সে.মি. | ৬৩ সে.মি. | b | বৃহত্তম জ্যা ব্যাস; ১৫৪ × ৭/২২।
+58 | geometry | একটি ঘনকের এক বাহুর দৈর্ঘ্য ৪ মিটার হলে ঘনকটির সমগ্রতলের ক্ষেত্রফল কত? | ৭২ ব. মি. | ৯৬ ব. মি. | ১২৮ ব. মি. | ১৪৪ ব. মি. | b | ৬ × ৪²।
+59 | arithmetic | ৯টি সংখ্যার যোগফল ৫৩০। প্রথম ৫টির গড় ৫৬ এবং শেষের ৫টির গড় ৬২ হলে পঞ্চম সংখ্যাটি কত? | ৫০ | ৫৫ | ৬০ | ৬৫ | c | ২৮০ + ৩১০ − ৫৩০।
+61 | economy-agriculture | পদ্মা সেতুর দৈর্ঘ্য কত? | ৬ কিমি | ৬.১৫ কিমি | ৭.১৫ কিমি | ৮.১৫ কিমি | b | স্প্যান ৪১টি; উদ্বোধন ২৫ জুন ২০২২।
+68 | economy-agriculture | দেশের প্রথম মেট্রোরেল উদ্বোধন করা হয় কবে? | ২৬ ডিসেম্বর, ২০২২ | ২৫ ডিসেম্বর, ২০২২ | ২৮ ডিসেম্বর, ২০২২ | ২৯ ডিসেম্বর, ২০২২ | c | উত্তরা থেকে আগারগাঁও অংশ।
+74 | language-liberation | বাঙালির মুক্তির সনদ ‘ছয় দফা’ কোন তারিখে আনুষ্ঠানিকভাবে ঘোষিত হয়? | ২৩ ফেব্রুয়ারি, ১৯৬৬ | ২৩ জুন, ১৯৬৬ | ২৩ মার্চ, ১৯৬৬ | ২৩ জানুয়ারি, ১৯৬৬ | c | লাহোরে প্রথম তোলা হয় ৫ ফেব্রুয়ারি।
+77 | language-liberation | মুজিবনগর সরকার কত তারিখে শপথ গ্রহণ করে? | ১০ এপ্রিল, ১৯৭১ | ১৭ এপ্রিল, ১৯৭১ | ২৭ মার্চ, ১৯৭১ | ১ ডিসেম্বর, ১৯৭১ | b | গঠিত হয় ১০ এপ্রিল।
+79 | security-geopolitics | কোনটি পারমাণবিক অস্ত্রধারী দেশ নয়? | যুক্তরাষ্ট্র | চীন | রাশিয়া | জার্মানি | d | স্বীকৃত পাঁচ: যুক্তরাষ্ট্র, রাশিয়া, চীন, ফ্রান্স, যুক্তরাজ্য।

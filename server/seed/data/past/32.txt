@@ -1,0 +1,94 @@
+# 32nd BCS (special), set 1 (100 questions), from the question bank. Left out: disputed answers and questions that do not read clearly.
+1 | synonyms-antonyms | ‘বৃক্ষ’ শব্দের সমার্থক শব্দ কোনটি? | কলাপী | নীরধি | বিটপী | অবনি | c | কলাপী ময়ূর, নীরধি সমুদ্র, অবনি পৃথিবী।
+2 | usage-terminology | ‘Subconscious’ শব্দটির বাংলা পারিভাষিক শব্দ হলো- | অর্ধচেতন | অবচেতন | চেতনাহীন | চেতনাপ্রবাহ | b | Unconscious অচেতন, stream of consciousness চেতনাপ্রবাহ।
+3 | sounds-words | কোনটি ইংরেজি শব্দ? | ম্যাজেন্টা | পিস্তল | আলমারি | কমা | d | পিস্তল ও আলমারি পর্তুগিজ, ম্যাজেন্টা ইতালীয়।
+4 | ancient-medieval | ‘শূন্যপুরাণ’ রচনা করেছেন- | রামাই পণ্ডিত | শ্রীকর নন্দী | বিজয় গুপ্ত | লোচন দাস | a | ধর্মপূজার গদ্য-পদ্য মিশ্রিত চম্পুকাব্য।
+5 | sounds-words | কোন শব্দ গঠনে বাংলা উপসর্গ ব্যবহৃত হয়েছে? | পরাকাষ্ঠা | অভিব্যক্তি | পরিশ্রান্ত | অনাবৃষ্টি | d | ‘অনা’ বাংলা; পরা, অভি, পরি সংস্কৃত উপসর্গ।
+6 | modern-literature | ‘পালামৌ’ ভ্রমণকাহিনীটি কার রচনা? | শরৎচন্দ্র চট্টোপাধ্যায় | সুনীল গঙ্গোপাধ্যায় | সঞ্জীবচন্দ্র চট্টোপাধ্যায় | তারাশঙ্কর বন্দ্যোপাধ্যায় | c | বঙ্কিমচন্দ্রের বড় ভাই; ‘বন্যেরা বনে সুন্দর’ উক্তিটি এখানেই।
+7 | sandhi-samas | ‘আলোছায়া’ পদটি কোন সমাসের অন্তর্গত? | দ্বন্দ্ব সমাস | অব্যয়ীভাব সমাস | তৎপুরুষ সমাস | কর্মধারয় সমাস | a | আলো ও ছায়া: দুই পদই প্রধান।
+8 | sounds-words | কোনটি সাধিত শব্দ নয়? | পানসা | ফুলেল | গোলাপ | হাতল | c | গোলাপ মৌলিক; পানি + সা, ফুল + এল, হাত + ল।
+9 | modern-literature | ‘দিবারাত্রির কাব্য’ কার লেখা উপন্যাস? | তারাশঙ্কর বন্দ্যোপাধ্যায় | শ্রীকুমার বন্দ্যোপাধ্যায় | ঈশানচন্দ্র বন্দ্যোপাধ্যায় | মানিক বন্দ্যোপাধ্যায় | d | প্রকাশ ১৯৩৫।
+10 | modern-literature | কাজী নজরুল ইসলাম রচিত গল্প কোনটি? | পদ্মরাগ | পদ্মগোখরা | পদ্মাপুরাণ | পদ্মাবতী | b | ‘শিউলিমালা’ গ্রন্থের গল্প; পদ্মরাগ রোকেয়ার উপন্যাস।
+11 | modern-literature | ‘আনোয়ারা’ গ্রন্থটি কার রচনা? | কাজী এমদাদুল হক | মীর মশাররফ হোসেন | মোহাম্মদ নজিবর রহমান | ইসমাইল হোসেন সিরাজী | c | ১৯১৪; ‘আবদুল্লাহ’ কাজী ইমদাদুল হকের।
+12 | modern-literature | ‘বীরবল’ ছদ্মনামে কে লিখতেন? | রবীন্দ্রনাথ ঠাকুর | মুনীর চৌধুরী | সমরেশ বসু | প্রমথ চৌধুরী | d | ‘সবুজপত্র’ সম্পাদক; সমরেশ বসু ছিলেন কালকূট।
+13 | usage-terminology | কোনটি শুদ্ধ বানান? | আকাংখা | আকাঙ্ক্ষা | আকাঙ্খা | আকাংক্ষা | b | ঙ + ক্ষ।
+14 | synonyms-antonyms | কোনটি ‘বাতাস’ শব্দের সমার্থক নয়? | পাবক | মারুত | পবন | অনিল | a | পাবক আগুন; অনিল বাতাস, অনল আগুন।
+15 | sounds-words | ভাষার ক্ষুদ্রতম একক কোনটি? | বর্ণ | শব্দ | অক্ষর | ধ্বনি | d | বর্ণ ধ্বনির লিখিত চিহ্ন; বাক্যের একক শব্দ।
+17 | usage-terminology | ‘গাছপাথর’ বাগধারাটির অর্থ- | ভূমিকা করা | হিসাব-নিকাশ | অসম্ভব বস্তু | বাড়াবাড়ি করা | b | ‘বয়সের গাছপাথর নেই’: বয়সের হিসাব নেই।
+18 | modern-literature | ‘তুমি অধম, তাই বলিয়া আমি উত্তম হইব না কেন?’ এই প্রবাদটির রচয়িতা কে? | মীর মশাররফ হোসেন | রোকেয়া সাখাওয়াত হোসেন | বঙ্কিমচন্দ্র চট্টোপাধ্যায় | রবীন্দ্রনাথ ঠাকুর | c | ‘কপালকুণ্ডলা’ উপন্যাসে।
+19 | modern-literature | ভাষা আন্দোলন বিষয়ক উপন্যাস কোনটি? | আরেক ফাল্গুন | জীবন ঘষে আগুন | নন্দিত নরকে | পিঙ্গল আকাশ | a | জহির রায়হান, ১৯৬৯।
+20 | modern-literature | মুক্তিযুদ্ধনির্ভর রচনা কোনটি? | এইসব দিন রাত্রি | নূরলদীনের সারা জীবন | একাত্তরের দিনগুলি | সৎ মানুষের খোঁজে | c | জাহানারা ইমামের দিনলিপি, ১৯৮৬।
+21 | synonyms-antonyms | Choose the correct synonym for ‘Extempore’: | Planned | Improvise | Impromptu | Immediate | c | Both mean done without preparation; improvise is a verb.
+22 | synonyms-antonyms | Choose the correct synonym for ‘Menacing’: | Encouraging | Alarming | Promising | Auspicious | b | Menacing = threatening.
+24 | synonyms-antonyms | Choose the correct antonym for ‘Cynical’: | Pessimistic | Gullible | Equivocal | Liberal | b | A cynic trusts nobody; a gullible person trusts everybody.
+25 | grammar-corrections | “We were no more surprised than Rahman.” This means: | We were less surprised than Rahman. | We were all surprised. | Rahman was less surprised than us. | We were as surprised as Rahman. | d | ‘No more ... than’ puts the two on the same level.
+26 | grammar-corrections | “Not once has our neighbour invited us into his house.” This means: | Our neighbour has invited us into his house not once but many times. | Our neighbour has never invited us into his house. | Occasionally our neighbour has invited us into his house. | Our neighbour has not always invited us into his house. | b | Not once = never; note the inversion.
+27 | grammar-corrections | Travellers ____ their reservation well in advance if they want to visit the St. Martin's island. | had better to get | had to better get | had better get | had better got | c | Had better + base verb.
+28 | grammar-corrections | After food has been dried or canned ____ for later consumption. | it should be stored | that it should be stored | should be stored | which should be stored | a | The main clause needs its own subject and verb.
+29 | idioms-phrases | Despite being a brilliant scientist, he does not seem to get his ideas across. ‘Get his ideas across’ means- | make his ideas understood | get his ideas down pat | summarise his ideas | put together his ideas | a | Get across = communicate clearly.
+30 | synonyms-antonyms | What may be considered courteous in one culture may be arrogant in another. ‘Courteous’ means- | flimsy | coarse | gracious | friendly | c | Gracious = polite and kind.
+31 | grammar-corrections | Find the wrong part: “Every man or woman should vote for the candidate of their choice.” | Every | should | for | their | d | In formal grammar ‘every’ takes ‘his or her’.
+32 | grammar-corrections | Find the wrong part: “A doctor may be able to diagnose a problem perfect, but he may not be able to find a drug to which the patient will respond.” | to diagnose | perfect | to which | will respond | b | An adverb is needed: perfectly.
+33 | grammar-corrections | Find the wrong part: “A good way to improve listening skills is by watch television.” | to | improve | by | watch | d | After a preposition use -ing: by watching.
+35 | verbal-reasoning | Patron : support | spouse : divorce | Artist : imitation | Counselor : advice | Restaurant : customer | c | A patron gives support; a counselor gives advice.
+36 | verbal-reasoning | Heart : human | Wall : brick | Hand : child | Kitchen : house | Engine : car | d | The part that keeps the whole running.
+37 | idioms-phrases | “No news is good news” means- | It is likely that we expect bad news. | It is likely to have bad news. | It is likely that nothing bad has happened. | It is unlikely that nothing bad has happened. | c | Bad news travels fast, so silence is a good sign.
+38 | idioms-phrases | “A bird in hand is worth two in the bush” means- | Take what you have got readily available rather than expecting better in the future. | The seen is better than the unseen. | Promises are better than actuals. | It is no good beating about the bush. | a | A sure thing beats a bigger chance.
+39 | grammar-corrections | The sentence ‘Who would have thought Shylock was so unkind’ expresses- | hyperbole | interrogation | command | wonder | d | A rhetorical question that shows surprise.
+41 | people-culture | প্রথম বাংলাদেশি এভারেস্ট বিজয়ী মুসা ইব্রাহীম কোন সালে মাউন্ট এভারেস্ট শৃঙ্গে আরোহণ করেন? | ২০০৮ | ২০১১ | ২০০৯ | ২০১০ | d | ২৩ মে ২০১০।
+42 | bangladesh-geography | তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত? | করিমগঞ্জ | খোয়াই | পেট্রাপোল | ডাউকি | d | মেঘালয় রাজ্যে।
+43 | government-politics | BTRC-এর ইংরেজি পূর্ণরূপ কোনটি? | Bangladesh Telephone Regulatory Commission | Bangladesh Telecommunication Regulatory Commission | Bangladesh Telecom Regulatory Commission | Bangladesh Telephone and Telegraph Regulatory Commission | b | যাত্রা শুরু ৩১ জানুয়ারি ২০০২।
+44 | economy-agriculture | বাংলাদেশ রেলওয়ের সর্ববৃহৎ কারখানা কোথায়? | চট্টগ্রাম | পাকশি | সৈয়দপুর | আখাউড়া | c | নীলফামারী জেলা, প্রতিষ্ঠা ১৮৭০।
+45 | economy-agriculture | বাংলাদেশের White gold কোনটি? | ইলিশ | পাট | রূপা | চিংড়ি | d | পাট হলো সোনালি আঁশ।
+46 | bangladesh-geography | বাংলাদেশের কোন জেলাটি বাংলাদেশ-ভারত সীমান্তের মধ্যে নয়? | পঞ্চগড় | সাতক্ষীরা | হবিগঞ্জ | কক্সবাজার | d | কক্সবাজারের সীমান্ত মিয়ানমারের সাথে।
+47 | economy-agriculture | ‘সোনালিকা’ ও ‘আকবর’ বাংলাদেশের কৃষি ক্ষেত্রে কিসের নাম? | উন্নত কৃষি যন্ত্রপাতির নাম | উন্নত জাতের ধানের নাম | দুটি কৃষি বিষয়ক বেসরকারি সংস্থার নাম | উন্নত জাতের গমের নাম | d | আরও আছে কাঞ্চন, বলাকা, দোয়েল।
+48 | people-culture | ‘আলোকিত মানুষ চাই’ এটি কোন প্রতিষ্ঠানের স্লোগান? | জাতীয় গ্রন্থ কেন্দ্র | বিশ্বসাহিত্য কেন্দ্র | সুশাসনের জন্য নাগরিক | পাবলিক লাইব্রেরী | b | প্রতিষ্ঠাতা আবদুল্লাহ আবু সায়ীদ, ১৯৭৮।
+49 | people-culture | বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য-প্রস্থের অনুপাত কোনটি? | ৮ : ৫ | ১০ : ৬ | ১১ : ৮ | ১১ : ৭ | b | বৃত্তের ব্যাসার্ধ দৈর্ঘ্যের পাঁচ ভাগের এক ভাগ।
+50 | economy-agriculture | কোন জেলায় চা-বাগান বেশি? | সিলেট | হবিগঞ্জ | মৌলভীবাজার | বান্দরবান | c | চা গবেষণা কেন্দ্র এ জেলার শ্রীমঙ্গলে।
+51 | world-history | জনসংখ্যার ভিত্তিতে বৃহত্তর মুসলিম রাষ্ট্র কোনটি? | পাকিস্তান | সৌদি আরব | মিশর | ইন্দোনেশিয়া | d | পরীক্ষার সময়ের তথ্য।
+52 | organizations | রেডক্রসের সদর দপ্তর কোথায় অবস্থিত? | প্যারিস | লন্ডন | নিউইয়র্ক | জেনেভা | d | প্রতিষ্ঠা ১৮৬৩।
+53 | world-history | ‘জুলিয়াস সীজার’ কেন বিখ্যাত? | রোমান সম্রাট হিসেবে | বর্ণবাদ বিরোধী হিসেবে | ব্রিটেনের রাজা হিসেবে | আমেরিকার প্রেসিডেন্ট হিসেবে | a | রোমের একনায়ক, নিহত খ্রি.পূ. ৪৪; আনুষ্ঠানিক প্রথম সম্রাট অগাস্টাস।
+54 | world-history | পূর্ব তিমুরের রাজধানী কোথায়? | লাসা | পোর্টো নোভো | দিলি | তিয়েন আন মেন | c | স্বাধীনতা ২০ মে ২০০২।
+55 | world-history | নোবেল পুরস্কার বিজয়ী ‘তাওয়াক্কুল কারমান’ কোন দেশের নাগরিক? | ইরান | ইন্দোনেশিয়া | তুরস্ক | ইয়েমেন | d | শান্তি ২০১১; প্রথম আরব নারী।
+57 | physical-geography | আটলান্টিক ও প্রশান্ত মহাসাগরকে যুক্ত করেছে কোনটি? | সুয়েজ খাল | মিসিসিপি | ভলগা | পানামা খাল | d | চালু ১৯১৪।
+58 | security-geopolitics | ‘গ্রিনল্যান্ড’-এর মালিকানা কোন দেশের? | সুইডেন | নেদারল্যান্ডস্ | ডেনমার্ক | ইংল্যান্ড | c | স্বায়ত্তশাসিত; পৃথিবীর বৃহত্তম দ্বীপ।
+59 | world-history | ‘গ্রেট হল’ কোথায় অবস্থিত? | ব্রিটেন | যুক্তরাষ্ট্র | চীন | রাশিয়া | c | বেইজিংয়ের তিয়েন আনমেন স্কয়ারে, চীনা পার্লামেন্ট ভবন।
+60 | organizations | ‘তাস’ কোন দেশের সংবাদ সংস্থা? | রাশিয়া | চীন | ভারত | পাকিস্তান | a | চীনের সিনহুয়া, ভারতের পিটিআই।
+61 | network-internet | মডেম-এর মধ্যে যা থাকে তা হলো- | একটি মডুলেটর | একটি মডুলেটর ও একটি ডিমডুলেটর | একটি কোডেক | একটি এনকোডার | b | ডিজিটাল ও এনালগ সংকেতের রূপান্তর করে।
+62 | physics | ডায়োড সবচেয়ে বেশি ব্যবহৃত হয়- | ক্যাপাসিটর হিসেবে | ট্রান্সফরমার হিসেবে | রেজিস্টর হিসেবে | রেক্টিফায়ার হিসেবে | d | এসি থেকে ডিসি করে।
+63 | physics | বাসা বাড়িতে সরবরাহকৃত বিদ্যুতের ফ্রিকোয়েন্সি হলো- | ৫০ হার্জ | ২২০ হার্জ | ২০০ হার্জ | ১০০ হার্জ | a | ২২০ হলো ভোল্টেজ।
+64 | economy-agriculture | বাংলাদেশের কৃষিতে ‘দোয়েল’- | জাতীয় পাখির নাম | কৃষি সংস্থার নাম | উন্নত জাতের গমের নাম | কৃষি যন্ত্রের নাম | c | সোনালিকা, আকবর, বলাকাও গমের জাত।
+65 | economy-agriculture | মৌমাছির চাষ হলো- | এপিকালচার | সেরিকালচার | পিসিকালচার | হর্টিকালচার | a | সেরি রেশম, পিসি মাছ, হর্টি উদ্যান।
+66 | chemistry | দুধে থাকে- | সাইট্রিক এসিড | ল্যাকটিক এসিড | নাইট্রিক এসিড | এসিটিক এসিড | b | লেবুতে সাইট্রিক, সিরকায় এসিটিক।
+67 | chemistry | কোনটি জৈব অম্ল? | নাইট্রিক এসিড | হাইড্রোক্লোরিক এসিড | এসিটিক এসিড | সালফিউরিক এসিড | c | CH₃COOH; বাকিগুলো খনিজ এসিড।
+68 | software-database | কম্পিউটার ভাইরাস কী? | একটি ক্ষতিকারক জীবাণু | একটি ক্ষতিকারক সার্কিট | একটি ক্ষতিকারক চৌম্বক ফ্লাক্স | একটি ক্ষতিকারক প্রোগ্রাম | d | নিজে থেকে নিজের অনুলিপি ছড়ায়।
+69 | network-internet | কোনটি তারবিহীন দ্রুতগতির ইন্টারনেট সংযোগের জন্য উপযোগী? | ওয়াইম্যাক্স | সি-মস | ব্লু-টুথ | ব্রডব্যান্ড | a | IEEE 802.16; ব্লুটুথ কাছের যন্ত্রের জন্য।
+70 | biology | এন্টিবায়োটিকের কাজ- | রোগ প্রতিরোধের ক্ষমতা বৃদ্ধি করা | জীবাণু ধ্বংস করা | ভাইরাস ধ্বংস করা | দ্রুত রোগ নিরাময় করা | b | ব্যাকটেরিয়ায় কাজ করে, ভাইরাসে নয়।
+71 | biology | মাশরুম এক ধরনের- | অপুষ্পক উদ্ভিদ | পরজীবী উদ্ভিদ | ফাঙ্গাস | অর্কিড | c | ছত্রাক, ক্লোরোফিল নেই।
+72 | physics | অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে? | প্রতিসরণ | বিচ্ছুরণ | অপবর্তন | অভ্যন্তরীণ প্রতিফলন | d | পূর্ণ অভ্যন্তরীণ প্রতিফলন।
+73 | biology | যকৃতের রোগ কোনটি? | জন্ডিস | টাইফয়েড | হাম | কলেরা | a | টাইফয়েড ও কলেরা অন্ত্রের রোগ।
+74 | physical-geography | যে বায়ু সর্বদাই উচ্চচাপ অঞ্চল থেকে নিম্নচাপ অঞ্চলের দিকে প্রবাহিত হয় তা হলো- | অয়ন বায়ু | নিয়ত বায়ু | প্রত্যয়ন বায়ু | মৌসুমী বায়ু | b | তিন প্রকার: অয়ন, পশ্চিমা, মেরু।
+75 | chemistry | পিতলের উপাদান হলো- | তামা ও টিন | তামা ও নিকেল | তামা ও সিসা | তামা ও দস্তা | d | তামা ও টিন ব্রোঞ্জের।
+76 | physics | বৈদ্যুতিক মিটারে এক ইউনিট বিদ্যুৎ খরচ বলতে বুঝায়- | এক কিলোওয়াট-ঘণ্টা | এক ওয়াট-ঘণ্টা | এক কিলোওয়াট | এক ওয়াট | a | ৩.৬ × ১০⁶ জুল।
+77 | physics | পারস্পরিক আবেশকে ব্যবহার করা হয় কোনটিতে? | ডায়োড | ট্রান্সফরমার | ট্রানজিস্টার | অ্যামপ্লিফায়ার | b | কেবল এসিতে কাজ করে।
+78 | biology | উদ্ভিদের বৃদ্ধি নির্ণায়ক যন্ত্র- | ওডোমিটার | ক্রনমিটার | ট্যাকোমিটার | ক্রেসকোগ্রাফ | d | আবিষ্কার জগদীশচন্দ্র বসু।
+79 | chemistry | স্বর্ণের খাদ বের করতে ব্যবহার করা হয়- | সালফিউরিক এসিড | নাইট্রিক এসিড | সাইট্রিক এসিড | কার্বোলিক এসিড | b | সোনা এতে গলে না, খাদ গলে যায়।
+80 | physical-geography | ভূপৃষ্ঠের সৌরদীপ্ত ও অন্ধকারাচ্ছন্ন অংশের সংযোগস্থলকে বলে- | ঊষা | গোধূলি | গুরুবৃত্ত | ছায়াবৃত্ত | d | এর কাছের আলো-আঁধারি হলো ঊষা ও গোধূলি।
+81 | algebra | x এবং y উভয়ই বিজোড় সংখ্যা হলে কোনটি জোড় সংখ্যা হবে? | x + y + 1 | xy | xy + 2 | x + y | d | বিজোড় + বিজোড় = জোড়।
+82 | geometry | ৭ সে.মি. ব্যাসার্ধ বিশিষ্ট বৃত্তের অন্তর্লিখিত বর্গক্ষেত্রের ক্ষেত্রফল কত? | ৯৮ ব. সে.মি. | ৪৯ ব. সে.মি. | ১৯৬ ব. সে.মি. | ১৪৬ ব. সে.মি. | a | কর্ণ ১৪; ১৪² ÷ ২।
+83 | geometry | কোনো ত্রিভুজের তিনটি বাহুকে বর্ধিত করলে উৎপন্ন বহিঃস্থকোণ তিনটির সমষ্টি কত? | ১৮০° | ১৫০° | ২৭০° | ৩৬০° | d | যেকোনো উত্তল বহুভুজেই ৩৬০°।
+84 | series-progressions | ১, ৩, ৬, ১০, ১৫, ২১, ... ধারাটির দশম পদ কত? | ৪৫ | ৫৫ | ৬২ | ৬৫ | b | n(n + 1)/2 = ৫৫।
+86 | algebra | x² − 8x − 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণ বর্গ হবে? | 4xy | 2xy | 6xy | 8xy | b | (x + y − 4)²।
+87 | arithmetic | টাকায় ৩টি করে লেবু কিনে টাকায় ২টি করে বিক্রি করলে শতকরা কত লাভ হবে? | ৫০% | ২০% | ৩০% | ৩৩% | a | ৬টির ক্রয় ২ টাকা, বিক্রয় ৩ টাকা।
+88 | geometry | বৃত্তের ব্যাস তিনগুণ বৃদ্ধি পেলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে? | ৩ গুণ | ৯ গুণ | ১২ গুণ | ১৬ গুণ | b | ক্ষেত্রফল ব্যাসের বর্গের সমানুপাতিক।
+89 | arithmetic | একটি গাড়ির চাকা প্রতি মিনিটে ৯০ বার ঘোরে। ১ সেকেন্ডে চাকাটি কত ডিগ্রি ঘুরবে? | ১৮০° | ২৭০° | ৩৬০° | ৫৪০° | d | ১.৫ × ৩৬০°।
+90 | geometry | ABCD চতুর্ভুজে AB ∥ CD, AC = BD এবং ∠A = 90° হলে সঠিক চতুর্ভুজ কোনটি? | সামান্তরিক | রম্বস | ট্রাপিজিয়াম | আয়তক্ষেত্র | d | কর্ণ সমান ও একটি কোণ সমকোণ।
+91 | arithmetic | কোন ভগ্নাংশটি ক্ষুদ্রতম? | ৫/৬ | ১২/১৫ | ১১/১৪ | ১৭/২১ | c | ০.৮৩, ০.৮০, ০.৭৮৬, ০.৮১।
+92 | arithmetic | পরপর তিনটি সংখ্যার গুণফল ১২০ হলে তাদের যোগফল কত? | ৯ | ১২ | ১৪ | ১৫ | d | ৪ × ৫ × ৬।
+94 | algebra | x² − y² + 2y − 1-এর একটি উৎপাদক- | x + y + 1 | x − y | x + y − 1 | x − y − 1 | c | x² − (y − 1)²।
+95 | algebra | log₂8 = কত? | 4 | 3 | 2 | 1 | b | 2³ = 8।
+96 | algebra | x³ + x²y, x²y + xy² এর ল.সা.গু. কোনটি? | xy | x + y | xy(x + y) | x²y(x + y) | d | x²(x + y) এবং xy(x + y)।
+97 | algebra | একটি আয়তাকার ঘরের দৈর্ঘ্য প্রস্থ অপেক্ষা ৪ মিটার বেশি। ঘরটির পরিসীমা ৩২ মিটার হলে ঘরটির দৈর্ঘ্য কত? | ৬ মিটার | ১০ মিটার | ১৮ মিটার | ১২ মিটার | b | যোগফল ১৬, পার্থক্য ৪।
+98 | geometry | একটি সমবাহু ত্রিভুজের বাহুর প্রত্যেকটির দৈর্ঘ্য 2 মিটার বাড়ালে এর ক্ষেত্রফল 3√3 বর্গমিটার বেড়ে যায়। সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য কত? | 1 মিটার | 2 মিটার | 3 মিটার | 4 মিটার | b | (a + 2)² − a² = 12।
+99 | algebra | x − 1/x = 7 হলে x³ − (1/x)³ এর মান কত? | 334 | 154 | 364 | 512 | c | 7³ + 3 × 7।
+100 | sets-probability | সেট A = {x ∈ N : x² > 8, x³ < 30} হলে x এর সঠিক মান কোনটি? | 2 | 3 | 4 | 5 | b | 3² = 9 > 8, 3³ = 27 < 30।

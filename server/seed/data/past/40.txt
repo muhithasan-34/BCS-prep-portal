@@ -1,0 +1,152 @@
+1 | sounds-words | বাক্যের ক্রিয়ার সাথে অন্যান্য পদের যে সম্পর্ক তাকে কী বলে? | বিভক্তি | কারক | প্রত্যয় | অনুসর্গ | b | কারক = যা ক্রিয়া সম্পাদন করে; কর্তা, কর্ম, করণ, সম্প্রদান, অপাদান ও অধিকরণ।
+2 | sounds-words | ‘গির্জা’ কোন ভাষার অন্তর্গত শব্দ? | ফারসি | পর্তুগিজ | ওলন্দাজ | পাঞ্জাবি | b | পর্তুগিজ igreja থেকে; আরও পর্তুগিজ শব্দ: আনারস, আলপিন, পাউরুটি, বালতি।
+3 | synonyms-antonyms | কোন শব্দযুগল বিপরীতার্থক নয়? | ঐচ্ছিক-অনাবশ্যিক | কুটিল-সরল | কম-বেশি | কদাচার-সদাচার | a | ঐচ্ছিকের বিপরীত আবশ্যিক; অনাবশ্যিক প্রায় সমার্থক।
+4 | sounds-words | দ্বারা, দিয়া, কর্তৃক: বাংলা ব্যাকরণ অনুযায়ী কোন বিভক্তি? | তৃতীয়া বিভক্তি | প্রথমা বিভক্তি | দ্বিতীয়া বিভক্তি | শূন্য বিভক্তি | a | দ্বিতীয়া কে, রে; চতুর্থী জন্য, নিমিত্ত; পঞ্চমী হতে, থেকে, চেয়ে।
+5 | synonyms-antonyms | ‘অভিরাম’ শব্দের অর্থ কী? | বিরামহীন | বালিশ | চলন | সুন্দর | d | অভিরাম মানে মনোহর; বিরামহীন হলো ‘অবিরাম’।
+6 | usage-terminology | ‘শরতের শিশির’ বাগ্‌ধারাটির অর্থ কী? | সুসময়ের বন্ধু | সুসময়ের সঞ্চয় | শরতের শোভা | শরতের শিউলি ফুল | a | ক্ষণস্থায়ী বন্ধু; ‘দুধের মাছি’ একই অর্থের।
+7 | usage-terminology | ‘শিবরাত্রির সলতে’ বাগ্‌ধারাটির অর্থ কী? | শিবরাত্রির আলো | একমাত্র সঞ্চয় | একমাত্র সন্তান | শিবরাত্রির গুরুত্ব | c | বংশের একমাত্র জীবিত সন্তান।
+8 | usage-terminology | ‘প্রোষিতভর্তৃকা’ শব্দটির অর্থ কী? | ভর্ৎসনাপ্রাপ্ত তরুণী | যে নারীর স্বামী বিদেশে অবস্থান করে | ভূমিতে প্রোথিত তরুমূল | যে বিবাহিতা নারী পিত্রালয়ে অবস্থান করে | b | প্রোষিত অর্থ প্রবাসে গত। যে পুরুষের স্ত্রী বিদেশে সে প্রোষিতপত্নীক।
+9 | sounds-words | বাংলা কৃৎ-প্রত্যয় সাধিত শব্দ কোনটি? | কারক | লিখিত | বেদনা | খেলনা | d | √খেল্ + অনা = খেলনা; অন্য তিনটি সংস্কৃত কৃৎ প্রত্যয়।
+11 | usage-terminology | কোনটি শুদ্ধ বানান? | প্রজ্বল | প্রোজ্জল | প্রোজ্বল | প্রোজ্জ্বল | d | প্র + উজ্জ্বল = প্রোজ্জ্বল (অ + উ = ও)।
+12 | sounds-words | ‘জোছনা’ কোন শ্রেণির শব্দ? | যৌগিক | তৎসম | দেশি | অর্ধ-তৎসম | d | জ্যোৎস্না > জোছনা; কিছুটা বদলে যাওয়া সংস্কৃত শব্দ অর্ধ-তৎসম।
+14 | sounds-words | ‘সর্বাঙ্গীণ’ শব্দের সঠিক প্রকৃতি-প্রত্যয়- | সর্বঙ্গ+ঈন | সর্ব+অঙ্গীন | সর্ব+ঙ্গীন | সর্বাঙ্গ+ঈন | d | সর্বাঙ্গ + ঈন = সর্বাঙ্গীণ, ণত্ব বিধানে ণ।
+15 | usage-terminology | অন্যের রচনা থেকে চুরি করাকে বলা হয়- | বেতসবৃত্তি | পতঙ্গবৃত্তি | জলৌকাবৃত্তি | কুম্ভিলকবৃত্তি | d | ইংরেজি plagiarism; কুম্ভিলক অর্থ রচনাচোর।
+16 | synonyms-antonyms | ‘ঊর্ণনাভ’ শব্দটি দিয়ে বুঝায়- | টিকটিকি | তেলেপোকা | উইপোকা | মাকড়সা | d | ঊর্ণা (সুতা) নাভিতে যার, তাই মাকড়সা।
+17 | ancient-medieval | চর্যাপদে কোন ধর্মমতের কথা আছে? | খ্রিষ্টধর্ম | প্যাগানিজম | জৈনধর্ম | বৌদ্ধধর্ম | d | বৌদ্ধ সহজিয়া সিদ্ধাচার্যদের সাধনতত্ত্ব।
+18 | ancient-medieval | উল্লিখিতদের মধ্যে কে প্রাচীন যুগের কবি নন? | কাহ্নপাদ | লুইপাদ | শান্তিপাদ | রমনীপাদ | d | প্রথম তিনজন চর্যাপদের কবি; সবচেয়ে বেশি পদ কাহ্নপার (১৩টি)।
+19 | ancient-medieval | উল্লিখিত কোন রচনাটি পুঁথি সাহিত্যের অন্তর্গত নয়? | ময়মনসিংহ গীতিকা | ইউসুফ জুলেখা | পদ্মাবতী | লাইলী মজনু | a | ময়মনসিংহ গীতিকা লোকসাহিত্য; সংগ্রাহক চন্দ্রকুমার দে, সম্পাদক দীনেশচন্দ্র সেন।
+20 | ancient-medieval | জীবনীকাব্য রচনার জন্য বিখ্যাত- | ফকির গরীবুল্লাহ | নরহরি চক্রবর্তী | বিপ্রদাস পিপিলাই | বৃন্দাবন দাস | d | ‘চৈতন্যভাগবত’ বাংলায় প্রথম চৈতন্যজীবনী।
+21 | ancient-medieval | বৈষ্ণব পদাবলির সঙ্গে কোন ভাষা সম্পর্কিত? | সন্ধ্যাভাষা | অধিভাষা | ব্রজবুলি | সংস্কৃত ভাষা | c | সন্ধ্যাভাষা চর্যাপদের সঙ্গে সম্পর্কিত।
+23 | modern-literature | ‘কিন্তু আরম্ভের পূর্বেও আরম্ভ আছে। সন্ধ্যাবেলায় দীপ জ্বালার আগে সকালবেলায় সলতে পাকানো।’ বাক্যদ্বয় কোন রচনা থেকে উদ্ধৃত? | নৌকাডুবি | চোখের বালি | যোগাযোগ | শেষের কবিতা | c | উপন্যাসটি ‘বিচিত্রা’য় প্রথমে ‘তিন পুরুষ’ নামে ছাপা হচ্ছিল।
+24 | modern-literature | মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি? | একটি কালো মেয়ের কথা | তেইশ নম্বর তৈলচিত্র | আয়নামতির পালা | ইছামতী | a | তারাশঙ্কর বন্দ্যোপাধ্যায়ের লেখা।
+25 | modern-literature | ‘কালো বরফ’ উপন্যাসটির বিষয়: | তেভাগা আন্দোলন | ভাষা আন্দোলন | মুক্তিযুদ্ধ | দেশভাগ | d | মাহমুদুল হকের উপন্যাস, দেশভাগে শৈশব হারানোর কথা।
+26 | modern-literature | ‘ঢাকা প্রকাশ’ সাপ্তাহিক পত্রিকাটির সম্পাদক কে? | কৃষ্ণচন্দ্র মজুমদার | রামানন্দ চট্টোপাধ্যায় | শামসুর রাহমান | সিকান্দার আবু জাফর | a | ১৮৬১ সালে ঢাকার প্রথম বাংলা সংবাদপত্র। রামানন্দ ‘প্রবাসী’র, সিকান্দার ‘সমকাল’ এর সম্পাদক।
+27 | modern-literature | ‘জীবনস্মৃতি’ কার রচনা? | ঈশ্বরচন্দ্র বিদ্যাসাগর | রবীন্দ্রনাথ ঠাকুর | বিভূতিভূষণ বন্দ্যোপাধ্যায় | রোকেয়া সাখাওয়াত হোসেন | b | রবীন্দ্রনাথের আত্মজীবনী (১৯১২); বিদ্যাসাগরেরটি ‘আত্মচরিত’।
+28 | modern-literature | দীনবন্ধু মিত্রের ‘নীলদর্পণ’ নাটকটি ইংরেজিতে অনুবাদ করেন কে? | প্যারীচাঁদ মিত্র | মাইকেল মধুসূদন দত্ত | প্রমথ চৌধুরী | দ্বিজেন্দ্রলাল রায় | b | প্রকাশক রেভারেন্ড জেমস লঙের এ জন্য জেল-জরিমানা হয়। নাটকটি ঢাকা থেকে ১৮৬০ সালে প্রকাশিত।
+29 | modern-literature | ‘সকালে উঠিয়া আমি মনে মনে বলি, সারাদিন আমি যেন ভালো হয়ে চলি’ চরণ দুটির রচয়িতা কে? | চণ্ডীচরণ মুনশী | কাজী নজরুল ইসলাম | রবীন্দ্রনাথ ঠাকুর | মদনমোহন তর্কালঙ্কার | d | ‘আমার পণ’ কবিতা; তাঁর শিশুপাঠ্য বই ‘শিশুশিক্ষা’।
+30 | modern-literature | জসীমউদ্‌দীনের রচনা কোনটি? | যাদের দেখেছি | পথে-প্রবাসে | কাল নিরবধি | ভবিষ্যতের বাঙালি | a | স্মৃতিকথা; ‘পথে-প্রবাসে’ অন্নদাশঙ্কর রায়ের, ‘কাল নিরবধি’ আনিসুজ্জামানের।
+31 | modern-literature | ‘কিন্তু মানুষ্য কখনো পাষাণ হয় না’ উক্তিটি কোন উপন্যাসের? | রবীন্দ্রনাথের ‘চোখের বালি’ | শরৎচন্দ্রের ‘পথের দাবী’ | শওকত ওসমানের ‘ক্রীতদাসের হাসি’ | বঙ্কিমচন্দ্রের ‘রাজসিংহ’ | d | ‘রাজসিংহ’ (১৮৮২) বঙ্কিমচন্দ্রের ঐতিহাসিক উপন্যাস।
+32 | modern-literature | ইয়ংবেঙ্গল গোষ্ঠীভুক্ত ছিলেন কে? | অক্ষয়কুমার দত্ত | এন্টনি ফিরিঙ্গি | মাইকেল মধুসূদন দত্ত | কালীপ্রসন্ন সিংহ | c | হিন্দু কলেজের শিক্ষক ডিরোজিওর অনুসারীরা ইয়ংবেঙ্গল নামে পরিচিত।
+34 | modern-literature | ‘আগুনপাখি’ উপন্যাসটির রচয়িতা কে? | রাহাত খান | হাসান আজিজুল হক | সেলিনা হোসেন | ইমদাদুল হক মিলন | b | ২০০৬ সালে প্রকাশিত, রাঢ়বঙ্গের এক নারীর মুখে দেশভাগের কাহিনি।
+35 | language-liberation | ‘একুশে ফেব্রুয়ারি’র বিখ্যাত গানটির সুরকার কে? | সুবীর সাহা | সুধীন দাস | আলতাফ মাহমুদ | আলতাফ মামুন | c | ১৯৭১ সালে পাকিস্তানি বাহিনীর হাতে শহীদ হন।
+36 | parts-of-speech | ‘Please write to me at the above address.’ The word ‘above’ in this sentence is a/an- | noun | adjective | pronoun | adverb | b | It stands before the noun ‘address’ and describes it.
+37 | parts-of-speech | In which sentence is the word ‘past’ used as a preposition? | Writing letters is a thing of the past. | I look back on the past without regret. | I called out to him as he ran past. | Tania was a wonderful singer, but she’s past her prime. | d | ‘Past’ has the object ‘her prime’. It is a noun in the first two and an adverb in the third.
+38 | vocabulary | The word ‘sibling’ means- | a brother | a sister | a brother or sister | an infant | c | A child of the same parents.
+39 | idioms-phrases | Fill in the blank: As she was talking, he suddenly broke ____, saying, ‘That’s a lie!’ | off | in | down | into | b | Break in = interrupt. Break into needs an object.
+40 | idioms-phrases | Fill in the blank: You may go for a walk if you feel ____ it. | about | on | like | for | c | Feel like something = want it.
+41 | vocabulary | Identify the word which is spelt incorrectly: | consciencious | perseverance | convalescence | maintenance | a | Correct: conscientious.
+42 | vocabulary | ‘You look terrific in that dress!’ The word ‘terrific’ in this sentence means- | excellent | funny | very ugly | horrible | a | In modern use terrific means very good, although it looks like ‘terrible’.
+43 | vocabulary | Someone who is capricious is- | easily irritated | wise and willing to cooperate | exceedingly conceited and arrogant | known for sudden changes in attitude or behaviour | d | Capricious = changeable, unpredictable.
+44 | parts-of-speech | Which one of the following words is masculine? | mare | lad | pillow | pony | b | Lad is a boy (feminine: lass). A mare is a female horse.
+45 | vocabulary | A man whose wife has died is called a- | widow | widower | spinster | bachelor | b | Widow is a woman whose husband has died.
+46 | vocabulary | Which word is similar to ‘appal’? | deceive | confuse | dismay | solicit | c | Appal = shock and dismay greatly.
+47 | vocabulary | Which word means the opposite of ‘dearth’? | lack | abundance | poverty | shortage | b | Dearth means scarcity.
+48 | parts-of-speech | Identify the word which remains the same in its plural form: | aircraft | intention | mouse | thesis | a | One aircraft, two aircraft. Mouse becomes mice, thesis becomes theses.
+49 | parts-of-speech | Identify the determiner in the following sentence: ‘I have no news for you.’ | have | news | no | for | c | ‘No’ limits the noun ‘news’.
+50 | parts-of-speech | ‘A lost opportunity never returns.’ Here ‘lost’ is a- | gerund | verbal noun | gerundial infinitive | participle | d | A past participle used as an adjective before ‘opportunity’.
+51 | idioms-phrases | The saying ‘enough is enough’ is used when you want- | something to continue | something to stop | something to continue until it’s enough | to tell instructions are clear | b | It is said when one will accept no more.
+52 | grammar-corrections | ‘He ran with great speed.’ The part ‘with great speed’ is a- | noun phrase | adverb phrase | adjective phrase | participle phrase | b | It tells how he ran.
+53 | grammar-corrections | ‘We must not be late, else we will miss the train.’ This is a- | compound sentence | complex sentence | simple sentence | interrogative sentence | a | ‘Else’ joins two independent clauses.
+54 | grammar-corrections | Change the voice: ‘Who is calling me?’ | By whom am I called? | By whom I am called? | By whom am I being called? | Whom am I called by? | c | Present continuous passive: am + being + past participle.
+55 | vocabulary | An extra message added at the end of a letter after it is signed is called- | corrigendum | postscript | NB | RSVP | b | P.S. = postscript, ‘written after’.
+56 | writers-works | ‘The Rape of the Lock’ by Alexander Pope is a/an- | epic | ballad | mock-heroic poem | elegy | c | It treats the cutting of a lock of hair in the grand style of an epic.
+57 | writers-works | Which of the following is not an American poet? | Robert Frost | W. B. Yeats | Emily Dickinson | Langston Hughes | b | Yeats was Irish and won the Nobel Prize in 1923.
+58 | writers-works | William Shakespeare was born in- | 1616 | 1664 | 1564 | 1493 | c | Born 1564 and died 1616, both in Stratford-upon-Avon.
+59 | writers-works | Tennyson’s ‘In Memoriam’ is an elegy on the death of- | John Milton | John Keats | Arthur Henry Hallam | Sydney Smith | c | Hallam was his friend from Cambridge, who died in 1833.
+60 | ages-quotations | ‘Sweet Helen, make me immortal with a kiss.’ The sentence has been taken from the play- | Romeo and Juliet | Caesar and Cleopatra | Doctor Faustus | Antony and Cleopatra | c | Spoken by Faustus in Christopher Marlowe’s tragedy.
+61 | ages-quotations | ‘What’s in a name? That which we call a rose / By any other name would smell as sweet.’ Who said this? | Juliet | Romeo | Portia | Rosalind | a | From the balcony scene of Romeo and Juliet.
+62 | ages-quotations | ‘Man’s love is of man’s life a thing apart, ’Tis woman’s whole existence.’ This is taken from the poem of- | P. B. Shelley | Lord Byron | John Keats | Edmund Spenser | b | From Don Juan, Canto I.
+63 | writers-works | Who translated the ‘Rubaiyat of Omar Khayyam’ into English? | Thomas Carlyle | Edward FitzGerald | D. G. Rossetti | William Thackeray | b | First published in 1859.
+64 | writers-works | ‘Ulysses’ is a novel written by- | Joseph Conrad | Thomas Hardy | Charles Dickens | James Joyce | d | Set in Dublin on one day, 16 June 1904. The poem of that name is by Tennyson.
+65 | writers-works | The short story ‘The Diamond Necklace’ was written by- | Guy de Maupassant | O Henry | Somerset Maugham | George Orwell | a | A French story of 1884 with a famous twist at the end.
+66 | ages-quotations | ‘All the perfumes of Arabia will not sweeten this little hand.’ Who said this? | Macbeth | Lady Macbeth | Lady Macduff | Macduff | b | She says it in the sleep-walking scene, full of guilt.
+67 | ages-quotations | ‘Where are the songs of Spring? Aye, where are they? / Think not of them, thou hast thy music too.’ Who wrote this? | William Wordsworth | Robert Browning | John Keats | Samuel Coleridge | c | From the ode ‘To Autumn’.
+68 | writers-works | Who is the central character of ‘Wuthering Heights’ by Emily Brontë? | Mr. Earnshaw | Catherine | Heathcliff | Hindley Earnshaw | c | The story follows his love for Catherine and his revenge.
+69 | ages-quotations | ‘The old order changeth, yielding place to new.’ This line is extracted from Tennyson’s poem- | The Lotos-Eaters | Tithonus | Locksley Hall | Morte d’Arthur | d | King Arthur’s farewell words to Sir Bedivere.
+70 | writers-works | Who wrote the poem ‘The Good-Morrow’? | George Herbert | Andrew Marvell | John Donne | Henry Vaughan | c | Donne is the leading metaphysical poet.
+72 | history-ancient-1947 | প্রাচীন বাংলায় মৌর্য শাসনের প্রতিষ্ঠাতা কে? | অশোক মৌর্য | চন্দ্রগুপ্ত মৌর্য | সমুদ্রগুপ্ত | এর কোনোটিই না | b | মৌর্য সাম্রাজ্য (খ্রিষ্টপূর্ব ৩২৪) ভারতের প্রথম সর্বভারতীয় সাম্রাজ্য।
+73 | history-ancient-1947 | ইউরোপীয় বণিকদের মধ্যে বাংলায় প্রথম এসেছিলেন- | পর্তুগিজরা | ইংরেজরা | ওলন্দাজরা | ফরাসিরা | a | ১৫১৭ সালের দিকে চট্টগ্রামে আসে; এরপর ওলন্দাজ, ইংরেজ ও শেষে ফরাসি।
+74 | language-liberation | ১৯৭১ সালে মুক্তিযুদ্ধের সময় জাতিসংঘে কোন দেশ বাংলাদেশের পক্ষে ‘ভেটো’ প্রদান করেছিল? | যুক্তরাজ্য | ফ্রান্স | যুক্তরাষ্ট্র | সোভিয়েত ইউনিয়ন | d | ডিসেম্বর ১৯৭১-এ যুদ্ধবিরতি প্রস্তাবের বিরুদ্ধে সোভিয়েত ইউনিয়ন তিনবার ভেটো দেয়।
+76 | history-ancient-1947 | ‘বঙ্গভঙ্গ’ কালে ভারতের ভাইসরয় কে ছিলেন? | লর্ড কার্জন | লর্ড ওয়াভেল | লর্ড মাউন্ট ব্যাটেন | লর্ড লিনলিথগো | a | কার্জন ১৮৯৯-১৯০৫ সালে ভাইসরয় ছিলেন।
+77 | bangladesh-geography | বাংলাদেশের কোন বনভূমি শালবৃক্ষের জন্য বিখ্যাত? | সিলেটের বনভূমি | পার্বত্য চট্টগ্রামের বনভূমি | ভাওয়াল ও মধুপুরের বনভূমি | খুলনা, বরিশাল ও পটুয়াখালীর বনভূমি | c | ক্রান্তীয় পতনশীল পত্রযুক্ত বন, শীতে পাতা ঝরে।
+80 | people-culture | ‘গারো উপজাতি’ কোন জেলায় বাস করে? | পার্বত্য চট্টগ্রাম | সিলেট | ময়মনসিংহ | টাঙ্গাইল | c | ময়মনসিংহের হালুয়াঘাটসহ গারো পাহাড়সংলগ্ন এলাকা; সমাজ মাতৃতান্ত্রিক।
+88 | economy-agriculture | বাংলাদেশে প্রথম ভ্যাট (VAT) চালু হয়- | ১৯৯১ সালে | ১৯৭৩ সালে | ১৯৮৬ সালে | ১৯৯৬ সালে | a | ১ জুলাই ১৯৯১ থেকে; ভ্যাট একটি পরোক্ষ কর।
+91 | constitution | গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়- | ১৭ এপ্রিল, ১৯৭১ | ১৬ ডিসেম্বর, ১৯৭২ | ৭ মার্চ, ১৯৭২ | ২৬ মার্চ, ১৯৭৩ | b | গৃহীত ৪ নভেম্বর ১৯৭২, কার্যকর বিজয় দিবসে।
+92 | constitution | সংবিধানের কোন অনুচ্ছেদে ‘সরকারি কর্ম কমিশন’ (PSC) গঠনের উল্লেখ আছে? | ১৩৭ নং অনুচ্ছেদে | ১৩৫ নং অনুচ্ছেদে | ১৩৮ নং অনুচ্ছেদে | ১৩৪ নং অনুচ্ছেদে | a | ১৩৭ প্রতিষ্ঠা, ১৩৮ সদস্য নিয়োগ, ১৪০ দায়িত্ব।
+93 | language-liberation | আওয়ামী লীগের ৬-দফা পেশ করা হয়েছিল- | ১৯৬৬ সালে | ১৯৬৭ সালে | ১৯৬৮ সালে | ১৯৬৯ সালে | a | ৫-৬ ফেব্রুয়ারি ১৯৬৬, লাহোরে বিরোধী দলগুলোর সম্মেলনে।
+94 | language-liberation | শেখ মুজিবুর রহমানসহ আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কত জন? | ৩৪ জন | ৩৫ জন | ৩৬ জন | ৩২ জন | b | মামলা প্রত্যাহার ২২ ফেব্রুয়ারি ১৯৬৯।
+95 | government-politics | আইন ও সালিশ কেন্দ্র কী ধরনের সংস্থা? | অর্থনৈতিক | মানবাধিকার | ধর্মীয় | খেলাধুলা | b | ১৯৮৬ সালে প্রতিষ্ঠিত বেসরকারি মানবাধিকার ও আইনি সহায়তা সংস্থা।
+96 | government-politics | Almond ও Powell চাপ সৃষ্টিকারী গোষ্ঠীকে বিভক্ত করেছেন- | ৩ ভাগে | ৪ ভাগে | ৫ ভাগে | ৬ ভাগে | b | প্রাতিষ্ঠানিক, সংঘমূলক, অসংঘমূলক ও স্বতঃস্ফূর্ত (anomic)।
+97 | organizations | বাংলাদেশ জাতিসংঘের- | ১৪৬তম সদস্য | ১৩৬তম সদস্য | ১২৬তম সদস্য | ১১৬তম সদস্য | b | ১৭ সেপ্টেম্বর ১৯৭৪ সদস্য হয়।
+100 | people-culture | ‘Let There Be Light’ বিখ্যাত ছবিটি পরিচালনা করেন- | আমজাদ হোসেন | জহির রায়হান | খান আতাউর রহমান | শেখ নিয়ামত আলী | b | মুক্তিযুদ্ধ শুরু হওয়ায় ছবিটি অসমাপ্ত থাকে। তাঁর প্রামাণ্যচিত্র ‘Stop Genocide’।
+101 | security-geopolitics | যুক্তরাষ্ট্রের Guantanamo Bay Detention Camp কোথায় অবস্থিত? | ফ্লোরিডা | হাইতি | কিউবা | জ্যামাইকা | c | কিউবার ইজারা নেওয়া নৌঘাঁটিতে ২০০২ সালে চালু।
+103 | organizations | জাতিসংঘ কোন সালে মানবাধিকার সংক্রান্ত বৈশ্বিক ঘোষণার ঐতিহাসিক নথিটি গ্রহণ করে? | ১৯৪৮ | ১৯৫৬ | ১৯৪৫ | ২০০০ | a | ১০ ডিসেম্বর ১৯৪৮, প্যারিসে সাধারণ পরিষদের অধিবেশনে।
+104 | physical-geography | মিনস্ক নিচের কোন দেশের রাজধানী? | তাজিকিস্তান | আজারবাইজান | পর্তুগাল | বেলারুশ | d | তাজিকিস্তান দুশানবে, আজারবাইজান বাকু, পর্তুগাল লিসবন।
+106 | environment-diplomacy | ‘V20’ গ্রুপ কিসের সাথে সম্পর্কিত? | কৃষি উন্নয়ন | দারিদ্র্য বিমোচন | জলবায়ু পরিবর্তন | বিনিয়োগ সম্পর্কিত | c | Vulnerable Twenty: জলবায়ু ঝুঁকিতে থাকা দেশের অর্থমন্ত্রীদের জোট, ২০১৫ সালে গঠিত।
+107 | environment-diplomacy | জাতিসংঘ সমুদ্র আইন কত সালে স্বাক্ষরিত হয়েছিল? | ১৯৭৯ সালে | ১৯৮২ সালে | ১৯৮৩ সালে | ১৯৯৮ সালে | b | UNCLOS জ্যামাইকার মন্টেগো বে-তে স্বাক্ষরিত, কার্যকর ১৯৯৪।
+109 | security-geopolitics | Sunshine Policy-এর সাথে কোন দুটি দেশ জড়িত? | চীন, রাশিয়া | উত্তর কোরিয়া, দক্ষিণ কোরিয়া | জাপান, থাইল্যান্ড | তাইওয়ান, হংকং | b | দক্ষিণ কোরিয়ার প্রেসিডেন্ট কিম দায়ে জং ১৯৯৮ সালে নেন, ২০০০ সালে শান্তিতে নোবেল পান।
+110 | organizations | BRICS কর্তৃক প্রতিষ্ঠিত ব্যাংকের নাম হচ্ছে- | New Development Bank (NDB) | BRICS Development Bank (BDB) | Economic Development Bank (EDB) | International Commercial Bank (ICB) | a | সদর দপ্তর সাংহাই; বাংলাদেশ ২০২১ সালে সদস্য হয়।
+111 | security-geopolitics | চীন নিচের কোন আফ্রিকান দেশটিতে সামরিক ঘাঁটি স্থাপনের মাধ্যমে কৌশলগত সম্পর্ক স্থাপন করেছে? | ইথিওপিয়া | জাম্বিয়া | লাইবেরিয়া | জিবুতি | d | ২০১৭ সালে চালু, বিদেশে চীনের প্রথম সামরিক ঘাঁটি।
+114 | values-ethics | ‘দ্য আইডিয়া অব জাস্টিস’ গ্রন্থের রচয়িতা কে? | মার্থা ন্যুসবাম | জোসেফ স্টিগলিজ | অমর্ত্য সেন | জন রাউলস | c | ২০০৯ সালে প্রকাশিত; জন রাউলসের বই A Theory of Justice।
+116 | organizations | নিচের কোন সংস্থাটির সচিবালয় বাংলাদেশে অবস্থিত? | BIMSTEC | CICA | IORA | SAARC | a | ঢাকায়, ২০১৪ সাল থেকে। সার্ক সচিবালয় কাঠমান্ডুতে।
+117 | organizations | নিচের কোন সংস্থাটির স্থায়ী সদর দপ্তর নেই? | NATO | NAM | EU | ASEAN | b | জোট নিরপেক্ষ আন্দোলনের সমন্বয় করে সভাপতি দেশ।
+118 | organizations | জাতিসংঘ বিষয়ক আলোচনায় পি৫ (P5) বলতে কী বুঝায়? | নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্র | পাঁচটি পরমাণু শক্তিধর রাষ্ট্র | পাঁচটি জাতিসংঘ সংস্থা | উপরের কোনটিই নয় | a | যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া ও চীন; ভেটো ক্ষমতা আছে।
+119 | physical-geography | কোন দেশটি ইউরোপের বাল্টিক অঞ্চলে অবস্থিত নয়? | ফিনল্যান্ড | পোল্যান্ড | অস্ট্রিয়া | সুইডেন | c | অস্ট্রিয়া স্থলবেষ্টিত; বাকি তিনটির বাল্টিক সাগরে উপকূল আছে।
+121 | physical-geography | নিচের কোনটি পাললিক শিলা? | মার্বেল | কয়লা | গ্রানাইট | নিস | b | গ্রানাইট আগ্নেয়; মার্বেল ও নিস রূপান্তরিত।
+122 | physical-geography | নিচের কোনটি বৃহৎ স্কেল মানচিত্র? | ১ : ১০,০০০ | ১ : ১০০,০০০ | ১ : ১০০০,০০০ | ১ : ২৫০০,০০০ | a | ভগ্নাংশ যত বড়, স্কেল তত বড়: ১/১০,০০০ সবচেয়ে বড়, এতে ছোট এলাকা বিশদে দেখা যায়।
+124 | bangladesh-geography | বাংলাদেশের লাউয়াছড়া জাতীয় উদ্যান কী ধরনের বনভূমি? | ক্রান্তীয় চিরহরিৎ, আধা-চিরহরিৎ জাতীয় | ক্রান্তীয় আর্দ্র পত্র পতনশীল জাতীয় | পত্র পতনশীল জাতীয় | ম্যানগ্রোভ জাতীয় | a | মৌলভীবাজারের কমলগঞ্জে; উল্লুকের জন্য বিখ্যাত।
+126 | environment-disaster | সার্ক দুর্যোগ ব্যবস্থাপনা কেন্দ্র কোথায় অবস্থিত? | নয়াদিল্লি | কলম্বো | ঢাকা | কাঠমাণ্ডু | a | পরীক্ষার সময় নয়াদিল্লিতে ছিল; পরে কার্যক্রম গুজরাটের গান্ধীনগরে নেওয়া হয়।
+127 | environment-disaster | নিচের কোনটি জলজ উদ্ভিদ নয়? | হিজল | করচ | ডুমুর | গজারী | d | গজারি বা শাল শুকনো উঁচু ভূমির গাছ; হিজল ও করচ হাওরের পানিতে টিকে থাকে।
+128 | environment-disaster | নিচের কোনটি মানবসৃষ্ট আপদ (hazard) নয়? | বায়ু দূষণ | দুর্ভিক্ষ | মহামারী | কালবৈশাখী (Norwester) | d | কালবৈশাখী পুরোপুরি প্রাকৃতিক।
+129 | economy-agriculture | বাংলাদেশের অর্থনৈতিক সেক্টরগুলোর মধ্যে কোন খাতে বেশি কর্মসংস্থান হয়? | নির্মাণ খাত | কৃষি খাত | সেবা খাত | শিল্প কারখানা খাত | b | জিডিপিতে সেবা খাত এগিয়ে, কিন্তু কর্মসংস্থানে কৃষি।
+130 | environment-disaster | বাংলাদেশের উপকূলীয় সমভূমিতে বসবাসকারী জনগোষ্ঠী যে ধরনের বন্যা কবলিত হয় তার নাম- | নদীজ বন্যা | আকস্মিক বন্যা | বৃষ্টিজনিত বন্যা | জলোচ্ছ্বাসজনিত বন্যা | d | ঘূর্ণিঝড়ে সাগরের পানি ফুলে উপকূল প্লাবিত হয়।
+131 | chemistry | ³⁵Cl (পারমাণবিক সংখ্যা ১৭) মৌলের নিউট্রন সংখ্যা কত? | 17 | 18 | 35 | 70 | b | 35 − 17 = 18।
+132 | chemistry | কোনো কঠিন পদার্থ বিশুদ্ধ নাকি অবিশুদ্ধ তা কিসের মাধ্যমে নির্ণয় করা যায়? | ঘনীভবন | বাষ্পীভবন | গলনাঙ্ক | স্ফুটনাঙ্ক | c | বিশুদ্ধ কঠিন নির্দিষ্ট তাপমাত্রায় গলে; ভেজাল থাকলে গলনাঙ্ক কমে ও পরিসর বাড়ে।
+134 | physics | একটি বাল্বে ‘60W-220V’ লেখা আছে। বাল্বটির রোধ কত ওহম (Ohm)? | 16.36 | 160 | 280 | 806.67 | d | R = V²/P = 220²/60 = 806.67 Ω।
+135 | physics | নবায়নযোগ্য জ্বালানির উৎস- | তেল | গ্যাস | কয়লা | বায়োগ্যাস | d | গোবর ও জৈব বর্জ্য থেকে বায়োগ্যাস বারবার তৈরি করা যায়।
+136 | chemistry | কার্বোহাইড্রেটে C, H এবং O-এর অনুপাত কত? | ১ : ১ : ২ | ১ : ২ : ১ | ১ : ৩ : ২ | ১ : ৩ : ১ | b | সাধারণ সংকেত (CH₂O)ₙ, যেমন গ্লুকোজ C₆H₁₂O₆।
+137 | physics | AC কে DC করার যন্ত্র- | রেকটিফায়ার | অ্যামপ্লিফায়ার | ট্রানজিস্টর | ডায়োড | a | DC থেকে AC করে ইনভার্টার।
+138 | physics | বিদ্যুৎ শক্তিকে শব্দ শক্তিতে রূপান্তরিত করা হয় কোন যন্ত্রের মাধ্যমে? | লাউড স্পিকার | অ্যামপ্লিফায়ার | জেনারেটর | মাল্টিমিটার | a | মাইক্রোফোন ঠিক উল্টো কাজ করে।
+139 | physics | বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী? | মাইক্রোমিটার | হাইগ্রোমিটার | ব্যারোমিটার | গ্রাভিমিটার | b | ব্যারোমিটার চাপ মাপে; হাইড্রোমিটার তরলের আপেক্ষিক ঘনত্ব।
+140 | physics | কোথায় সাঁতার কাটা সহজ? | পুকুরে | খালে | নদীতে | সাগরে | d | লবণের জন্য সাগরের পানির ঘনত্ব বেশি, তাই প্লবতাও বেশি।
+141 | biology | ডিমে কোন ভিটামিন নেই? | ভিটামিন-এ | ভিটামিন-বি | ভিটামিন-সি | ভিটামিন-ডি | c | ভিটামিন সি পাওয়া যায় টক ফল ও আমলকীতে।
+142 | biology | কোনটির জন্য পুষ্প রঙিন ও সুন্দর হয়? | ক্রোমোপ্লাস্ট | ক্লোরোপ্লাস্ট | ক্রোমাটোপ্লাস্ট | লিউকোপ্লাস্ট | a | ক্লোরোপ্লাস্ট সবুজ, লিউকোপ্লাস্ট বর্ণহীন।
+143 | chemistry | সোডিয়াম এসিটেটের সংকেত- | CH₂COONa | (CH₃COO)₂Ca | CH₃COONa | CHCOONa | c | এসিটিক এসিড ও সোডিয়াম হাইড্রোক্সাইডের বিক্রিয়ায় তৈরি লবণ।
+144 | modern-science | ক্যান্সার চিকিৎসায় ব্যবহৃত গামা বিকিরণের উৎস কী? | আইসোটোন | আইসোটোপ | আইসোবার | আইসোমার | b | কোবাল্ট-৬০ আইসোটোপ থেকে গামা রশ্মি পাওয়া যায়।
+145 | biology | খাদ্য তৈরির জন্য উদ্ভিদ বায়ু থেকে গ্রহণ করে- | অক্সিজেন | কার্বন ডাই-অক্সাইড | নাইট্রোজেন | জলীয় বাষ্প | b | সালোকসংশ্লেষণে CO₂ ও পানি থেকে গ্লুকোজ তৈরি হয়, অক্সিজেন বের হয়।
+146 | hardware | মুদ্রিত লেখা সরাসরি ইনপুট নেয়ার জন্য নিচের কোনটি ব্যবহৃত হয়? | OMR | OCR | MICR | Scanner | b | Optical Character Reader ছাপা অক্ষরকে সম্পাদনাযোগ্য লেখায় বদলায়। OMR পড়ে ভরাট বৃত্ত, MICR পড়ে চেকের চৌম্বক কালি।
+147 | software-database | নিচের কোন প্রোগ্রামটি একটি সম্পূর্ণ কম্পিউটার প্রোগ্রামকে একবারে অনুবাদ ও সম্পাদন করে? | Interpreter | Emulator | Compiler | Simulator | c | ইন্টারপ্রেটার লাইন ধরে অনুবাদ করে।
+149 | number-systems | নিচের কোনটি Octal number নয়? | 19 | 77 | 15 | 101 | a | অক্টালে অঙ্ক ০ থেকে ৭; ৯ থাকতে পারে না।
+150 | software-database | একটি রিলেশনাল ডাটাবেস মডেলে নিচের কোনটি দ্বারা Relation প্রকাশ করা হয়? | Tuples | Attributes | Tables | Rows | c | Relation = table, tuple = row, attribute = column।
+152 | network-internet | মোবাইল ফোনে কোন Mode-এ যোগাযোগ হয়? | Simplex | Half-duplex | Full-duplex | কোনোটিই নয় | c | দুই পক্ষ একই সঙ্গে কথা বলতে ও শুনতে পারে।
+153 | software-database | Time-shared OS-এর জন্য কোন scheduling policy সবচেয়ে ভাল? | First come first serve | Round-robin | Shortest job first | Last come first serve | b | প্রতিটি ব্যবহারকারী পালা করে সমান time slice পান।
+154 | number-systems | নিচের কোনটি (52)₁₆ এর বাইনারি রূপ? | 01010010₂ | 01110011₂ | 00001100₂ | 11110000₂ | a | 5 = 0101, 2 = 0010।
+157 | network-internet | Firewall কী protection দেবার জন্য ব্যবহৃত হয়? | Fire attacks | Unauthorized access | Virus attacks | Data-driven attacks | b | অননুমোদিত প্রবেশ ঠেকায়; ভাইরাস ধরার কাজ অ্যান্টিভাইরাসের।
+158 | network-internet | TV remote এর Carrier Frequency-র range কত? | < 100 MHz | < 1 GHz | < 2 GHz | Infra-red range-এর | d | রিমোট অবলোহিত আলোয় সংকেত পাঠায়।
+160 | network-internet | H.323 Protocol সাধারণত কী কাজে ব্যবহৃত হয়? | File transfer | VoIP | Data Security | File download | b | ইন্টারনেটে কথা ও ভিডিও পাঠানোর ITU মানদণ্ড।
+162 | arithmetic | নিচের কোন পূর্ণ সংখ্যাটিকে ৩, ৪, ৫ এবং ৬ দ্বারা ভাগ করলে যথাক্রমে ১, ২, ৩ ও ৪ অবশিষ্ট থাকে? | ৪৮ | ৫৪ | ৫৮ | ৬০ | c | প্রতিবার ২ কম পড়ে; ল.সা.গু. ৬০ − ২ = ৫৮।
+163 | arithmetic | পনির ও তপনের আয়ের অনুপাত 4 : 3। তপন ও রবিনের আয়ের অনুপাত 5 : 4। পনিরের আয় 120 টাকা হলে, রবিনের আয় কত? | 36 টাকা | 12 টাকা | 72 টাকা | 84 টাকা | c | অনুপাত 20 : 15 : 12; 20 ভাগ = 120, তাই 12 ভাগ = 72।
+164 | arithmetic | ৪৫০ টাকা বার্ষিক ৬% সুদে কত বছরে সুদে-আসলে ৫৫৮ টাকা হবে? | ৩ বছরে | ৪ বছরে | ৫ বছরে | ৬ বছরে | b | সুদ ১০৮; বছরে ৪৫০ × ৬% = ২৭; ১০৮ ÷ ২৭ = ৪।
+165 | arithmetic | একটি মটর সাইকেল ১২% ক্ষতিতে বিক্রি করা হলো। যদি বিক্রয় মূল্য ১২০০ টাকা বেশি হতো, তাহলে ৮% লাভ হতো। মটর সাইকেলের ক্রয় মূল্য- | ৬০০০ টাকা | ৫০০০ টাকা | ৪০০০ টাকা | ৮০০০ টাকা | a | পার্থক্য ১২ + ৮ = ২০% = ১২০০, তাই ১০০% = ৬০০০।
+166 | algebra | {(০.৯)³ + (০.৪)³} ÷ (০.৯ + ০.৪) এর মান কত? | ০.৩৬ | ০.৫১ | ০.৮১ | ০.৬১ | d | a² − ab + b² = ০.৮১ − ০.৩৬ + ০.১৬ = ০.৬১।
+167 | algebra | 3x − 2 > 2x − 1 এর সমাধান সেট কোনটি? | [1, ∞) | (1, ∞) | (½, ∞) | (−1, ∞) | b | x > 1; সমান চিহ্ন নেই, তাই খোলা ব্যবধি।
+168 | algebra | 6x² − 7x − 4 = 0 সমীকরণে মূলদ্বয়ের প্রকৃতি কোনটি? | বাস্তব ও সমান | বাস্তব ও অসমান | অবাস্তব | পূর্ণ বর্গ সংখ্যা | b | নিশ্চায়ক 49 + 96 = 145 > 0।
+169 | algebra | যদি x⁴ − x² + 1 = 0 হয়, তবে x³ + 1/x³ = ? | 3 | 2 | 1 | 0 | d | x² + 1/x² = 1, তাই x + 1/x = √3; ফল 3√3 − 3√3 = 0।
+170 | algebra | x^(x√x) = (x√x)^x হলে, x এর মান কত? | 3/2 | 4/5 | 9/4 | 2/3 | c | ডানপাশ x^(3x/2); তাই x√x = 3x/2, √x = 3/2, x = 9/4।
+171 | algebra | কোন শর্তে logₐ1 = 0? | a > 0, a ≠ 1 | a ≠ 0, a > 1 | a > 0, a = 1 | a ≠ 1, a < 0 | a | লগের ভিত্তি ধনাত্মক এবং 1 ছাড়া অন্য সংখ্যা হতে হয়।
+173 | sets-probability | P = {x : x, 12 এর গুণনীয়কসমূহ} এবং Q = {x : x, 3 এর গুণিতক এবং x ≤ 12} হলে, P − Q কত? | {1, 2, 4} | {1, 3, 4} | {1, 3, 6} | {1, 2, 6} | a | P = {1,2,3,4,6,12}, Q = {3,6,9,12}।
+174 | series-progressions | cos(nπ/2) অনুক্রমটির চতুর্থ পদ কোনটি? | −1 | 1 | ½ | 0 | b | n = 4 হলে cos 2π = 1।
+176 | usage-terminology | শুদ্ধ বানান কোনটি? | অধোগতি | অধঃগতি | অধগতি | অধোঃগতি | a | অধঃ + গতি = অধোগতি; ঘোষধ্বনির আগে বিসর্গ ও-কার হয়।
+177 | verbal-reasoning | সঠিক বানান কোনটি? | Indwelling | Indwling | Indweling | Indeulling | a | Indwelling অর্থ ভেতরে বসবাসকারী।
+178 | verbal-reasoning | বাংলা ‘ব্যঞ্জনবর্ণ’ মালায় ‘ম’ অক্ষরটির পূর্বের পঞ্চম অক্ষরটি কী? | ‘ধ’ | ‘ন’ | ‘প’ | ‘ল’ | b | ভ, ব, ফ, প, ন: পেছনে গুনলে পঞ্চমটি ন।
+179 | coding-spatial | যদি ABC = ZYX হয়, তবে GIVV = ? | TERE | TEER | TREE | FREE | c | বিপরীত বর্ণ: G→T, I→R, V→E, V→E।
+182 | problem-solving | .১ × .০১ × .০০১ = ? | .০০০১ | .০০০০১ | .০০০০০১ | .০০০০০০১ | c | দশমিকের পর মোট ১ + ২ + ৩ = ৬ ঘর।
+188 | problem-solving | একটি দণ্ডের বামে ৭ মিটার দূরে ১০০ kg আছে। ভারসাম্য রক্ষা করতে ডানে ৫ মিটার দূরে কত কেজি রাখতে হবে? | ১২০ | ১৪০ | ১৬০ | ৮০ | b | ১০০ × ৭ = x × ৫, x = ১৪০। (মূল প্রশ্নটি চিত্রে ছিল।)
+189 | problem-solving | একজন ব্যক্তি ভ্রমণে ৪ মাইল উত্তরে, ১২ মাইল পূর্বে, তারপর আবার ১২ মাইল উত্তরে যায়। সে শুরুর স্থান থেকে কত মাইল দূরে? | ১৭ | ২৮ | ২১ | ২০ | d | উত্তরে মোট ১৬, পূর্বে ১২; √(২৫৬ + ১৪৪) = ২০।
+191 | values-ethics | বাংলাদেশে ‘নব-নৈতিকতা’র প্রবর্তক হলেন- | মোহাম্মদ বরকতুল্লা | জি. সি. দেব | আরজ আলী মাতুব্বর | আবদুল মতীন | c | বরিশালের স্বশিক্ষিত দার্শনিক; বিখ্যাত গ্রন্থ ‘সত্যের সন্ধান’।
+193 | good-governance | সভ্য সমাজের মানদণ্ড হলো- | গণতন্ত্র | বিচার ব্যবস্থা | সংবিধান | আইনের শাসন | d | আইনের শাসনে শাসক-শাসিত সবাই একই আইনের অধীন।
+195 | values-ethics | মূল্যবোধ হলো- | মানুষের সঙ্গে মানুষের পারস্পরিক সম্পর্ক নির্ধারণ | মানুষের আচরণ পরিচালনাকারী নীতি ও মানদণ্ড | সমাজজীবনে মানুষের সুখী হওয়ার প্রয়োজনীয় উপাদান | মানুষের প্রাতিষ্ঠানিক কার্যাবলীর দিক নির্দেশনা | b | মূল্যবোধ দিয়ে মানুষ আচরণের ভালো-মন্দ মাপে।
+196 | good-governance | জাতিসংঘের অভিমত অনুসারে সুশাসনের লক্ষ্য ও উদ্দেশ্য হলো- | দারিদ্র্য বিমোচন | মৌলিক অধিকার রক্ষা | মৌলিক স্বাধীনতার উন্নয়ন | নারীদের উন্নয়ন ও সুরক্ষা | c | জাতিসংঘ সুশাসনকে মৌলিক স্বাধীনতার বিকাশের সঙ্গে যুক্ত করে।
+198 | values-ethics | মূল্যবোধের চালিকা শক্তি হলো- | উন্নয়ন | গণতন্ত্র | সংস্কৃতি | সুশাসন | c | ভাষা, আচার, শিল্প ও বিশ্বাস মিলে সংস্কৃতি মানুষের মূল্যবোধ গড়ে।
+199 | good-governance | অর্থনৈতিক ক্ষেত্রে সুশাসন প্রতিষ্ঠিত হলে- | দুর্নীতি দূর হয় | বিনিয়োগ বৃদ্ধি পায় | আইনের শাসন প্রতিষ্ঠিত হয় | কোনটিই হয় না | b | স্থিতিশীল নিয়ম ও স্বচ্ছতা বিনিয়োগকারীর আস্থা বাড়ায়।
+200 | government-politics | তথ্য পাওয়া মানুষের কী ধরনের অধিকার? | রাজনৈতিক | অর্থনৈতিক | মৌলিক | সামাজিক | c | তথ্য অধিকার চিন্তা ও বাক্‌স্বাধীনতার অংশ, যা সংবিধানের ৩৯ অনুচ্ছেদে মৌলিক অধিকার।

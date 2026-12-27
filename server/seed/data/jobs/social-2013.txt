@@ -1,0 +1,65 @@
+@exam সমাজসেবা অধিদপ্তর ২০১৩ | Social Services 2013
+# Probation Officer, 7 June 2013.
+2 | language-liberation | ‘একাত্তরের চিঠি’ কোন জাতীয় রচনা? | মুক্তিযুদ্ধের বিবরণ | মুক্তিযুদ্ধভিত্তিক উপন্যাস | মুক্তিযুদ্ধভিত্তিক গল্প | মুক্তিযোদ্ধাদের পত্র সংকলন | d | ২০০৯ সালে প্রকাশিত, চিঠি ৮২টি।
+3 | usage-terminology | কোন শব্দটির বানান শুদ্ধ? | শান্তনা | কটুক্তি | সমীচীন | পূবালী | c | শুদ্ধ: সান্ত্বনা, কটূক্তি, পুবালি।
+5 | ancient-medieval | বাংলা সাহিত্যের প্রথম মহিলা কবি কে? | স্বর্ণকুমারী দেবী | চন্দ্রাবতী | আশাপূর্ণা দেবী | মহাশ্বেতা দেবী | b | দ্বিজ বংশীদাসের মেয়ে, কিশোরগঞ্জ।
+7 | sounds-words | বাংলা লিপির উৎস কী? | সংস্কৃত লিপি | চীনা লিপি | আরবি লিপি | ব্রাহ্মী লিপি | d | ব্রাহ্মীর কুটিল রূপ থেকে।
+8 | sounds-words | পর্তুগিজ ভাষা থেকে কোন শব্দটি বাংলায় গৃহীত হয়েছে? | চেয়ার | টেবিল | শরবত | ইস্পাত | d | আরও: আনারস, আলপিন, চাবি, বালতি।
+9 | sounds-words | বাংলা বর্ণমালায় মাত্রাবিহীন বর্ণের সংখ্যা কয়টি? | এগারোটি | নয়টি | দশটি | আটটি | c | অর্ধমাত্রা ৮টি, পূর্ণমাত্রা ৩২টি।
+11 | modern-literature | সনেটের কয়টি অংশ? | একটি | দুইটি | তিনটি | চারটি | b | অষ্টক ৮ চরণ, ষষ্টক ৬ চরণ।
+12 | ancient-medieval | চাঁদ সওদাগর বাংলা কোন কাব্যধারার চরিত্র? | চণ্ডীমঙ্গল | মনসামঙ্গল | ধর্মমঙ্গল | অন্নদামঙ্গল | b | আরও চরিত্র বেহুলা ও লখিন্দর।
+13 | modern-literature | জসীম উদ্‌দীনের প্রথম প্রকাশিত কাব্যগ্রন্থটির নাম কী? | রাখালী | সোজন বাদিয়ার ঘাট | নকশী কাঁথার মাঠ | বালুচর | a | ১৯২৭; ‘কবর’ কবিতা এতেই আছে।
+17 | ancient-medieval | কোন কবির উপাধি ‘কবিকণ্ঠহার’? | চণ্ডীদাস | বিদ্যাপতি | মুকুন্দরাম চক্রবর্তী | ভারতচন্দ্র | b | মুকুন্দরামের কবিকঙ্কণ, ভারতচন্দ্রের রায়গুণাকর।
+19 | sandhi-samas | ‘বহুব্রীহি’ শব্দের অর্থ কী? | বহুগম | বহুধান | বহুচাল | বহুআটা | b | ব্রীহি = ধান; বহু ধান আছে যার।
+25 | ancient-medieval | চর্যাপদ প্রথম কোথা থেকে প্রকাশিত হয়? | বঙ্গীয় সাহিত্য পরিষদ | এশিয়াটিক সোসাইটি | শ্রীরামপুর মিশন | ফোর্ট উইলিয়াম কলেজ | a | ১৯১৬; সম্পাদক হরপ্রসাদ শাস্ত্রী।
+26 | idioms-phrases | The grass on the other side of the ____ always looks greener. | land | yard | boundary | fence | d | Other people's lives always seem better.
+27 | idioms-phrases | A bad workman ____ with his tools. | fights | quarrels | plays | revolts | b | He blames his tools, not himself.
+28 | vocabulary | Synonym of ‘cross-examine’: | intervene | interview | interrogate | interrupt | c | Question closely, as in court.
+30 | parts-of-speech | Which of the following is singular? | data | agenda | index | criteria | c | Plural indexes or indices; criteria comes from criterion.
+31 | vocabulary | The word ‘lunar’ is related to- | sun | moon | light | earth | b | Solar is about the sun.
+32 | grammar-corrections | Passive form of “Who has done the work?” is- | Whom has done the work by? | Who has been done the work? | By whom has been done the work? | By whom has the work been done? | d | Who becomes By whom; the auxiliary comes before the subject.
+33 | grammar-corrections | He ____ to see us if he had been able to. | would come | would have come | may have come | may come | b | Third conditional.
+34 | grammar-corrections | Choose the correct sentence: | Let he and you be witness | Let you and he be witness | Let you and he be witnesses | Let you and him be witnesses | d | Let takes the object form; two people need a plural noun.
+35 | vocabulary | A ‘bull market’ means that share prices are- | static | moving | falling | rising | d | A bear market is a falling one.
+36 | grammar-corrections | Neither Rumi nor Popy ____ qualified for the job. | had | is | were | are | b | The verb follows the nearer subject.
+37 | grammar-corrections | Which of the following is grammatically correct? | Do you know where does he live? | Do you know where he lives? | Do you know where does he lives? | Do you know he lives where? | b | An indirect question has statement order.
+38 | idioms-phrases | To build a castle in the air is- | to work properly | to be a dreamer | to work hard | to make a fortune | b | আকাশকুসুম কল্পনা করা।
+39 | vocabulary | Synonym of ‘discreet’ is- | careless | tactless | indiscreet | judicious | d | Discreet = careful; discrete = separate.
+40 | parts-of-speech | This is ____ better of ____ two. | a, an | a, a | the, the | x, the | c | The + comparative + of the two.
+41 | idioms-phrases | In spite of everything, life is worth ____. | eating | singing | living | dancing | c | Worth + -ing.
+42 | idioms-phrases | To read between the lines means- | to read the lines | to read quickly to save time | to read some lines only | to read carefully to find out any hidden meaning | d | Find what is meant but not said.
+43 | grammar-corrections | You had better- | stayed | stay | staying | to stay | b | Had better + base verb.
+44 | idioms-phrases | The man is blind ____ his son's fault. | of | to | with | in | b | Blind of one eye, but blind to a fault.
+45 | vocabulary | Choose the correct spelling. | Compitition | Competetion | Competision | Competition | d | Compete + ition.
+46 | idioms-phrases | Ill news ____ apace. | run | runs | running | ran | b | News is singular.
+47 | vocabulary | Noun form of the word ‘signify’ is- | significant | significance | significantly | insignificant | b | Significant is the adjective.
+48 | vocabulary | Which of the following is more informal than the others? | child | offspring | children | kid | d | Offspring is the most formal.
+49 | idioms-phrases | The meaning of the idiom ‘at large’ is- | very big | freely | very long | bread | b | The thief is still at large = still free.
+50 | grammar-corrections | Kaiser Huq writes in English, ____? | don't he | doesn't he | didn't he | does he | b | Positive statement, negative tag.
+51 | history-ancient-1947 | ভারতবর্ষে সর্বপ্রথম রাজস্ব বোর্ড স্থাপন করেন- | লর্ড ক্লাইভ | শের শাহ | সম্রাট আকবর | ওয়ারেন হেস্টিংস | d | ১৭৭২।
+52 | bangladesh-geography | তিব্বতের মানস সরোবর থেকে উৎপন্ন- | সুরমা | তিস্তা | ব্রহ্মপুত্র | পদ্মা | c | তিব্বতে এর নাম সাংপো।
+53 | environment-disaster | ইউনেস্কো সুন্দরবনকে বিশ্ব ঐতিহ্য হিসেবে স্বীকৃতি দেয়- | ৭ জানুয়ারি ১৯৯৫ | ২ নভেম্বর ১৯৯৬ | ২৮ অক্টোবর ১৯৯৭ | ৬ ডিসেম্বর ১৯৯৭ | d | ৭৯৮তম বিশ্ব ঐতিহ্য।
+54 | constitution | বাংলাদেশের মন্ত্রিপরিষদকে শপথ পাঠ করান- | প্রধান বিচারপতি | রাষ্ট্রপতি | প্রধানমন্ত্রী | স্পিকার | b | সংসদ সদস্যদের পড়ান স্পিকার।
+55 | organizations | বাংলাদেশ কমনওয়েলথের- | ৩৪তম সদস্য | ৩৩তম সদস্য | ৩২তম সদস্য | ৩১তম সদস্য | c | ১৮ এপ্রিল ১৯৭২।
+56 | people-culture | বিশ্বকাপ ক্রিকেটে বাংলাদেশ প্রথম জয় পায়- | স্কটল্যান্ডের বিরুদ্ধে | ভারতের বিরুদ্ধে | পাকিস্তানের বিরুদ্ধে | কেনিয়ার বিরুদ্ধে | a | ১৯৯৯; পরে পাকিস্তানকেও হারায়।
+57 | people-culture | বাংলাপিডিয়া প্রকাশ করেছে- | ঢাকা বিশ্ববিদ্যালয় | বাংলা একাডেমি | এশিয়াটিক সোসাইটি | ইউপিএল | c | প্রথম প্রকাশ ২০০৩, ১০ খণ্ড।
+59 | organizations | ২০১২ সালের শান্তির জন্য নোবেল পুরস্কার পায়- | UNIDO | WHO | EU | BRAC | c | ইউরোপে শান্তি ও গণতন্ত্রে অবদানের জন্য।
+61 | world-history | মহাত্মা গান্ধীর হত্যাকারী- | কারাম গডসে | নাথুরাম গডসে | ক্ষুদিরাম | আকবর খাঁ | b | ৩০ জানুয়ারি ১৯৪৮, দিল্লি।
+73 | world-history | দক্ষিণ আফ্রিকার শেষ শ্বেতাঙ্গ প্রেসিডেন্ট- | ডি ক্লার্ক | পিটার বোথা | ড. মালান | ফরস্টার | a | ১৯৯৩ সালে ম্যান্ডেলার সাথে নোবেল শান্তি পুরস্কার।
+74 | people-culture | দাবা খেলার উৎপত্তি- | ভারতে | চীনে | রাশিয়ায় | পোল্যান্ডে | a | আদি নাম চতুরঙ্গ।
+75 | government-politics | বাংলাদেশে নারী ও শিশু নির্যাতন দমন আইন চালু হয়- | ২০০০ সালে | ২০০২ সালে | ২০০৩ সালে | এ তিন সালের কোনো সালেই নয় | a | ২০০৩ ও ২০২০ সালে সংশোধিত।
+77 | arithmetic | ৯০ কোন সংখ্যার শতকরা ৭৫? | ১১০ | ৮০ | ১০০ | ১২০ | d | ৯০ ÷ ০.৭৫।
+78 | number-series | ৫, ১১, ১৯, ২৯, ... ধারার পরের সংখ্যা কত? | ৩৫ | ৩৭ | ৪১ | ৩৯ | c | পার্থক্য ৬, ৮, ১০, ১২।
+81 | arithmetic | √০.০৯ = কত? | ০.০৩ | ০.৩ | ০.০০৩ | ০.০০০৩ | b | ০.৩ × ০.৩ = ০.০৯।
+82 | algebra | x + 2y = 4 এবং xy = 2 হয়, তবে x = কত? | 0 | 12 | 1 | 2 | d | (x − 2)² = 0।
+83 | algebra | 2x² − x − 3 এর একটি উৎপাদক নিচের কোনটি? | 2x + 3 | x − 1 | x + 1 | 2x + 3x | c | (2x − 3)(x + 1)।
+84 | arithmetic | দুইটি সংখ্যার অনুপাত ৫ : ৬ এবং তাদের গ.সা.গু. ৮ হলে, তাদের ল.সা.গু. কত? | ২১০ | ২২০ | ২৪৮ | ২৪০ | d | ৫ × ৬ × ৮।
+85 | algebra | 3/5 এর লব এবং হরের সাথে কোন একই সংখ্যা যোগ করলে ভগ্নাংশটির মান 4/5 হয়? | 4 | 5 | 3 | 6 | b | 8/10।
+86 | algebra | −5 এবং ∣5∣ এর মধ্যে দূরত্ব কত একক? | 0 | 10 | −10 | 20 | b | 5 − (−5)।
+88 | algebra | a − 1/a = 4 হলে, a³ − 1/a³ = কত? | 86 | 76 | 66 | 64 | b | 4³ + 3 × 4।
+89 | geometry | ABCD সামান্তরিকের ∠BCD = 130° হলে, ∠ABC এর মান কত? | 40° | 60° | 50° | 130° | c | পাশাপাশি দুই কোণের যোগফল 180°।
+90 | geometry | একটি বৃত্তের ব্যাসার্ধ 14 সে.মি. এবং বৃত্তকলা কেন্দ্রে 75° কোণ উৎপন্ন করে। বৃত্তকলার ক্ষেত্রফল কত? | 127 বর্গ সে.মি. | 129.03 বর্গ সে.মি. | 128.282 বর্গ সে.মি. | 128.05 বর্গ সে.মি. | c | (75/360) × 3.1416 × 14²।
+91 | geometry | নিচের কোন তিনটি রেখাংশ দ্বারা ত্রিভুজ অঙ্কন করা অসম্ভব? | 5 সে.মি., 8 সে.মি., 3 সে.মি. | 5 সে.মি., 4 সে.মি., 3 সে.মি. | 2 সে.মি., 3 সে.মি., 4 সে.মি. | 6.5 সে.মি., 6.5 সে.মি., 6.5 সে.মি. | a | দুই বাহুর যোগফল তৃতীয়টির চেয়ে বড় হতে হয়; 5 + 3 = 8।
+92 | arithmetic | মুনাফা ১২% থেকে হ্রাস পেয়ে ৮% হলে কত টাকার বার্ষিক মুনাফা ৫০০ টাকা হ্রাস পাবে? | ১৫০০০ | ১২৫০০ | ১২০০০ | ১৩৫০০ | b | ৫০০ ÷ ৪%।
+95 | chemistry | একই পদার্থের তিন অবস্থায় রূপান্তরের কারণ কী? | অণুর বিন্যাস | তাপের প্রভাব | পরমাণুর বিন্যাস | রাসায়নিক পরিবর্তন | b | তাপে কণার গতি ও দূরত্ব বাড়ে।
+97 | biology | মানবদেহ গঠনে কোন উপাদানের প্রয়োজনীয়তা সবচেয়ে বেশি? | আমিষ | শ্বেতসার | পানি | ভিটামিন | a | কোষ গঠন ও ক্ষয়পূরণ করে।

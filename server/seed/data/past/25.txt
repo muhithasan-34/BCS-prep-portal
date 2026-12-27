@@ -1,0 +1,84 @@
+# 25th BCS, set 1 (100 questions), from the question bank. Left out: outdated figures and disputed answers.
+1 | modern-literature | বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কে রচনা করেন? | সুকুমার সেন | দীনেশচন্দ্র সেন | মুহম্মদ শহীদুল্লাহ | অসিতকুমার বন্দ্যোপাধ্যায় | b | ‘বঙ্গভাষা ও সাহিত্য’, ১৮৯৬।
+2 | modern-literature | ‘বঙ্গদর্শন’ পত্রিকার প্রথম সম্পাদক কে ছিলেন? | প্যারীচাঁদ মিত্র | বঙ্কিমচন্দ্র চট্টোপাধ্যায় | রবীন্দ্রনাথ ঠাকুর | প্রমথ চৌধুরী | b | ১৮৭২ সালে শুরু।
+4 | modern-literature | ‘মৃন্ময়ী’ রবীন্দ্রনাথ ঠাকুরের কোন ছোটগল্পের নায়িকা? | সমাপ্তি | দেনা-পাওনা | পোস্ট-মাস্টার | মধ্যবর্তিনী | a | ‘দেনা-পাওনা’র নায়িকা নিরুপমা।
+5 | modern-literature | ‘উত্তম পুরুষ’ উপন্যাসের রচয়িতা কে? | শওকত ওসমান | জহির রায়হান | শহীদুল্লাহ কায়সার | রশীদ করিম | d | ১৯৬১; আদমজী পুরস্কার পায়।
+6 | modern-literature | ‘কাশবনের কন্যা’ কোন জাতীয় রচনা? | নাটক | উপন্যাস | কাব্য | ছোটগল্প | b | শামসুদ্দীন আবুল কালাম, ১৯৫৪।
+7 | modern-literature | কোনটি মুহম্মদ এনামুল হকের রচনা? | ভাষার ইতিবৃত্ত | আধুনিক ভাষাতত্ত্ব | মনীষা মঞ্জুষা | বাংলাদেশের আঞ্চলিক ভাষার অভিধান | c | প্রথমটি সুকুমার সেনের, শেষটির সম্পাদক শহীদুল্লাহ।
+8 | modern-literature | বাংলা সাহিত্যে সনেট রচনার প্রবর্তক কে? | মাইকেল মধুসূদন দত্ত | রবীন্দ্রনাথ ঠাকুর | দেবেন্দ্রনাথ সেন | মোহিতলাল মজুমদার | a | ‘চতুর্দশপদী কবিতাবলী’, ১৮৬৬।
+9 | modern-literature | জসীমউদ্দীনের ‘কবর’ কবিতা কোন পত্রিকায় প্রথম প্রকাশিত হয়? | তত্ত্ববোধিনী পত্রিকা | ধূমকেতু | কল্লোল | কালি ও কলম | c | তিনি তখন কলেজের ছাত্র।
+10 | synonyms-antonyms | ‘ক্ষীয়মাণ’-এর বিপরীত শব্দ কী? | বৃহৎ | বর্ধিষ্ণু | বর্ধমান | বৃদ্ধিপ্রাপ্ত | c | ক্ষয় হচ্ছে × বাড়ছে।
+11 | usage-terminology | ‘নষ্ট হওয়ার স্বভাব যার’ এক কথায় হবে- | নিদাঘ | নশ্বর | নষ্টমান | বিনশ্বর | b | বিপরীত শব্দ অবিনশ্বর।
+12 | sandhi-samas | যে সমাসের পূর্বপদ সংখ্যাবাচক এবং সমস্ত পদের দ্বারা সমাহার বোঝায় তাকে বলে? | দ্বন্দ্ব সমাস | রূপক সমাস | বহুব্রীহি সমাস | দ্বিগু সমাস | d | যেমন তেমাথা, শতাব্দী।
+14 | sandhi-samas | ‘চাঁদমুখ’-এর ব্যাসবাক্য হলো- | চাঁদমুখের ন্যায় | চাঁদের মত মুখ | চাঁদ মুখ যার | চাঁদরূপ মুখ | b | উপমা বোঝাচ্ছে।
+15 | sounds-words | ‘সর্বাঙ্গে ব্যথা, ঔষধ দিব কোথা’ এই বাক্যে ‘ঔষধ’ শব্দ কোন কারকে কোন বিভক্তির উদাহরণ? | কর্ম কারকে শূন্য | সম্প্রদানে সপ্তমী | অধিকরণে শূন্য | কর্তৃকারকে শূন্য | a | কী দিব? ঔষধ।
+16 | usage-terminology | ‘যেহেতু তুমি বেশি নম্বর পেয়েছ, সুতরাং তুমি প্রথম হবে’ কোন ধরনের বাক্য? | সরল | জটিল | যৌগিক | অনুজ্ঞামূলক | b | একটি অংশ অন্যটির ওপর নির্ভরশীল।
+17 | modern-literature | ‘সন্ধ্যারাগে ঝিলিমিলি ঝিলমের স্রোতখানি বাঁকা’ রবীন্দ্রনাথের কোন কাব্যের কবিতা? | বলাকা | সোনারতরী | চিত্রা | পুনশ্চ | a | ১৯১৬; গতিবাদের কাব্য।
+18 | modern-literature | বাংলা ছন্দ কত রকমের? | এক রকমের | দু রকমের | তিন রকমের | চার রকমের | c | অক্ষরবৃত্ত, মাত্রাবৃত্ত, স্বরবৃত্ত।
+20 | modern-literature | ‘অমিত্রাক্ষর’ ছন্দের বৈশিষ্ট্য হলো- | অন্ত্যমিল আছে | অন্ত্যমিল নেই | চরণের প্রথমে মিল থাকে | বিশ মাত্রার পর্ব থাকে | b | প্রবর্তক মধুসূদন; প্রতি চরণে ১৪ মাত্রা।
+21 | bangladesh-geography | পুনর্ভবা, নাগর ও টাঙ্গন কোন নদীর উপনদী? | মহানন্দা | ভৈরব | কুমার | বড়াল | a | মহানন্দা নিজে পদ্মার উপনদী।
+22 | history-ancient-1947 | প্রাচীন ‘পুণ্ড্রনগর’ কোথায় অবস্থিত? | ময়নামতি | বিক্রমপুর | মহাস্থানগড় | পাহাড়পুর | c | বগুড়ায়, করতোয়া নদীর তীরে।
+23 | people-culture | উপমহাদেশীয়দের মধ্যে ঢাকা বিশ্ববিদ্যালয়ের প্রথম ভাইস চ্যান্সেলর- | ড. রমেশচন্দ্র মজুমদার | ড. মাহমুদ হাসান | ড. সৈয়দ মোয়াজ্জেম হোসেন | স্যার এ এফ রহমান | d | ১৯৩৪-৩৬।
+24 | constitution | প্রধান নির্বাচন কমিশনারের মেয়াদকাল কত? | ৪ বছর | ৫ বছর | ৩ বছর | ৭ বছর | b | ১১৮ অনুচ্ছেদ।
+27 | history-ancient-1947 | নিচের কোন পর্যটক সোনারগাঁও এসেছিলেন? | ফা-হিয়েন | ইবনে বতুতা | মার্কো পোলো | হিউয়েন সাং | b | ১৩৪৬, ফখরুদ্দীন মোবারক শাহের আমলে।
+30 | security-geopolitics | বাংলাদেশ কোন সনে CTBT অনুমোদন করে? | ১৯৯৯ | ২০০০ | ২০০১ | ২০০২ | b | স্বাক্ষর ১৯৯৬; পরমাণু পরীক্ষা নিষিদ্ধ চুক্তি।
+31 | bangladesh-geography | তিতাস উপজেলা কোন জেলায় অবস্থিত? | নোয়াখালী | কুমিল্লা | রংপুর | সিলেট | b | তিতাস গ্যাসক্ষেত্র কিন্তু ব্রাহ্মণবাড়িয়ায়।
+32 | constitution | বাংলাদেশ জাতীয় সংসদে কোরাম হয় কত সদস্যের উপস্থিতিতে? | ৫৭ জন | ৬০ জন | ৬২ জন | ৬৫ জন | b | ৭৫ অনুচ্ছেদ।
+33 | government-politics | বাংলাদেশের একমাত্র কিশোরী সংশোধন প্রতিষ্ঠানটি কোথায় অবস্থিত? | টঙ্গি | কোনাবাড়ি | যশোর | গাজীপুর | b | কিশোরদের কেন্দ্র টঙ্গী ও যশোরে।
+34 | bangladesh-geography | বাঙ্গালী ও যমুনা নদীর সংযোগ কোথায়? | রাজশাহী | পাবনা | বগুড়া | সিরাজগঞ্জ | c | সারিয়াকান্দি এলাকায়।
+35 | government-politics | ‘সাবমেরিন কেবল’ প্রকল্পটি কোন মন্ত্রণালয়ের কার্যক্রম? | অর্থ | ডাক ও টেলিযোগাযোগ | বিজ্ঞান ও প্রযুক্তি | পররাষ্ট্র | b | প্রথম সংযোগ ২১ মে ২০০৬, কক্সবাজার।
+37 | economy-agriculture | মূল্য সংযোজন কর বাংলাদেশে কখন থেকে চালু করা হয়? | ১ জুলাই, ১৯৯১ | ১ জুলাই, ১৯৯৩ | ১ জুলাই, ১৯৯৫ | ১ জানুয়ারি, ১৯৯৬ | a | সাধারণ হার ১৫%।
+38 | economy-agriculture | বাংলাদেশ উন্নয়ন ফোরামের সমন্বয়কারী কোন সংস্থা? | জাইকা | ইউএনডিপি | বিশ্বব্যাংক | আইএমএফ | c | আগে নাম ছিল প্যারিস কনসোর্টিয়াম।
+39 | bangladesh-geography | কর্ণফুলী নদীর উৎস ভারতের কোন রাজ্যে? | ত্রিপুরা | মিজোরাম | মনিপুর | মেঘালয় | b | লুসাই পাহাড়; পতন পতেঙ্গায়।
+40 | people-culture | ক্রিকেটে বাংলাদেশ কোন সালে টেস্ট মর্যাদা লাভ করে? | ২০০০ | ২০০১ | ১৯৯৯ | ১৯৯৮ | a | দশম টেস্ট খেলুড়ে দেশ।
+41 | algebra | √২ সংখ্যাটি কী সংখ্যা? | একটি স্বাভাবিক সংখ্যা | একটি পূর্ণ সংখ্যা | একটি মূলদ সংখ্যা | একটি অমূলদ সংখ্যা | d | ১.৪১৪...; ভগ্নাংশে লেখা যায় না।
+42 | arithmetic | ১ মিটার কত ইঞ্চির সমান? | ৩৯.৪৭ | ৩৭.৩৯ | ৩৯.৩৭ | ৩৭.৪৯ | c | ১ ইঞ্চি = ২.৫৪ সেমি।
+43 | algebra | x + 1/x = √3 হলে, x³ + 1/x³-এর মান- | 2 | 4 | 0 | 6 | c | (√3)³ − 3√3।
+44 | arithmetic | ৩ দিনে একটি কাজের ১/২৭ অংশ শেষ হলে ঐ কাজের ৩ গুণ কাজ করতে কত দিন লাগবে? | ৮১ দিন | ৯ দিন | ২৪৩ দিন | ২৭ দিন | c | পুরো কাজ ৮১ দিন, ৩ গুণে ২৪৩।
+45 | algebra | x² − 11x + 30 এবং x³ − 4x² − 2x − 15-এর গ.সা.গু. কত? | x − 5 | x − 6 | x² + x + 3 | x² − x + 3 | a | x = 5 এ দুটিই শূন্য।
+46 | series-progressions | 1 + 2 + 3 + 4 + ... + 99 = কত? | 4650 | 4750 | 4850 | 4950 | d | 99 × 100 ÷ 2।
+47 | series-progressions | log2 + log4 + log8 + ... ধারাটির প্রথম দশটি পদের সমষ্টি কত? | 45 log2 | 55 log2 | 65 log2 | 75 log2 | b | (1 + 2 + ... + 10) log2।
+48 | geometry | একটি 48 মিটার লম্বা খুঁটি ভেঙে গিয়ে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30° কোণ উৎপন্ন করে। খুঁটিটি কত উঁচুতে ভেঙ্গে ছিল? | 14 মিটার | 16 মিটার | 18 মিটার | 20 মিটার | b | sin 30° = h/(48 − h)।
+49 | algebra | একটি আয়তাকার ঘরের দৈর্ঘ্য বিস্তারের দ্বিগুণ। এর ক্ষেত্রফল 512 বর্গমিটার হলে, পরিসীমা কত? | 98 মিটার | 96 মিটার | 94 মিটার | 92 মিটার | b | 32 × 16; 2 × 48।
+50 | geometry | Y = 3x + 2, Y = −3x + 2 এবং Y = −2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কোনটি? | একটি সমকোণী ত্রিভুজ | একটি সমবাহু ত্রিভুজ | একটি সমদ্বিবাহু ত্রিভুজ | একটি বিষমবাহু ত্রিভুজ | c | ঢাল 3 ও −3, y-অক্ষের দুই পাশে সমান।
+51 | organizations | জোট নিরপেক্ষ দেশসমূহের প্রথম শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়? | দিল্লি | কায়রো | বেলগ্রেড | জাকার্তা | c | সেপ্টেম্বর ১৯৬১।
+52 | physical-geography | পানামা খাল কোন কোন মহাসাগরকে যুক্ত করেছে? | আটলান্টিক ও প্রশান্ত মহাসাগর | আটলান্টিক ও ভূমধ্যসাগর | ভারত ও প্রশান্ত মহাসাগর | প্রশান্ত ও ভূমধ্যসাগর | a | উত্তর ও দক্ষিণ আমেরিকাকে আলাদা করেছে।
+53 | world-history | কে লৌহমানবী বলে পরিচিত? | ইন্দিরা গান্ধী | বেগম খালেদা জিয়া | আংসান সুকী | মার্গারেট থ্যাচার | d | যুক্তরাজ্যের প্রধানমন্ত্রী ১৯৭৯-৯০।
+54 | security-geopolitics | আবু গারিব বলতে কী বোঝায়? | একজন বিখ্যাত দার্শনিক | একটি যাদুঘর | একটি জেলখানা | একজন বৈজ্ঞানিক | c | ইরাকে; ২০০৪ সালে বন্দি নির্যাতন ফাঁস হয়।
+56 | organizations | ইউনেস্কোর প্রধান কার্যালয় কোথায় অবস্থিত? | নিউইয়র্ক | প্যারিস | রোম | জেনেভা | b | প্রতিষ্ঠা ১৬ নভেম্বর ১৯৪৫।
+57 | world-history | রাষ্ট্রপ্রধান না হয়েও কোন ব্যক্তি রাষ্ট্রপ্রধানের মর্যাদা ভোগ করেন? | ইয়াসির আরাফাত | কফি আনান | ওসামা বিন লাদেন | অ্যারিয়েল শ্যারন | a | পিএলও চেয়ারম্যান; মৃত্যু ২০০৪।
+58 | world-history | ‘ডিজআর্মিং ইরাক’ গ্রন্থটির রচয়িতা কে? | সালমান রুশদী | কুলদ্বীপ নায়ার | হ্যান্স ব্লিক্স | হিলারি ক্লিনটন | c | জাতিসংঘের অস্ত্র পরিদর্শক দলের প্রধান।
+61 | security-geopolitics | ইরাকে কখন মার্কিন-ব্রিটিশ যৌথ সামরিক অভিযান শুরু হয়? | ২০০৩ সালের ১৮ মার্চ | ২০০৩ সালের ২০ মার্চ | ২০০৩ সালের ২২ মার্চ | ২০০৩ সালের ২৪ মার্চ | b | অভিযানের নাম Operation Iraqi Freedom।
+64 | organizations | আরব লীগের প্রতিষ্ঠাতা সদস্য দেশ নয়? | সংযুক্ত আরব আমিরাত | মিশর | লেবানন | ইয়েমেন | a | আমিরাতের জন্মই ১৯৭১ সালে।
+66 | organizations | ইন্টারপোল সংস্থার সদর দপ্তর কোথায়? | প্যারিস | লিঁও | ভার্সাই | মার্সাই | b | প্রতিষ্ঠা ১৯২৩।
+67 | world-history | মধ্যপ্রাচ্যে কখন প্রথম তেলঅস্ত্র ব্যবহার করা হয়েছিল? | ১৯৭৩ সালে | ১৯৮১ সালে | ১৯৯১ সালে | ২০০৩ সালে | a | আরব-ইসরাইল যুদ্ধের সময়।
+68 | world-history | ‘বান্দুং’ শহরটি কোন দেশে অবস্থিত? | চীন | ইন্দোনেশিয়া | যুগোস্লাভিয়া | মালয়েশিয়া | b | এশিয়া-আফ্রিকা সম্মেলন, ১৯৫৫।
+69 | environment-diplomacy | ‘কার্টাগেনা’ প্রটোকল হচ্ছে? | জাতিসংঘের জৈব নিরাপত্তা বিষয়ক চুক্তি | ইরাক পুনর্গঠন চুক্তি | যুক্তরাষ্ট্র-মেক্সিকো বৈধ চুক্তি | শিশু অধিকার চুক্তি | a | জিন বদলানো জীবের (LMO) চলাচল নিয়ন্ত্রণ করে।
+71 | verbal-reasoning | Stockings are ____ socks. | long | small | big | short | a | They cover the leg up to the knee or higher.
+72 | vocabulary | Many students will now be starting to ____ about their exams result. | worry | reflect | inquire | comment | a | Worry about.
+73 | grammar-corrections | She told me his name after he ____. | left | had left | has left | has been leaving | b | The leaving came first.
+75 | idioms-phrases | I finally killed the fly ____ a rolled up newspaper. | by | with | through | from | b | With + the tool, by + the doer.
+76 | vocabulary | We must look pleased or else he'll be ____. | dissatisfied | cross | happy | delighted | a | ‘Or else’ points to the unwanted result.
+77 | idioms-phrases | The man died ____ over eating. | by | of | for | from | d | Die of a disease, from a cause.
+78 | grammar-corrections | He advised me ____ smoking. | giving up | to give up | in giving up | from giving up | b | Advise + object + to-infinitive.
+79 | idioms-phrases | The expression ‘after one's own heart’ means- | To be in low spirit | With complete devotion | To one's own liking | To be in high spirit | c | Having the tastes you like.
+80 | parts-of-speech | ‘The day of my sister's marriage is drawing near.’ The word ‘near’ is a/an | adjective | verb | preposition | adverb | d | It modifies the verb ‘drawing’.
+81 | grammar-corrections | Which of the following sentences is the correct one? | My father was in hospital during six weeks in summer | In summer during six weeks my father was in hospital | My father was in a hospital during six weeks in summer | My father was in hospital for six weeks during the summer | d | For + how long, during + when.
+82 | vocabulary | He intends to ____ in the country for two months. | live | stay | stop | halt | b | Stay = be somewhere for a short time.
+83 | idioms-phrases | What are you so angry ____? | about | at | with | for | a | Angry about a thing, with a person.
+84 | vocabulary | The parents became extremely ____ when their son had not returned by eleven o'clock. | angry | annoyed | disturbed | anxious | d | Anxious = worried.
+85 | vocabulary | ‘I ____ remember the holiday I spent in your home’, she said. | ever | hardly | usually | always | d | A pleasant memory that stays.
+86 | vocabulary | He knew it was a very ____ operation but he was determined to carry it out. | difficult | dangerous | risky | troublesome | c | Collocation: a risky operation.
+87 | vocabulary | Misanthropist means- | One who flirts with ladies | A person of narrow views | A hater of mankind | One who believes that God is in everything | c | Misos (hatred) + anthropos (man). Opposite: philanthropist.
+88 | vocabulary | First language means the ____ language. | important | main | natural | official | c | The language learned from birth.
+89 | grammar-corrections | Shaheen would never have taken the job if ____ what great demand it would make on his time. | he knew | he had been knowing | he had known | he was knowing | c | Third conditional.
+90 | vocabulary | She has ____ her hair a beautiful shade of brown. | colored | given | dried | dyed | d | Dye-dyed-dyeing; not die-died-dying.
+91 | algebra | X + Y = 6 এবং XY = 8 হলে (X − Y)²-এর মান কত? | 4 | 6 | 8 | 12 | a | 36 − 32।
+92 | arithmetic | ৬% হারে নয় মাসে ১০,০০০ টাকার উপর সুদ কত হবে? | ৫০০ টাকা | ৬০০ টাকা | ৪৫০ টাকা | ৬৫০ টাকা | c | ৬০০ × ৯/১২।
+93 | arithmetic | যদি ১৫টি পোশাকের মধ্যে শতকরা ৪০ ভাগ পোশাক শার্ট হয় তবে ১৫টি পোশাকের মধ্যে কতটি শার্ট নয়? | ৬ | ৯ | ১২ | ১০ | b | ১৫ এর ৬০%।
+94 | physics | প্রেসার কুকারে পানির স্ফুটনাঙ্ক- | কম হয় | বেশি হয় | ঠিক থাকে | কোনোটিই নয় | b | চাপ বাড়লে স্ফুটনাঙ্ক বাড়ে।
+95 | physics | কত তাপমাত্রায় পানির ঘনত্ব সবচেয়ে বেশি? | ০° সেন্টিগ্রেড | ১০° সেন্টিগ্রেড | ৪° সেন্টিগ্রেড | ১০০° সেন্টিগ্রেড | c | পানির ব্যতিক্রমী প্রসারণ।
+96 | chemistry | CNG-এর অর্থ- | কার্বনমুক্ত নতুন পরিবেশ-বান্ধব তেল | নতুন ধরনের ট্যাক্সি ক্যাব | সীসামুক্ত পেট্রোল | কমপ্রেস করা প্রাকৃতিক গ্যাস | d | Compressed Natural Gas; প্রধানত মিথেন।
+97 | biology | নারভাস সিস্টেমের স্ট্রাকচারাল এবং ফাংশনাল ইউনিটকে কী বলে? | নেফ্রোন | নিউরন | থাইমাস | মাস্ট সেল | b | নেফ্রন বৃক্কের একক।
+98 | physics | কোন মাধ্যমে শব্দের গতি সবচেয়ে বেশি? | শূন্যতায় | লোহা | পানি | বাতাস | b | লোহায় প্রায় ৫,২২১, পানিতে ১,৪৫০, বাতাসে ৩৩২ মি./সে.।
+100 | biology | রক্তে হিমোগ্লোবিনের কাজ কী? | অক্সিজেন পরিবহন করা | রোগ প্রতিরোধ করা | রক্ত জমাট বাঁধতে সাহায্য করা | উল্লিখিত সব কয়টিই | a | অভাবে রক্তশূন্যতা হয়।

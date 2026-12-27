@@ -1,0 +1,96 @@
+# 33rd BCS, set 1 (100 questions), from the question bank. Left out: outdated figures and disputed answers.
+1 | ancient-medieval | চর্যাপদ কোন ছন্দে লেখা? | অক্ষরবৃত্ত | মাত্রাবৃত্ত | স্বরবৃত্ত | অমিত্রাক্ষর ছন্দ | b | আধুনিক বিচারে মাত্রাবৃত্ত।
+2 | ancient-medieval | কবিওয়ালা ও শায়েরের উদ্ভব ঘটে কখন? | আঠারো শতকের শেষার্ধে ও উনিশ শতকের প্রথমার্ধে | ষোড়শ শতকের শেষার্ধে ও সপ্তদশ শতকের প্রথমার্ধে | সপ্তদশ শতকের শেষার্ধে ও সপ্তদশ শতকের প্রথমার্ধে | উনিশ শতকের শেষার্ধে ও বিংশ শতকের প্রথমার্ধে | a | মধ্যযুগ ও আধুনিক যুগের সন্ধিক্ষণ।
+3 | ancient-medieval | কবি গানের প্রথম কবি কে? | গোঁজলা গুঁই | হরু ঠাকুর | ভবানী ঘোষ | নিতাই বৈরাগী | a | আঠারো শতকের; হরু ঠাকুর পরের প্রজন্মের।
+4 | modern-literature | ‘কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ?’ কার লেখা? | কৃষ্ণচন্দ্র মজুমদার | ঈশ্বরচন্দ্র গুপ্ত | কামিনী রায় | যতীন্দ্রমোহন বাগচী | a | কাব্যগ্রন্থ ‘সদ্ভাবশতক’, ১৮৬১।
+6 | usage-terminology | কোন বানানটি শুদ্ধ নয়? | দরিদ্রতা | উপযোগিতা | শ্রদ্ধাঞ্জলি | উর্দ্ধ | d | শুদ্ধ রূপ ঊর্ধ্ব।
+7 | synonyms-antonyms | ‘গৃহী’ শব্দের বিপরীতার্থক শব্দ- | সংসারী | সঞ্চয়ী | সংস্থিতি | সন্ন্যাসী | d | সংসারী হলো সমার্থক।
+8 | usage-terminology | Excise duty-র পরিভাষা কোনটি? | অতিরিক্ত কর | আবগারি শুল্ক | অর্পিত দায়িত্ব | অতিরিক্ত কর্তব্য | b | দেশে উৎপাদিত পণ্যের ওপর শুল্ক; আমদানিতে Customs duty।
+9 | usage-terminology | কোন বাক্যটি শুদ্ধ? | তোমার গোপন কথা শোনা আমার পক্ষে সম্ভব নয়। | দরিদ্রতা আমাদের প্রধান সমস্যা। | সলজ্জিত হাসি হেসে মেয়েটি উত্তর দিল। | সর্ব বিষয়ে বাহুল্যতা বর্জন করা উচিত। | b | শুদ্ধ ‘গোপনীয় কথা’, ‘সলজ্জ হাসি’, ‘বাহুল্য’।
+10 | usage-terminology | ‘তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল।’ এটি কোন বাক্য? | সরল | মিশ্র বা জটিল | যৌগিক | সংযুক্ত | b | আশ্রিত খণ্ডবাক্য ‘তুমি আসবে বলে’।
+11 | synonyms-antonyms | কোনটি ‘অগ্নি’-র সমার্থক শব্দ নয়? | পাবক | বৈশ্বানর | সর্বশুচি | প্রজ্বলিত | d | প্রজ্বলিত বিশেষণ: যা জ্বলছে।
+12 | usage-terminology | কোনটি সঠিক বানান? | নিশিথিনী | নীশিথিনী | নিশীথিনী | নিশিথিনি | c | নিশীথ + ইনী।
+14 | modern-literature | বাংলা সাহিত্যের অন্যতম বিশিষ্ট পত্রিকা ‘কল্লোল’ কত সালে প্রথম প্রকাশিত হয়? | ১৯২৩ সালে | ১৯২৪ সালে | ১৯২৫ সালে | ১৯২৭ সালে | a | সম্পাদক দীনেশরঞ্জন দাশ।
+15 | modern-literature | কোন গ্রন্থটি সুকান্ত ভট্টাচার্য কর্তৃক রচিত? | হরতাল | পালাবদল | উত্তীর্ণ পঞ্চাশে | অন্বিষ্ট স্বদেশ | a | কাব্যগ্রন্থ ছাড়পত্র, ঘুম নেই, পূর্বাভাস।
+16 | usage-terminology | ‘ঢাকের কাঠি’ বাগধারার অর্থ কী? | কপট ব্যক্তি | ঘনিষ্ঠ সম্পর্ক | হতভাগ্য | মোসাহেব | d | তোষামোদকারী, চামচা।
+17 | modern-literature | বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের ‘বিষবৃক্ষ’ উপন্যাসের চরিত্র কোনটি? | কুন্দনন্দিনী | শ্যামাসুন্দরী | বিমলা | রোহিনী | a | রোহিণী ‘কৃষ্ণকান্তের উইল’, বিমলা ‘দুর্গেশনন্দিনী’র।
+18 | usage-terminology | কোন বানানটি শুদ্ধ? | পিপিলিকা | পিপীলিকা | পীপিলিকা | পিপিলীকা | b | মাঝের ঈ-কারটিই দীর্ঘ।
+19 | modern-literature | গীতাঞ্জলির ইংরেজি অনুবাদ সম্পাদনা করেছেন- | এজরা পাউন্ড | টি. এস. এলিয়ট | ডব্লিউ. বি. ইয়েটস | কীটস | c | তিনি Song Offerings এর ভূমিকাও লেখেন।
+20 | sounds-words | ‘The Origin and Development of Bengali Language’ গ্রন্থটি রচনা করেছেন- | ড. মুহম্মদ শহীদুল্লাহ | ড. সুনীতিকুমার চট্টোপাধ্যায় | হরপ্রসাদ শাস্ত্রী | স্যার জর্জ গ্রিয়ারসন | b | সংক্ষেপে ODBL, ১৯২৬।
+21 | idioms-phrases | Pick the appropriate preposition: Noureen will discuss the issue with Nasir ____ phone. | in | over | by | on | b | Over phone / over the phone; ‘by phone’ is also heard, but the exam's answer is over.
+22 | idioms-phrases | Put the appropriate preposition: Some writers sink ____ oblivion in course of time. | on | from | under | into | d | Sink into oblivion = be forgotten.
+23 | idioms-phrases | ‘Call to mind’ means- | fantasize | attend | remember | request | c | Bring back to memory.
+24 | idioms-phrases | ‘Pass away’ means- | disappear | die | erase | fall | b | A polite way to say die.
+25 | synonyms-antonyms | Pick the word that is synonymous with ‘authoritarian’. | autocratic | senior | elderly | potential | a | Demanding complete obedience.
+26 | vocabulary | The word ‘permissive’ implies- | humble | law-abiding | liberal | submissive | c | Allowing a lot of freedom.
+27 | grammar-corrections | Pick the correct part to fill in the gap: Each of the sons followed ____ father's trade. | their | her | whose | his | d | ‘Each’ is singular.
+28 | grammar-corrections | ‘Subject-Verb Agreement’ refers to- | person only | number, person and gender | number and person | number only | c | English verbs do not change for gender.
+29 | grammar-corrections | The only error in the sentence “One of the recommendation made by the committee was accepted by the authorities” is- | recommendation | was | accepted by | committee | a | One of the + plural noun: recommendations.
+30 | parts-of-speech | ‘The French’ refers to- | the French people | the French language | the French manners | the French society | a | The + nationality adjective = the people; the language takes no article.
+31 | idioms-phrases | If a person cannot stop taking drugs, he or she is- | attached to them | committed to them | addicted to them | devoted to them | c | Addicted to + noun.
+32 | vocabulary | The word ‘officialese’ means- | plural number of official | language used in offices | plural number of office | vague expressions | b | The formal, hard language of official papers.
+33 | vocabulary | The verb ‘succumb’ means- | achieve | submit | win | conquer | b | Give way to something stronger.
+34 | idioms-phrases | Fill in the blank: We look forward ____ a response from you. | to receiving | to receive | in receiving | for receiving | a | ‘To’ is a preposition here, so -ing follows.
+35 | vocabulary | If a part of speech or writing breaks the theme, it is called- | pomposity | digression | exaggeration | anti-climax | b | To digress is to move away from the main subject.
+36 | idioms-phrases | The expression ‘take into account’ means- | count numbers | consider | think seriously | assess | b | Think about it when deciding.
+37 | idioms-phrases | Choose the best translation of ‘কর্তৃপক্ষ তাকে তিরস্কার করলো’: | The authorities criticised him. | The authorities took him to book. | The authorities gave reins to him. | The authorities took him to task. | d | Take someone to task = scold.
+38 | vocabulary | “Such claim needs to be tested empirically” suggests that- | The test should be based on assumption. | The test should be based on idea. | The test should be based on experience. | The test should be based on calculation. | c | Empirical = from observation and experience.
+39 | idioms-phrases | The idiom “put up with” means- | stay together | tolerate | keep trust | protect | b | Put up at = stay; put up with = bear.
+40 | grammar-corrections | In many ways, riding a bicycle is similar to ____. | driving a car | when one drives a car | the driving of a car | when we drive a car | a | Parallel structure: riding ... driving.
+42 | bangladesh-geography | পূর্বাশা দ্বীপের অপর নাম কী? | নিঝুম দ্বীপ | সন্দ্বীপ | দক্ষিণ তালপট্টি | কুতুবদিয়া | c | হাড়িয়াভাঙা নদীর মোহনায় ছিল, এখন ডুবে গেছে।
+43 | bangladesh-geography | মুজিবনগর কোন জেলায় অবস্থিত? | যশোর | কুষ্টিয়া | মেহেরপুর | চুয়াডাঙ্গা | c | পুরোনো নাম বৈদ্যনাথতলা।
+44 | bangladesh-geography | বাংলাদেশের সেন্টমার্টিন দ্বীপ কোন জেলায়? | ভোলা | নোয়াখালী | চট্টগ্রাম | কক্সবাজার | d | টেকনাফ উপজেলা; স্থানীয় নাম নারিকেল জিঞ্জিরা।
+45 | economy-agriculture | বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী বিষয় কী? | প্রবাসী শ্রমিক | পাট | রেডিমেড গার্মেন্টস | চামড়া | c | রপ্তানি আয়ের ৮০ শতাংশের বেশি।
+46 | history-ancient-1947 | ‘শালবন বিহার’ কোথায়? | গাজীপুর | মধুপুর | রাজবাড়ী | কুমিল্লার ময়নামতি পাহাড়ের পাশে | d | দেববংশের রাজা ভবদেব নির্মাণ করেন।
+47 | people-culture | ‘সাবাস বাংলাদেশ’ ভাস্কর্যটি কোথায় অবস্থিত? | টিএসসি মোড়ে | ঢাকা বিশ্ববিদ্যালয়ে | রেসকোর্স ময়দানে | রাজশাহী বিশ্ববিদ্যালয়ে | d | ভাস্কর নিতুন কুণ্ডু।
+48 | people-culture | এশিয়া কাপ ক্রিকেট, ২০১২ কোন স্টেডিয়ামে অনুষ্ঠিত হয়? | বঙ্গবন্ধু জাতীয় স্টেডিয়াম | শেরে বাংলা জাতীয় স্টেডিয়াম | বাংলাদেশ আর্মি স্টেডিয়াম | রাজশাহী স্টেডিয়াম | b | ফাইনালে বাংলাদেশ পাকিস্তানের কাছে ২ রানে হারে।
+49 | people-culture | বাংলাদেশের জাতীয় দিবস কবে? | ১৬ ডিসেম্বর | ৭ মার্চ | ২৬ মার্চ | ১৭ এপ্রিল | c | স্বাধীনতা ও জাতীয় দিবস।
+50 | world-history | শ্রীলঙ্কার মুদ্রার নাম কী? | ডলার | পাউন্ড | টাকা | রুপি | d | ভারত, পাকিস্তান ও নেপালেও রুপি।
+51 | organizations | সার্ক-এর সদস্য দেশ কয়টি? | ৬ | ৭ | ৮ | ৯ | c | আফগানিস্তান যোগ দেয় ২০০৭ সালে।
+52 | language-liberation | বাংলাদেশের প্রথম প্রধান সেনাপতি কে ছিলেন? | মে. জে. জিয়াউর রহমান | মে. জে. সফিউল্লা | লে. জে. এইচ. এম. এরশাদ | জে. আতাউল গনি ওসমানি | d | মুক্তিবাহিনীর প্রধান সেনাপতি।
+53 | bangladesh-geography | বাংলাদেশের রাজধানী কোথায়? | ঢাকা উত্তর | ঢাকা দক্ষিণ | ঢাকা | শেরে বাংলা নগর | c | সংবিধানের ৫ অনুচ্ছেদ।
+55 | physical-geography | পৃথিবীর গভীরতম স্থান কোন মহাসাগরে? | ভারত মহাসাগরে | আটলান্টিক মহাসাগরে | প্রশান্ত মহাসাগরে | উত্তর মহাসাগরে | c | মারিয়ানা ট্রেঞ্চ, প্রায় ১১ কিমি।
+56 | physical-geography | পৃথিবীর গভীরতম হ্রদ কোনটি? | কাস্পিয়ান | বৈকাল | মানস সরোবর | ডেড সী (Dead Sea) | b | সাইবেরিয়ায়, ১,৬৪২ মিটার; কাস্পিয়ান বৃহত্তম।
+57 | world-history | ২০১৪ সালে বিশ্বকাপ ফুটবল কোথায় অনুষ্ঠিত হবে? | লন্ডন | বার্লিন | ব্রাজিল | আর্জেন্টিনা | c | চ্যাম্পিয়ন হয় জার্মানি।
+58 | people-culture | শিল্পী জয়নুল আবেদিনের সংগ্রহশালাটি কোথায়? | ঢাকায় | ময়মনসিংহে | চট্টগ্রামে | নড়াইলে | b | ব্রহ্মপুত্রের তীরে, ১৯৭৫।
+59 | people-culture | বাংলাদেশের কোন ছবি (২০১১) ‘কলকাতা ফিল্ম ফেস্টিভাল’ পুরস্কার লাভ করে? | ওরা এগার জন | গেরিলা | আবার তোরা মানুষ হ | স্টপ জেনোসাইড | b | নাসির উদ্দীন ইউসুফের ছবি, ‘নিষিদ্ধ লোবান’ অবলম্বনে।
+61 | biology | কোনটি এন্টিবায়োটিক? | ইনসুলিন | পেপসিন | পেনিসিলিন | ইথিলিন | c | আবিষ্কার আলেকজান্ডার ফ্লেমিং, ১৯২৮।
+62 | biology | জন্ডিসে আক্রান্ত হয়- | যকৃত | কিডনি | পাকস্থলী | হৃৎপিণ্ড | a | রক্তে বিলিরুবিন বাড়ে।
+63 | physics | কোনটি বিদ্যুৎ পরিবাহী নয়? | তামা | লোহা | রূপা | রাবার | d | রাবার অন্তরক।
+64 | modern-science | কোনটি নবায়নযোগ্য শক্তির উৎস? | সূর্যরশ্মি | পীট কয়লা | পেট্রোল | প্রাকৃতিক গ্যাস | a | অন্যগুলো জীবাশ্ম জ্বালানি।
+65 | network-internet | ইন্টারনেট চালুর বছর- | ১৯৫৯ | ১৯৬৫ | ১৯৬৯ | ১৯৮১ | c | ARPANET; TCP/IP চালু ১৯৮৩।
+66 | physics | MKS পদ্ধতিতে ভরের একক- | কিলোগ্রাম | পাউন্ড | গ্রাম | আউন্স | a | Metre-Kilogram-Second।
+67 | physics | কোনটিকে চুম্বকে পরিণত করা যায়? | তামা | ইস্পাত | পিতল | স্বর্ণ | b | স্থায়ী চুম্বক হয় ইস্পাতে।
+68 | physics | অ্যালটিমিটার (Altimeter) কী? | তাপ পরিমাপক যন্ত্র | উষ্ণতা পরিমাপক যন্ত্র | গ্যাসের চাপ পরিমাপক যন্ত্র | উচ্চতা পরিমাপক যন্ত্র | d | বিমানে ব্যবহার হয়; Altitude = উচ্চতা।
+69 | chemistry | কোনটি মৌলিক পদার্থ? | লোহা | ব্রোঞ্জ | পানি | ইস্পাত | a | পানি যৌগ, ব্রোঞ্জ ও ইস্পাত সংকর।
+70 | chemistry | কোন ধাতু স্বাভাবিক তাপমাত্রায় তরল থাকে? | পারদ | লিথিয়াম | জার্মেনিয়াম | ইউরেনিয়াম | a | তরল অধাতু ব্রোমিন।
+71 | chemistry | স্টেইনলেস স্টিলের অন্যতম উপাদান- | তামা | দস্তা | ক্রোমিয়াম | এলুমিনিয়াম | c | লোহার সাথে ক্রোমিয়াম ও নিকেল।
+72 | chemistry | সর্বাপেক্ষা হালকা গ্যাস- | অক্সিজেন | হাইড্রোজেন | র‍্যাডন | নাইট্রোজেন | b | র‍্যাডন সবচেয়ে ভারী প্রাকৃতিক গ্যাস।
+73 | chemistry | ভারী পানির রাসায়নিক সংকেত- | 2H₂O₂ | H₂O | D₂O | HD₂O₂ | c | D = ডিউটেরিয়াম; পারমাণবিক চুল্লিতে ব্যবহার।
+74 | chemistry | লোহাকে গ্যালভানাইজিং করতে ব্যবহৃত হয়- | তামা | দস্তা | রূপা | এলুমিনিয়াম | b | দস্তার প্রলেপ মরিচা ঠেকায়।
+75 | chemistry | সংকর ধাতু পিতলের উপাদান- | তামা ও টিন | তামা ও দস্তা | তামা ও সীসা | তামা ও নিকেল | b | তামা ও টিনে হয় ব্রোঞ্জ।
+76 | chemistry | কোনটি সিমেন্ট তৈরির অন্যতম কাঁচামাল? | জিপসাম | সালফার | সোডিয়াম | খনিজ লবণ | a | জমাট বাঁধার গতি কমায়।
+77 | modern-science | বিগব্যাঙ তত্ত্বের প্রবক্তা- | আইনস্টাইন | জি. ল্যামেটার | স্টিফেন হকিং | গ্যালিলিও | b | বেলজিয়ান বিজ্ঞানী, ১৯২৭; আধুনিক ব্যাখ্যা হকিংয়ের।
+78 | modern-science | মহাজাগতিক রশ্মির আবিষ্কারক- | হেস | আইনস্টাইন | টলেমি | হাবল | a | ভিক্টর হেস, ১৯১২; নোবেল ১৯৩৬।
+79 | modern-science | ইউরি গ্যাগারিন মহাশূন্যে যান- | ১৯৫৬ সালে | ১৯৬১ সালে | ১৯৬৪ সালে | ১৯৬৯ সালে | b | ১২ এপ্রিল, ভস্টক-১।
+80 | physical-geography | গ্রীনিচ মানমন্দির অবস্থিত- | যুক্তরাজ্যে | যুক্তরাষ্ট্রে | ফ্রান্সে | জার্মানিতে | a | মূল মধ্যরেখা এখান দিয়ে গেছে।
+81 | arithmetic | তিন সদস্যের একটি বিতর্ক দলের সদস্যদের গড় বয়স ২৪ বছর। যদি কোনো সদস্যের বয়সই ২১ বছরের নিচে না হয় তবে তাদের কোনো একজনের সর্বোচ্চ বয়স কত হতে পারে? | ২৫ বছর | ৩০ বছর | ২৮ বছর | ৩২ বছর | b | ৭২ − ২১ − ২১।
+82 | algebra | (∛3 × ∛4)⁶ = কত? | 12 | 48 | 36 | 144 | d | (∛12)⁶ = 12²।
+83 | geometry | একটি সমকোণী ত্রিভুজের লম্ব ভূমি অপেক্ষা ২ সে.মি. ছোট; কিন্তু অতিভুজ ভূমি অপেক্ষা ২ সে.মি. বড়। অতিভুজের দৈর্ঘ্য কত? | ১০ সে.মি. | ৮ সে.মি. | ৪ সে.মি. | ৬ সে.মি. | a | বাহু ৬, ৮, ১০।
+84 | arithmetic | m সংখ্যক সংখ্যার গড় x এবং n সংখ্যক সংখ্যার গড় y হলে সব সংখ্যার গড় কত? | (x + y)/mn | (x + y)/(m + n) | (mx + ny)/(m + n) | (mx + ny)/mn | c | মোট যোগফল ÷ মোট সংখ্যা।
+85 | algebra | যদি (a/b)ˣ⁻³ = (b/a)ˣ⁻⁵ হয় তবে x এর মান কত? | 8 | 3 | 5 | 4 | d | x − 3 = 5 − x।
+86 | algebra | ∛(∛a³) = কত? | a | 1 | a^(1/3) | a³ | c | ভেতরের ∛a³ = a।
+87 | geometry | একটি সাবানের আকার ৫ সে.মি. × ৪ সে.মি. × ১.৫ সে.মি. হলে ৫৫ সে.মি. দৈর্ঘ্য, ৪৮ সে.মি. প্রস্থ এবং ৩০ সে.মি. উচ্চতাবিশিষ্ট একটি বাক্সের মধ্যে কতটি সাবান রাখা যাবে? | ২৬৪০টি | ১৩২০টি | ৩৬০০টি | ৫২৪০টি | a | ৭৯২০০ ÷ ৩০; ১১ × ১২ × ২০।
+88 | sets-probability | যদি সেট A = {5, 15, 20, 30} এবং B = {3, 5, 15, 18, 20} হয় তবে নিচের কোনটি A ∩ B নির্দেশ করবে? | {3, 18, 30} | {3, 5, 15, 18, 20, 30} | {5, 15, 20} | কোনোটিই নয় | c | দুই সেটেই আছে এমন উপাদান।
+89 | series-progressions | ১, ১, ২, ৩, ৫, ৮, ১৩, ২১, ... ধারার ১০ম পদটি কত? | ৩৪ | ৫৫ | ৪৮ | ৬৪ | b | ফিবোনাচ্চি: ৯ম ৩৪, ১০ম ২১ + ৩৪।
+90 | algebra | 4ˣ + 4ˣ + 4ˣ + 4ˣ এর মান নিচের কোনটি? | 16ˣ | 4⁴ˣ | 2²ˣ⁺² | 2⁸ˣ | c | 4 × 4ˣ = 4ˣ⁺¹।
+91 | arithmetic | রকীব সাহেব ৩,৭৩,৮৯৯ টাকা ব্যাংকে রাখলেন। ৭½ বছর পর তিনি আসল টাকার ১¼ অংশ সুদ পেলেন। ব্যাংকের সুদের হার কত? | ১২½% | ১৬⅔% | ৮⅓% | ১১⅑% | b | ১২৫ ÷ ৭.৫।
+92 | algebra | নিচের কোনটি (√5 − √3) এর সমান? | √2 | 1/{2(√5 − √3)} | 1/√5 + 1/√3 | 2/(√3 + √5) | d | (5 − 3)/(√5 + √3)।
+93 | arithmetic | ৫ জন তাঁত-শ্রমিক ৫ দিনে ৫টি কাপড় বুনতে পারে। একই ধরনের ৭টি কাপড় বুনতে ৭ জন শ্রমিকের কত দিন লাগবে? | ৫ দিন | ২৫/৪৯ দিন | ৪৯/২৫ দিন | ৭ দিন | a | একজনের একটি কাপড়ে ৫ দিন।
+94 | algebra | 36 × 2³ˣ⁻⁸ = 3² হলে x এর মান কত? | 7/3 | 3 | 8/3 | 2 | d | 2³ˣ⁻⁸ = 1/4 = 2⁻²।
+95 | geometry | একটি ত্রিভুজের দুটি কোণের পরিমাণ ৩৫° ও ৫৫°। ত্রিভুজটি কোন ধরনের? | সমকোণী | সমবাহু | সমদ্বিবাহু | স্থূলকোণী | a | তৃতীয় কোণ ৯০°।
+96 | algebra | (x − y, 3) = (0, x + 2y) হলে (x, y) = কত? | (1, 1) | (1, 3) | (−1, −1) | (−3, 1) | a | x = y, 3y = 3।
+97 | algebra | x/y এর সাথে কত যোগ করলে যোগফল y/x হবে? | (x² − y²)/xy | (2x² − y²)/xy | (y² − x²)/xy | (x² − 2y²)/xy | c | y/x − x/y।
+98 | algebra | একটি আয়তাকার ঘরের প্রস্থ তার দৈর্ঘ্যের ২/৩ অংশ। ঘরটির পরিসীমা ৪০ মিটার হলে তার ক্ষেত্রফল কত? | ৬০ বর্গমিটার | ৯৬ বর্গমিটার | ৭২ বর্গমিটার | ৬৪ বর্গমিটার | b | ১২ × ৮।
+99 | geometry | ৩ সে.মি., ৪ সে.মি. ও ৫ সে.মি. বাহুবিশিষ্ট তিনটি ঘনক গলিয়ে নতুন একটি ঘনক তৈরি করা হল। নতুন ঘনকের বাহুর দৈর্ঘ্য কত হবে? | ৭.৫ সে.মি. | ৬.৫ সে.মি. | ৬ সে.মি. | ৭ সে.মি. | c | ২৭ + ৬৪ + ১২৫ = ২১৬ = ৬³।
+100 | geometry | একটি রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য ৮ সে.মি. ও ৯ সে.মি.। এই রম্বসের ক্ষেত্রফলের সমান ক্ষেত্রফলবিশিষ্ট বর্গক্ষেত্রের পরিসীমা কত? | ২৪ সে.মি. | ১৮ সে.মি. | ৩৬ সে.মি. | ১২ সে.মি. | a | ক্ষেত্রফল ৩৬, বাহু ৬।

@@ -1,0 +1,89 @@
+# 28th BCS, set 1 (100 questions), from the question bank. Left out: outdated figures and disputed answers.
+1 | ancient-medieval | চর্যাপদ আবিষ্কৃত হয় কোথা থেকে? | বাঁকুড়ার এক গৃহস্থের গোয়াল ঘর থেকে | আরাকান রাজগ্রন্থাগার থেকে | নেপালের রাজগ্রন্থশালা থেকে | সুদূর চীন দেশ থেকে | c | বাঁকুড়ার গোয়ালঘরে মেলে ‘শ্রীকৃষ্ণকীর্তন’।
+2 | ancient-medieval | মঙ্গলযুগের সর্বশেষ কবির নাম কী? | বিজয়গুপ্ত | ভারতচন্দ্র রায়গুণাকর | মুকুন্দরাম চক্রবর্তী | কানাহরি দত্ত | b | ‘অন্নদামঙ্গল’; উপাধি দেন রাজা কৃষ্ণচন্দ্র।
+3 | ancient-medieval | বিদ্যাপতি কোথাকার কবি ছিলেন? | নবদ্বীপের | মিথিলার | বৃন্দাবনের | বর্ধমানের | b | পদ লেখেন ব্রজবুলিতে; উপাধি মৈথিল কোকিল।
+4 | ancient-medieval | শ্রীকৃষ্ণকীর্তন কাব্যের বড়াই কী ধরনের চরিত্র? | শ্রী রাধার ননদিনী | শ্রী রাধার শাশুড়ি | রাধাকৃষ্ণের প্রেমের দূতী | জনৈক গোপবালা | c | প্রধান তিন চরিত্র: রাধা, কৃষ্ণ, বড়াই।
+5 | ancient-medieval | লোকসাহিত্য কাকে বলে? | গ্রামীণ নরনারীর প্রণয় সংবলিত উপাখ্যানকে | লোক সাধারণের কল্যাণে দেবতার স্তুতিমূলক রচনাকে | লোকের মুখে মুখে প্রচলিত কাহিনী, গান, ছড়া ইত্যাদিকে | গ্রামীণ অশিক্ষিত ও অখ্যাত লোকের সৃষ্ট রচনাকে | c | প্রাচীনতম শাখা ছড়া ও ধাঁধা।
+6 | modern-literature | বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়? | নবম শতকে | ত্রয়োদশ শতকে | ষোড়শ শতকে | উনিশ শতকে | d | ফোর্ট উইলিয়াম কলেজের হাত ধরে, ১৮০১ থেকে।
+7 | modern-literature | বাংলা ভাষায় প্রথম সাময়িকপত্র কোনটি? | দিকদর্শন | সংবাদ প্রভাকর | তত্ত্ববোধিনী | বঙ্গদর্শন | a | মাসিক, এপ্রিল ১৮১৮; সম্পাদক মার্শম্যান।
+8 | modern-literature | ইয়ং বেঙ্গল কী? | বাংলাভাষা শিক্ষার্থী ইংরেজ | ইংরেজি ভাবধারাপুষ্ট বাঙালি যুবক | একটি সাহিত্যিক গোষ্ঠীর নাম | একটি সাময়িক পত্রের নাম | b | হিন্দু কলেজের শিক্ষক ডিরোজিওর অনুসারী।
+9 | modern-literature | দীনবন্ধু মিত্রের প্রহসন কোনটি? | বুড়ো শালিকের ঘাড়ে রোঁ | বিয়ে পাগলা বুড়ো | কিঞ্চিত জলযোগ | কল্কি অবতার | b | প্রথমটি মধুসূদনের, তৃতীয়টি জ্যোতিরিন্দ্রনাথের, শেষটি দ্বিজেন্দ্রলালের।
+10 | modern-literature | মীর মশাররফ হোসেনের নাটক কোনটি? | নটির পূজা | বেহুলা গীতাভিনয় | নবীন তপস্বিনী | কৃষ্ণকুমারী | b | তাঁর অন্য নাটক বসন্তকুমারী, জমীদার দর্পণ।
+11 | modern-literature | কলকাতায় প্রথম রঙ্গমঞ্চ তৈরি হয় কত সালে? | ১৮১৭ সালে | ১৮৩২ সালে | ১৮৫২ সালে | ১৭৫৩ সালে | d | ইংরেজদের ‘প্লে হাউস’; বাংলা নাটকের প্রথম মঞ্চ লেবেদেফের, ১৭৯৫।
+12 | modern-literature | রবীন্দ্রনাথ ঠাকুরের অতিপ্রাকৃত গল্প কোনটি? | একরাত্রি | নষ্টনীড় | ক্ষুধিত পাষাণ | মধ্যবর্তিনী | c | আরও আছে নিশীথে, মণিহারা, কঙ্কাল।
+13 | modern-literature | বাংলা সাহিত্যের প্রথম মুসলিম ঔপন্যাসিকের নাম কী? | মোতাহের হোসেন | ইসমাইল হোসেন সিরাজী | মীর মশাররফ হোসেন | ফররুখ আহমদ | c | ‘রত্নবতী’, ১৮৬৯।
+14 | modern-literature | নজরুল ইসলামের সম্পাদিত পত্রিকা কোনটি? | মাহে নও | সওগাত | ধূমকেতু | কালিকলম | c | ১৯২২; লাঙল ও নবযুগও তিনি সম্পাদনা করেন।
+15 | modern-literature | জীবনানন্দ দাশের প্রবন্ধগ্রন্থ কোনটি? | ধূসর পাণ্ডুলিপি | কবিতার কথা | ঝরা পালকের কবি | দুর্দিনের যাত্রী | b | বিখ্যাত উক্তি: সকলেই কবি নয়, কেউ কেউ কবি।
+16 | modern-literature | ‘সাত সাগরের মাঝি’ কাব্যগ্রন্থের রচয়িতা কে? | কাজী নজরুল ইসলাম | ফররুখ আহমদ | আব্দুল কাদির | বন্দে আলী মিয়া | b | বিখ্যাত কবিতা ‘পাঞ্জেরি’।
+17 | modern-literature | বাংলাদেশের ভাষা আন্দোলনভিত্তিক উপন্যাস কোনটি? | অগ্নিসাক্ষী | চিলেকোঠার সেপাই | আরেক ফাল্গুন | অনেক সূর্যের আশা | c | ‘চিলেকোঠার সেপাই’ ১৯৬৯ এর গণঅভ্যুত্থানের।
+18 | modern-literature | মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি? | শঙ্খনীল কারাগার | কাঁটাতারে প্রজাপতি | জাহান্নাম হইতে বিদায় | আর্তনাদ | c | শওকত ওসমান; ‘আর্তনাদ’ ভাষা আন্দোলন নিয়ে।
+19 | modern-literature | শওকত ওসমান কোন উপন্যাসের জন্য আদমজী পুরস্কার লাভ করেন? | বনী আদম | জননী | চৌরসন্ধি | ক্রীতদাসের হাসি | d | ১৯৬২; আইয়ুব শাসনের রূপক।
+20 | synonyms-antonyms | ‘উপরোধ’ শব্দের অর্থ কী? | প্রতিরোধ | উপস্থাপন | অনুরোধ | উপযোগী | c | ‘উপরোধে ঢেঁকি গেলা’।
+21 | grammar-corrections | Dhaka is becoming one of the ____ cities in Asia. | more busy | busy | busiest | most busiest | c | One of the + superlative + plural noun.
+22 | grammar-corrections | He had written the book before he ____. | retired | had retired | has retired | will be retired | a | The earlier act takes the past perfect, the later one the past simple.
+23 | idioms-phrases | Rizvi requested Rini ____ telephone to attend the meeting. | over | through | with | by | a | Over (the) telephone.
+24 | vocabulary | The word ‘precedence’ means- | example | priority | elderly | case | b | A precedent is an example from the past.
+25 | grammar-corrections | The prices of rice are ____. | raising | risen | rising | raised | c | Rise has no object; raise needs one.
+26 | idioms-phrases | ‘To get along with’ means- | to adjust | to accompany | to interest | to walk | a | To have a friendly relation with somebody.
+27 | ages-quotations | ‘If winter comes, can spring be far behind?’ This line was written by- | Keats | Frost | Eliot | Shelley | d | The last line of ‘Ode to the West Wind’.
+28 | parts-of-speech | The verb of the word ‘short’ is- | enshort | shorten | shorted | shorting | b | Like wide-widen, deep-deepen.
+29 | verbal-reasoning | ‘Light’ is to ‘dark’ as ‘cold’ is to- | hot | heat | cool | winter | a | Opposites, both adjectives; heat is a noun.
+30 | idioms-phrases | Many prefer donating money ____ distributing clothes. | than | but | to | without | c | Prefer A to B.
+31 | grammar-corrections | Julia has been ill ____ three months. | since | about | in | for | d | For + length of time.
+33 | vocabulary | The word ‘disinterested’ means- | lack of interest | indifferent | callous | neutral | d | Uninterested = bored; disinterested = impartial.
+34 | writers-works | Who wrote the first English dictionary? | Boswell | Ben Jonson | Samuel Johnson | Milton | c | A Dictionary of the English Language, 1755; Boswell wrote his biography.
+35 | grammar-corrections | New programs will be ____ next week in Bangladesh Television. | telecast | published | telecasted | broadcasted | a | Telecast and broadcast do not change in the past participle.
+36 | vocabulary | The word ‘electorate’ means- | election office | a body of voters | many elections | candidates | b | All the people who can vote.
+37 | writers-works | ‘Animal Farm’ was written by- | George Orwell | Stevenson | Swift | Mark Twain | a | 1945, a satire on the Soviet Union; his real name was Eric Blair.
+38 | idioms-phrases | There is no alternative ____ training. | to | for | than | of | a | Alternative to; substitute for.
+39 | grammar-corrections | Which sentence is correct? | This is an unique case | This is a unique case | This is a very unique case | This is the most unique case | b | Unique starts with a /y/ sound and has no degrees.
+40 | vocabulary | I cannot ____ to pay such high prices. | able | but | try | afford | d | Afford = have enough money for.
+41 | history-ancient-1947 | কোন গোষ্ঠী থেকে বাঙালি জাতির প্রধান অংশ গড়ে উঠেছে? | নেগ্রিটো | ভোটচীন | দ্রাবিড় | অস্ট্রিক | d | প্রাচীনতম জনগোষ্ঠী নেগ্রিটো।
+42 | history-ancient-1947 | ঢাকায় সর্বপ্রথম কবে বাংলার রাজধানী স্থাপিত হয়? | ১২০৬ খ্রিষ্টাব্দে | ১৩১০ খ্রিষ্টাব্দে | ১৬১০ খ্রিষ্টাব্দে | ১৫২৬ খ্রিষ্টাব্দে | c | সুবাদার ইসলাম খান; নাম দেন জাহাঙ্গীরনগর।
+43 | language-liberation | ঐতিহাসিক ২১-দফা দাবীর প্রথম দাবিটি কী ছিল? | বাংলাকে অন্যতম রাষ্ট্রভাষা | প্রাদেশিক স্বায়ত্তশাসন | পূর্ববাংলার অর্থনৈতিক বৈষম্য দূরীকরণ | বিনা ক্ষতিপূরণে জমিদারী উচ্ছেদ | a | যুক্তফ্রন্টের ইশতেহার, ১৯৫৪।
+44 | people-culture | অপরাজেয় বাংলা কবে উদ্বোধন করা হয়? | ১৬ ডিসেম্বর ১৯৭৯ | ২৬ ডিসেম্বর ১৯৭৯ | ১ জানুয়ারি ১৯৮০ | ২১ ফেব্রুয়ারি ১৯৮০ | a | কলা ভবনের সামনে; ভাস্কর সৈয়দ আবদুল্লাহ খালিদ।
+45 | people-culture | জাতীয় স্মৃতিসৌধের উচ্চতা কত? | ৪৬.৫ মি | ৪৬ মি | ৪৫.৫ মি | ৪৫ মি | a | ১৫০ ফুট; স্থপতি সৈয়দ মাইনুল হোসেন।
+46 | people-culture | হাজংদের অধিবাস কোথায়? | ময়মনসিংহ ও নেত্রকোনা | কক্সবাজার ও রামু | রংপুর ও দিনাজপুর | সিলেট ও মণিপুর | a | রামুতে রাখাইন, দিনাজপুরে সাঁওতাল।
+49 | government-politics | বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন কবে হয়? | ৭ মার্চ ১৯৭৩ | ৫ মার্চ ১৯৭৩ | ৬ এপ্রিল ১৯৭৩ | ১১ এপ্রিল ১৯৭৩ | a | আওয়ামী লীগ পায় ২৯৩টি আসন।
+50 | bangladesh-geography | বাংলাদেশের সবচেয়ে ছোট ইউনিয়ন কোনটি? | সেন্টমার্টিন | লালপুর | হিলি | লালমোহন | a | দেশের একমাত্র প্রবাল দ্বীপও এটি।
+51 | world-history | যুক্তরাষ্ট্রের সিনেটের মোট আসন সংখ্যা কতটি? | ৯৯ | ১০০ | ১০১ | ১০২ | b | ৫০ রাজ্য থেকে ২ জন করে, মেয়াদ ৬ বছর।
+54 | world-history | দক্ষিণ আফ্রিকা কত বছর শ্বেতাঙ্গ শাসনে ছিল? | ৩০০ বছর | ৩৩৫ বছর | ৩৪২ বছর | ৫০০ বছর | c | ১৬৫২ থেকে ১৯৯৪।
+55 | world-history | বসনিয়ায় যুদ্ধবিরতি স্বাক্ষরের (১৯৯৪) মধ্যস্থতাকারী কে? | বিল ক্লিনটন | জিমি কার্টার | নিক্সন | রিগান | b | স্থায়ী শান্তি আসে ডেটন চুক্তিতে, ১৯৯৫।
+57 | physical-geography | হোয়াংহো নদীর উৎপত্তি স্থল কোথায়? | হিমালয় | কুয়েনলুন পর্বত | ব্ল্যাক ফরেস্ট | আল্পস | b | চীনের পীত নদী; ব্ল্যাক ফরেস্ট থেকে দানিয়ুব।
+58 | security-geopolitics | মেক্সিকো ও যুক্তরাষ্ট্র বিভক্তকারী সীমারেখা কোনটি? | সনোরা লাইন | ম্যাকনামারা লাইন | ডুরান্ড লাইন | হিন্ডারবার্গ লাইন | a | ডুরান্ড লাইন পাকিস্তান ও আফগানিস্তানের।
+59 | world-history | ইউরোপের ককপিট বলা হয় কোন দেশকে? | বেলজিয়াম | ফ্রান্স | জার্মানী | ফিনল্যান্ড | a | বহু যুদ্ধ হয়েছে এখানে, যেমন ওয়াটারলু।
+61 | physics | রেফ্রিজারেটরে কমপ্রেসরের কাজ কী? | ফ্রেয়নকে ঘনীভূত করা | ফ্রেয়নকে বাষ্পে পরিণত করা | ফ্রেয়নকে সংকুচিত করে এর তাপ ও তাপমাত্রা বাড়ানো | ফ্রেয়নকে ঠাণ্ডা করা | c | ঘনীভূত করে কন্ডেন্সার, বাষ্প হয় ইভাপোরেটরে।
+63 | physics | কোন শব্দ শোনার পরে কত সেকেন্ড পর্যন্ত এর রেশ আমাদের মস্তিষ্কে থাকে? | ১ সেকেন্ড | ০.১ সেকেন্ড | ০.০১ সেকেন্ড | ০.০০১ সেকেন্ড | b | তাই প্রতিধ্বনি শুনতে অন্তত ১৬.৬ মিটার দূরত্ব লাগে।
+64 | physics | টেপ রেকর্ডার এবং কম্পিউটারের স্মৃতির ফিতায় কী ধরনের চুম্বক ব্যবহৃত হয়? | স্থায়ী চুম্বক | অস্থায়ী চুম্বক | সংকর চুম্বক | প্রাকৃতিক চুম্বক | a | তথ্য ধরে রাখতে চুম্বকত্ব স্থায়ী হতে হয়।
+65 | physics | টেলিভিশনে রঙিন ছবি উৎপাদনের জন্যে কয়টি মৌলিক রং-এর ছবি ব্যবহার করা হয়? | ১টি | ২টি | ৩টি | ৪টি | c | লাল, সবুজ, নীল (RGB)।
+66 | hardware | পৃথিবীতে কখন ল্যাপটপ কম্পিউটার প্রবর্তিত হয় এবং কোন কোম্পানি এটা তৈরি করে? | কমপ্যাক, ১৯৮৫ | এপসন, ১৯৮১ | আইবিএম, ১৯৮৩ | অ্যাপল, ১৯৭৭ | b | মডেল Epson HX-20।
+67 | physics | যে যন্ত্রের সাহায্যে পরিবর্তী উচ্চ বিভবকে নিম্ন বিভবে এবং নিম্ন বিভবকে উচ্চ বিভবে রূপান্তরিত করা হয় তার নাম কী? | ট্রান্সফর্মার | মোটর | জেনারেটর | ডায়নামো | a | স্টেপ-আপ ও স্টেপ-ডাউন।
+68 | physics | বিদ্যুৎ বিলের হিসাব কীভাবে করা হয়? | ওয়াট আওয়ারে | ওয়াটে | ভোল্টে | কিলোওয়াট ঘণ্টায় | d | ১ kWh = ১ ইউনিট।
+69 | chemistry | কোনটি পানিতে দ্রবীভূত হয় না? | গ্লিসারিন | ফিটকিরি | সোডিয়াম ক্লোরাইড | ক্যালসিয়াম কার্বনেট | d | চুনাপাথর; তবে এসিডে গলে।
+70 | physics | পারমাণবিক চুল্লিতে তাপ পরিবাহক হিসেবে কোন ধাতু ব্যবহৃত হয়? | সোডিয়াম | পটাসিয়াম | ম্যাগনেসিয়াম | কোনোটিই নয় | a | মডারেটর হিসেবে লাগে গ্রাফাইট বা ভারী পানি।
+71 | biology | চা পাতায় কোন ভিটামিন থাকে? | ভিটামিন-ই | ভিটামিন-কে | ভিটামিন-বি কমপ্লেক্স | ভিটামিন-এ | c | উত্তেজক উপাদান ক্যাফেইন।
+72 | biology | উদ্ভিদের পাতা হলদে হয়ে যায় কিসের অভাবে? | নাইট্রোজেনের | ফসফরাসের | ইউরিয়ার | পটাসিয়ামের | a | নাইট্রোজেন ক্লোরোফিলের উপাদান; রোগের নাম ক্লোরোসিস।
+73 | biology | মানুষের স্পাইনাল কর্ডের দৈর্ঘ্য কত? | ১৫ ইঞ্চি (প্রায়) | ১৭ ইঞ্চি (প্রায়) | ১৮ ইঞ্চি (প্রায়) | ২০ ইঞ্চি (প্রায়) | c | প্রায় ৪৫ সেমি; স্নায়ু ৩১ জোড়া।
+74 | biology | ক্যান্সার রোগের কারণ কী? | কোষের অস্বাভাবিক মৃত্যু | কোষের অস্বাভাবিক বৃদ্ধি | কোষের অস্বাভাবিক জমাট বাঁধা | উপরের সবগুলো | b | অনিয়ন্ত্রিত মাইটোসিস।
+76 | biology | সুষম খাদ্যের উপাদান কয়টি? | ৪টি | ৫টি | ৬টি | ৮টি | c | এর মধ্যে শক্তি দেয় শর্করা, আমিষ ও স্নেহ।
+77 | physics | জীবজগতের জন্যে সবচেয়ে ক্ষতিকারক রশ্মি কোনটি? | আলট্রা-ভায়োলেট রশ্মি | বিটা রশ্মি | আলফা রশ্মি | গামা রশ্মি | d | চার্জ নেই, ভেদন ক্ষমতা সর্বাধিক।
+78 | environment-disaster | জনসংখ্যা বৃদ্ধির ফলে ব্যাপকভাবে ক্ষতিগ্রস্ত হচ্ছে কী? | প্রাকৃতিক পরিবেশ | সামাজিক পরিবেশ | বায়বীয় পরিবেশ | সাংস্কৃতিক পরিবেশ | a | বন উজাড়, জমি ও পানির ওপর চাপ।
+79 | physical-geography | কোথায় দিন রাত্রি সর্বত্র সমান? | মেরু অঞ্চলে | নিরক্ষরেখায় | উত্তর গোলার্ধে | দক্ষিণ গোলার্ধে | b | সারা পৃথিবীতে সমান হয় ২১ মার্চ ও ২৩ সেপ্টেম্বর।
+80 | modern-science | ছায়াপথ তার নিজ অক্ষকে কেন্দ্র করে ঘুরে আসতে যে সময় লাগে তাকে কী বলে? | সৌর বছর | কসমিক ইয়ার | আলোক বর্ষ | পলিসার | b | প্রায় ২০ থেকে ২৫ কোটি বছর; আলোকবর্ষ দূরত্বের একক।
+81 | physics | A rocket flying to the moon does not need wings because- | it has no engine | space has too much dust | it has no fuel | space is airless | d | Wings need air to give lift.
+82 | physics | Rubber is notable for its- | lightness | heaviness | elasticity | viscosity | c | In physics, steel is even more elastic than rubber.
+83 | world-history | Julius Caesar was the ruler of Rome about- | 1000 years ago | 1500 years ago | 2000 years ago | 3000 years ago | c | He was killed in 44 BC.
+84 | physical-geography | The South Pole is located in the- | Arctic | Antarctic | Antipodes | Occident | b | The Arctic is around the North Pole.
+85 | verbal-reasoning | Tiger : Zoology :: Mars : ____ | Astrology | Cryptology | Astronomy | Telescopy | c | Subject and its science.
+87 | verbal-reasoning | Frightened : Scream :: Angry : ____ | Cry | Shiver | Shout | Sneer | c | A feeling and the sound it causes.
+88 | idioms-phrases | He ____ consciousness as a result of his head hitting the car's dashboard. | failed | broke | lost | passed | c | Lose consciousness; pass out.
+89 | grammar-corrections | Only after I ____ home, did I remember my doctor's appointment. | going | go | went | gone | c | Past time: did remember, went.
+90 | idioms-phrases | When they had their first child, they put ____ a large sum for his education. | aside | beside | outside | under | a | Put aside = save.
+92 | problem-solving | A farmer had 17 hens. All but 9 died. How many live hens were left? | 0 | 9 | 8 | 16 | b | ‘All but 9’ means 9 did not die.
+93 | arithmetic | If two typists can type two pages in two minutes, how many typists will it take to type 18 pages in six minutes? | 3 | 6 | 9 | 18 | b | One typist types 3 pages in 6 minutes.
+94 | problem-solving | “The fifth consonant from the beginning of this sentence is the letter-” | i | e | a | t | d | T, h, f, f, t.
+95 | problem-solving | If the second day of the month is a Monday, the eighteenth day of the month is a- | Sunday | Tuesday | Wednesday | Monday | c | The 16th is a Monday.
+96 | problem-solving | Two men, starting at the same point, walk in opposite directions for 4 meters, turn left and walk another 3 meters. What is the distance between them? | 7 meters | 14 meters | 10 meters | 6 meters | c | √(8² + 6²).
+98 | algebra | Rahim is 12 years old. He is three times as old as Karim. What will be the age of Rahim when he is two times as old as Karim? | 15 years | 16 years | 17 years | 18 years | b | The gap stays 8 years: 16 and 8.
+99 | problem-solving | Divide 30 by half and add 10. What do you get? | 25 | 45 | 55 | 70 | d | 30 ÷ ½ = 60.
+100 | arithmetic | If a man swims 4 miles upstream at 1 mph and back downstream to the same point at 4 mph, what is his average speed? | 0.8 mph | 1.6 mph | 2.4 mph | 3.2 mph | b | 8 miles in 4 + 1 hours.

@@ -1,0 +1,7 @@
+node_modules/
+.data/
+client/dist/
+# Secrets: never put these on GitHub
+.env
+*.env
+!.env.example

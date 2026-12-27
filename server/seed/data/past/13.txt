@@ -1,0 +1,23 @@
+# 13th BCS. Numbers 1 to 6: English literature, from the 10th to 45th English literature file. Numbers from 21: the Bangla section printed in Agrodut Bangla. The numbers are a running count, not those of the exam paper. Left out: unreadable or disputed questions.
+1 | writers-works | The Rainbow is- | a poem by Wordsworth | a short story by Somerset Maugham | a novel by D. H. Lawrence | a verse by Coleridge | c | Published in 1915. Wordsworth’s poem about a rainbow is ‘My Heart Leaps Up’.
+2 | writers-works | ‘Tom Jones’ by Henry Fielding was first published in- | the 1st half of 19th century | the 2nd half of 19th century | the 1st half of 18th century | the 2nd half of 18th century | c | It appeared in 1749.
+3 | writers-works | The literary work ‘Kubla Khan’ is- | A history by Vincent Smith | A verse by Coleridge | A drama by Oscar Wilde | A short story by Somerset Maugham | b | An unfinished poem about the palace at Xanadu, published in 1816.
+4 | writers-works | T. S. Eliot was born in- | Ireland | England | Wales | USA | d | Born in St. Louis, Missouri, in 1888; he became a British citizen in 1927.
+5 | writers-works | What was the real name of the great American short story writer, O’ Henry? | Samuel L. Clemens | William Sydney Porter | Fitz-James O’Brien | William Huntington Wright | b | Samuel L. Clemens was the real name of Mark Twain.
+21 | modern-literature | “শৈবাল দীঘিরে বলে উচ্চ করি শির, লিখে রেখো এক ফোঁটা দিলেম শিশির।” এ অংশটুকুর প্রতিপাদ্য- | প্রতিদান | প্রত্যুপকার | অকৃতজ্ঞতা | অসহিষ্ণুতা | c | রবীন্দ্রনাথ ঠাকুর, ‘কণিকা’, ১৮৯৯।
+22 | modern-literature | ‘মোসলেম ভারত’ নামক সাহিত্য পত্রিকার সম্পাদক ছিলেন- | মীর মশাররফ হোসেন | মুন্সী মোহাম্মদ রেয়াজুদ্দীন আহমদ | মোজাম্মেল হক | রেয়াজুদ্দীন আহমদ মাশহাদী | c | ১৯২০।
+23 | sounds-words | কোন দুটি অঘোষ ধ্বনি? | চ, ছ | ড, ঢ | ব, ভ | দ, ধ | a | বর্গের প্রথম ও দ্বিতীয় বর্ণ অঘোষ।
+24 | usage-terminology | ‘গোঁফ-খেজুরে’ এই বাগধারাটির অর্থ কী? | আরামপ্রিয় | উদাসীন | নিতান্ত অলস | পরমুখাপেক্ষী | c | গোঁফে পড়া খেজুরটিও মুখে তোলে না।
+25 | modern-literature | বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের ‘কৃষ্ণকান্তের উইল’ উপন্যাসের প্রধান দুটি চরিত্রের নাম- | নগেন্দ্রনাথ ও কুন্দনন্দিনী | মধুসূদন ও কুমুদিনী | গোবিন্দলাল ও রোহিণী | সুরেশ ও অচলা | c | ভ্রমর গোবিন্দলালের স্ত্রী।
+26 | usage-terminology | ‘যা পূর্বে ছিল এখন নেই’ এক কথায় কী হবে? | অপূর্ব | অদৃষ্টপূর্ব | অভূতপূর্ব | ভূতপূর্ব | d | অভূতপূর্ব = যা আগে হয়নি।
+27 | sounds-words | কোন বাক্যে সমুচ্চয়ী অব্যয় ব্যবহৃত হয়েছে? | ধন অপেক্ষা মান বড় | তোমাকে দিয়ে কিছু হবে না | লেখাপড়া কর, নতুবা ফেল করবে | ঢং ঢং ঘণ্টা বাজে | c | ‘নতুবা’ দুটি বাক্যকে যুক্ত করেছে।
+28 | modern-literature | কোন সালে রবীন্দ্রনাথ ঠাকুরের জন্মশতবার্ষিকী পালিত হয়? | ১৯৫১ | ১৯৬১ | ১৯৭১ | ১৯৮১ | b | জন্ম ১৮৬১; এ বছরই ছায়ানট।
+29 | modern-literature | ‘অনল প্রবাহ’ রচনা করেন কে? | মোজাম্মেল হক | সৈয়দ ইসমাইল হোসেন সিরাজী | এয়াকুব আলী চৌধুরী | মুনিরুজ্জামান ইসলামাবাদী | b | কাব্যটির জন্য তিনি জেল খাটেন।
+30 | modern-literature | জীবনানন্দ দাশের রচিত কাব্যগ্রন্থ- | ধূসর পাণ্ডুলিপি | নাম রেখেছি কোমল গান্ধার | একক সন্ধ্যায় বসন্ত | অন্ধকারে একা | a | ১৯৩৬; দ্বিতীয়টি বিষ্ণু দে, তৃতীয়টি সৈয়দ আলী আহসানের।
+31 | modern-literature | মানিক বন্দ্যোপাধ্যায়ের ‘পদ্মানদীর মাঝি’ নামক উপন্যাসের উপজীব্য- | মাঝি-মাল্লার সংগ্রামশীল জীবন | জেলে জীবনের বিচিত্র সুখ-দুঃখ | চাষী জীবনের করুণ চিত্র | চরবাসীদের দুঃখী জীবন | b | চরিত্র কুবের, কপিলা, হোসেন মিয়া।
+32 | sounds-words | কোন বাক্যে নাম পুরুষের ব্যবহার করা হয়েছে? | ওরা কি করে? | আপনি আসবেন | আমরা যাচ্ছি | তোরা খাসনে | a | আপনি ও তোরা মধ্যম পুরুষ।
+33 | sandhi-samas | মধ্যপদলোপী কর্মধারয় এর দৃষ্টান্ত- | ঘর থেকে ছাড়া = ঘরছাড়া | অরুণের মত রাঙা = অরুণরাঙা | হাসি মাখা মুখ = হাসিমুখ | ক্ষণকাল ব্যাপিয়া স্থায়ী = ক্ষণস্থায়ী | c | ‘মাখা’ লোপ পেয়েছে।
+34 | modern-literature | কোনটি ঐতিহাসিক নাটক? | শর্মিষ্ঠা | রাজসিংহ | পলাশীর যুদ্ধ | রক্তাক্ত প্রান্তর | d | পানিপথের তৃতীয় যুদ্ধ; ‘রাজসিংহ’ উপন্যাস।
+35 | modern-literature | মাইকেল মধুসূদন দত্তের দেশপ্রেমের প্রবল প্রকাশ ঘটেছে- | মহাকাব্যে | নাটকে | পত্রকাব্যে | সনেটে | d | ‘বঙ্গভাষা’, ‘কপোতাক্ষ নদ’।
+36 | modern-literature | ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য? | জিঞ্জির- কাজী নজরুল ইসলাম | সাত সাগরের মাঝি- ফররুখ আহমদ | দিলরুবা- আবদুল কাদির | নূরনামা- আবদুল হাকিম | b | ফররুখ আহমদ ইসলামি রেনেসাঁর কবি।
+37 | modern-literature | ‘বন্যেরা বনে সুন্দর, শিশুরা মাতৃক্রোড়ে’- এ উক্তিটির প্রকৃত তাৎপর্য হচ্ছে- | আদিবাসী মানুষ অরণ্য জনপদে বাস করে | বনের পশু বনে থাকতে ভালোবাসে | জীবমাত্রই স্বাভাবিক অবস্থানে সুন্দর | প্রকৃতির রূপ-সৌন্দর্য আদি ও অকৃত্রিম | c | সঞ্জীবচন্দ্র চট্টোপাধ্যায়, ‘পালামৌ’।

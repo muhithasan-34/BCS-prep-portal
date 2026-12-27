@@ -1,0 +1,19 @@
+# 10th BCS. Numbers 1 to 6: English literature, from the 10th to 45th English literature file. Numbers from 21: the Bangla section printed in Agrodut Bangla. The numbers are a running count, not those of the exam paper. Left out: unreadable or disputed questions.
+1 | writers-works | Who is the author of ‘Animal Farm’? | Thomas More | George Orwell | Boris Pasternak | Charles Dickens | b | A political allegory of 1945 on the Russian Revolution. Orwell’s real name was Eric Arthur Blair.
+2 | writers-works | Who is the author of ‘India Wins Freedom’? | Mahatma Gandhi | J. L. Nehru | Abul Kalam Azad | Moulana Akram Khan | c | Azad’s account of the last years of British India, published in 1959.
+3 | writers-works | Who is the author of ‘A Farewell to Arms’? | H. G. Wells | George Orwell | Thomas Hardy | Ernest Hemingway | d | A novel of the First World War in Italy, 1929.
+21 | sounds-words | ‘আনারস’ এবং ‘চাবি’ শব্দ দুটি বাংলা ভাষা গ্রহণ করেছে- | পর্তুগিজ ভাষা হতে | আরবি ভাষা হতে | দেশি ভাষা হতে | ওলন্দাজ ভাষা হতে | a | ওলন্দাজ শব্দ: ইস্কাপন, তুরুপ, হরতন।
+22 | usage-terminology | শুদ্ধ বাক্য কোনটি? | দুর্বলবশত অনাথিনী বসে পড়ল | দুর্বলতাবশত অনাথিনী বসে পড়ল | দুর্বলতাবশত অনাথা বসে পড়ল | দুর্বলবশতঃ অনাথা বসে পড়ল | c | স্ত্রীবাচক শব্দ ‘অনাথা’; ‘বশত’ বিশেষ্যের পরে বসে।
+23 | usage-terminology | গুরুচণ্ডালী দোষমুক্ত কোনটি? | শব পোড়া | মড়া দাহ | শবদাহ | শবমড়া | c | দুটি শব্দই তৎসম; চলিত রূপ মড়াপোড়া।
+24 | modern-literature | ‘কবর’ নাটকটির লেখক- | জসীমউদ্‌দীন | নজরুল ইসলাম | মুনীর চৌধুরী | দ্বিজেন্দ্রলাল রায় | c | একই নামের কবিতা জসীমউদ্‌দীনের।
+25 | modern-literature | বাংলায় কোরআন শরীফের প্রথম অনুবাদক কে? | কেশবচন্দ্র সেন | মওলানা মনিরুজ্জামান ইসলামাবাদী | মওলানা আকরম খাঁ | গিরিশচন্দ্র সেন | d | ১৮৮১-৮৬।
+26 | sounds-words | ক্রিয়াপদের মূল অংশকে বলা হয়- | বিভক্তি | ধাতু | প্রত্যয় | কৃৎ | b | করে, করি, করব: মূল ‘কর্’।
+27 | modern-literature | বাংলায় টি. এস. এলিয়টের কবিতার প্রথম অনুবাদক- | রবীন্দ্রনাথ ঠাকুর | বিষ্ণু দে | সুধীন্দ্রনাথ দত্ত | বুদ্ধদেব বসু | a | ‘তীর্থযাত্রী’, মূল The Journey of the Magi।
+28 | modern-literature | ‘অগ্নিবীণা’ কাব্যগ্রন্থে সংকলিত প্রথম কবিতা- | অগ্রপথিক | বিদ্রোহী | প্রলয়োল্লাস | ধূমকেতু | c | ‘বিদ্রোহী’ দ্বিতীয়; মোট ১২টি কবিতা।
+29 | modern-literature | ‘শেষের কবিতা’ রবীন্দ্রনাথ রচিত- | কবিতার নাম | গল্প সংকলনের নাম | উপন্যাসের নাম | কাব্য সংকলনের নাম | c | ১৯২৯; অমিত ও লাবণ্য।
+30 | language-liberation | ‘আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি’র রচয়িতা কে? | শামসুর রাহমান | আলতাফ মাহমুদ | হাসান হাফিজুর রহমান | আবদুল গাফ্‌ফার চৌধুরী | d | বর্তমান সুর আলতাফ মাহমুদের।
+31 | sounds-words | কোন দ্বিরুক্ত শব্দজুটি বহুবচন সংকেত করে? | পাকা পাকা আম | ছি ছি কি করছ | নরম নরম হাত | উড়ু উড়ু মন | a | অনেকগুলো পাকা আম।
+32 | usage-terminology | কোন বাক্যে ‘মাথা’ শব্দটি বুদ্ধি অর্থে ব্যবহৃত? | তিনিই সমাজের মাথা | মাথা খাটিয়ে কাজ করবে | লজ্জায় আমার মাথা কাটা গেল | মাথা নেই তার মাথা ব্যথা | b | ‘সমাজের মাথা’ মানে প্রধান ব্যক্তি।
+33 | sounds-words | কোন শব্দে বিদেশি উপসর্গ ব্যবহৃত হয়েছে? | নিখুঁত | আনমনা | অবহেলা | নিমরাজি | d | ‘নিম’ ফারসি উপসর্গ, অর্থ আধা।
+34 | sounds-words | কোনটি তদ্ভব শব্দ? | চাঁদ | সূর্য | নক্ষত্র | গগন | a | চন্দ্র > চন্দ > চাঁদ।
+35 | usage-terminology | ‘উভয়কূল রক্ষা’ অর্থে ব্যবহৃত প্রবচন কোনটি? | কারো পৌষ মাস, কারো সর্বনাশ | চাল না চুলো, ঢেঁকি না কুলো | সাপও মরে, লাঠিও না ভাঙে | বোঝার উপর শাকের আঁটি | c | কাজ হয়, ক্ষতিও হয় না।

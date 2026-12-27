@@ -1,0 +1,25 @@
+# 15th BCS. Numbers 1 to 6: English literature, from the 10th to 45th English literature file. Numbers from 21: the Bangla section printed in Agrodut Bangla. The numbers are a running count, not those of the exam paper. Left out: unreadable or disputed questions.
+1 | ages-quotations | Which of the following ages in literary history is the latest? | The Augustan Age | The Victorian Age | The Georgian Age | The Restoration Age | c | Restoration 1660-1700, Augustan 1700-45, Victorian 1832-1901, Georgian (poets) 1910-36.
+2 | writers-works | The first English Dictionary was compiled by- | Izaak Walton | Samuel Johnson | Samuel Butler | Sir Thomas Browne | b | Among these, Johnson: A Dictionary of the English Language, 1755.
+3 | ages-quotations | The ‘Poet Laureate’ is- | the best poet of the century | a winner of the Nobel prize in poetry | the Court poet of England | a classical poet | c | An official post held by poets such as Dryden, Wordsworth and Tennyson.
+4 | ages-quotations | Which of the following schools of literary writings is connected with a medical theory? | Comedy of manners | Theatre of the absurd | Heroic Tragedy | Comedy of Humours | d | It rests on the old theory of four body fluids, or humours. Ben Jonson is its master.
+6 | ages-quotations | Who wrote ‘Beauty is truth, truth beauty’? | Shakespeare | Wordsworth | Keats | Eliot | c | From the end of ‘Ode on a Grecian Urn’.
+21 | modern-literature | ‘ঢাকা মুসলিম সাহিত্য সমাজ’ এর প্রধান লেখক ছিলেন- | কাজী আবদুল ওদুদ, আবুল হুসেন প্রমুখ | মোহাম্মদ বরকতুল্লাহ, আবুল কালাম শামসুদ্দীন প্রমুখ | মোহাম্মদ আকরম খাঁ, মুহম্মদ শহীদুল্লাহ প্রমুখ | কাজী ইমদাদুল হক, মোহাম্মদ ওয়াজেদ আলী প্রমুখ | a | প্রতিষ্ঠা ১৯২৬, মুখপত্র ‘শিখা’।
+22 | usage-terminology | যে ভূমিতে ফসল জন্মায় না- | পতিত | অনুর্বর | ঊষর | বন্ধ্যা | c | অনুর্বর জমিতে ফসল কম হয়।
+23 | modern-literature | ‘সোনালী কাবিন’ এর রচয়িতা কে? | হাসান হাফিজুর রহমান | আল মাহমুদ | হুমায়ুন আজাদ | শক্তি চট্টোপাধ্যায় | b | ১৯৭৩, ১৪টি সনেট।
+24 | sounds-words | ‘অপমান’ শব্দের ‘অপ’ উপসর্গটি কোন অর্থে ব্যবহৃত? | বিপরীত | নিকৃষ্ট | বিকৃত | অভাব | a | মানের বিপরীত; অপসংস্কৃতিতে নিকৃষ্ট অর্থে।
+25 | modern-literature | রবীন্দ্রনাথ ঠাকুর তাঁর রচিত কোন নাটকটি কাজী নজরুল ইসলামকে উৎসর্গ করেছিলেন? | বিসর্জন | ডাকঘর | বসন্ত | অচলায়তন | c | ১৯২৩, নজরুল তখন জেলে।
+26 | sounds-words | ‘ইচ্ছা’ বিশেষ্যের বিশেষণটি নির্দেশ কর- | ইচ্ছাময় | ঐচ্ছিক | ইচ্ছুক | অনিচ্ছা | b | ইচ্ছা + ইক।
+27 | modern-literature | ‘ঠকচাচা’ চরিত্রটি কোন উপন্যাসে পাওয়া যায়? | জোহরা | আলালের ঘরের দুলাল | মৃত্যুক্ষুধা | হাজার বছর ধরে | b | প্যারীচাঁদ মিত্র, ১৮৫৮।
+28 | modern-literature | ‘বঙ্গদর্শন’ পত্রিকা কোন সালে প্রথম প্রকাশিত হয়? | ১৮৬৫ | ১৮৭২ | ১৮৭৫ | ১৮৮১ | b | সম্পাদক বঙ্কিমচন্দ্র।
+29 | modern-literature | ট্রাজেডি, কমেডি এবং ফার্সের মূল পার্থক্য- | জীবনানুভূতির গভীরতায় | কাহিনীর সরলতা ও জটিলতায় | দৃষ্টিভঙ্গির সূক্ষ্মতায় | ভাষার প্রকারভেদে | a | ফার্স বা প্রহসন সবচেয়ে হালকা।
+30 | usage-terminology | সাধু ভাষা ও চলিত ভাষার পার্থক্য- | তৎসম ও তদ্ভব শব্দের ব্যবহারে | ক্রিয়াপদ ও সর্বনাম পদের রূপে | শব্দের কথ্য ও লেখ্য রূপে | বাক্যের সরলতা ও জটিলতায় | b | তাহারা যাইতেছে, তারা যাচ্ছে।
+31 | modern-literature | ‘সমকাল’ পত্রিকার সম্পাদক ছিলেন- | বিনয় ঘোষ | সিকান্‌দার আবু জাফর | মোহাম্মদ আকরম খাঁ | তফাজ্জল হোসেন | b | তফাজ্জল হোসেন ‘ইত্তেফাক’ এর।
+32 | modern-literature | ‘প্রভাত-চিন্তা’, ‘নিভৃত-চিন্তা’, ‘নিশীথ-চিন্তা’ প্রভৃতি গ্রন্থের রচয়িতা- | কালীপ্রসন্ন সিংহ | কালীপ্রসন্ন ঘোষ | কৃষ্ণচন্দ্র মজুমদার | এস ওয়াজেদ আলী | b | কালীপ্রসন্ন সিংহ ‘হুতোম প্যাঁচার নকশা’র।
+33 | modern-literature | “সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত”- এই উক্তিটি কার? | রবীন্দ্রনাথ ঠাকুর | কাজী আবদুল ওদুদ | মোহাম্মদ লুৎফর রহমান | প্রমথ চৌধুরী | d | ‘বই পড়া’ প্রবন্ধ।
+34 | usage-terminology | শুদ্ধ বানানটি নির্দেশ কর- | মুহুর্মুহু | মূহুর্মুহু | মূহূর্মূহু | মুহূর্মুহু | a | মুহুঃ + মুহুঃ; কিন্তু মুহূর্ত।
+35 | sandhi-samas | ‘দ্যুলোক’ শব্দের যথার্থ সন্ধি বিচ্ছেদ কোনটি? | দুঃ + লোক | দিব্ + লোক | দ্বি + লোক | দ্বিঃ + লোক | b | নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি; অর্থ স্বর্গ।
+36 | synonyms-antonyms | ‘তাপ’ শব্দের বিপরীতার্থক শব্দ- | শৈত্য | শীতল | উত্তাপ | হিম | a | দুটিই বিশেষ্য; শীতল বিশেষণ।
+37 | sounds-words | কোন বাক্যটিতে সমধাতুজ কর্ম আছে? | সেই বই পড়ছে | সে গভীর চিন্তায় মগ্ন | সে যে চাল চেলেছে, তাতে তাকে ষড়যন্ত্রকারী ছাড়া আর কিছু বলা যায় না | সে ঘুমিয়ে আছে | c | চাল ও চেলেছে একই ধাতু থেকে।
+38 | usage-terminology | ‘Wisdom’ শব্দের বাংলা অর্থ- | জ্ঞান | বুদ্ধি | মেধা | প্রজ্ঞা | d | জ্ঞান Knowledge, মেধা Merit।
+39 | modern-literature | বাংলা একাডেমি থেকে প্রকাশিত ত্রৈমাসিক সাহিত্য পত্রিকার নাম- | সুন্দরম | লোকায়ত | উত্তরাধিকার | কিছুধ্বনি | c | প্রথম প্রকাশ ১৯৭৩।
